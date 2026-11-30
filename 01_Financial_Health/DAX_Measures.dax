@@ -1,0 +1,90 @@
+-- Create a marked date table named Dim_Date before adding time-intelligence measures.
+Dim_Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE(2024,1,1), DATE(2026,12,31) ),
+    "Year", YEAR([Date]),
+    "Month No", MONTH([Date]),
+    "Month", FORMAT([Date], "MMM"),
+    "Year-Month", FORMAT([Date], "YYYY-MM"),
+    "Quarter", "Q" & FORMAT([Date], "Q")
+)
+
+Posted Amount =
+CALCULATE ( SUM(Fact_Transactions[Amount]), Fact_Transactions[Status] = "Posted" )
+
+Revenue =
+CALCULATE (
+    [Posted Amount],
+    Dim_Accounts[AccountType] = "Revenue"
+)
+
+Expenses =
+CALCULATE (
+    [Posted Amount],
+    Dim_Accounts[AccountType] = "Expense"
+)
+
+Net Profit = [Revenue] - [Expenses]
+
+Net Profit Margin % = DIVIDE([Net Profit], [Revenue], 0)
+
+Revenue Budget = SUM(Fact_Budget[RevenueBudget])
+Expense Budget = SUM(Fact_Budget[ExpenseBudget])
+
+Revenue Variance = [Revenue] - [Revenue Budget]
+Revenue Variance % = DIVIDE([Revenue Variance], [Revenue Budget], 0)
+
+Expense Variance = [Expense Budget] - [Expenses]
+Expense Variance % = DIVIDE([Expense Variance], [Expense Budget], 0)
+
+Total Assets =
+CALCULATE (
+    SUM(Fact_BalanceSheet[Balance]),
+    Dim_Accounts[AccountType] = "Asset"
+)
+
+Total Liabilities =
+CALCULATE (
+    SUM(Fact_BalanceSheet[Balance]),
+    Dim_Accounts[AccountType] = "Liability"
+)
+
+Total Equity =
+CALCULATE (
+    SUM(Fact_BalanceSheet[Balance]),
+    Dim_Accounts[AccountType] = "Equity"
+)
+
+Current Assets =
+CALCULATE (
+    SUM(Fact_BalanceSheet[Balance]),
+    Dim_Accounts[AccountGroup] = "Current Asset"
+)
+
+Current Liabilities =
+CALCULATE (
+    SUM(Fact_BalanceSheet[Balance]),
+    Dim_Accounts[AccountGroup] = "Current Liability"
+)
+
+Current Ratio = DIVIDE([Current Assets], [Current Liabilities], 0)
+
+Operating Cash Flow =
+CALCULATE (
+    SUM(Fact_CashFlow[NetCashFlow]),
+    Fact_CashFlow[CashFlowCategory] = "Operating"
+)
+
+Net Cash Flow = SUM(Fact_CashFlow[NetCashFlow])
+
+Revenue Previous Year =
+CALCULATE([Revenue], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+
+Revenue YoY % =
+DIVIDE([Revenue] - [Revenue Previous Year], [Revenue Previous Year], 0)
+
+Revenue 3M Moving Average =
+AVERAGEX (
+    DATESINPERIOD(Dim_Date[Date], MAX(Dim_Date[Date]), -3, MONTH),
+    [Revenue]
+)

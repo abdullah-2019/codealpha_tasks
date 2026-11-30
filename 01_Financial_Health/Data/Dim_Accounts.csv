@@ -1,0 +1,18 @@
+﻿AccountID,AccountName,AccountType,AccountGroup
+1000,Cash and Cash Equivalents,Asset,Current Asset
+1100,Accounts Receivable,Asset,Current Asset
+1200,Inventory,Asset,Current Asset
+1500,Property and Equipment,Asset,Non-current Asset
+2000,Accounts Payable,Liability,Current Liability
+2100,Short-term Loans,Liability,Current Liability
+2500,Long-term Debt,Liability,Non-current Liability
+3000,Share Capital,Equity,Equity
+3100,Retained Earnings,Equity,Equity
+4000,Product Revenue,Revenue,Operating Revenue
+4100,Service Revenue,Revenue,Operating Revenue
+5000,Cost of Goods Sold,Expense,Direct Cost
+5100,Salaries and Benefits,Expense,Operating Expense
+5200,Rent and Utilities,Expense,Operating Expense
+5300,Marketing Expense,Expense,Operating Expense
+5400,Technology Expense,Expense,Operating Expense
+5500,Depreciation,Expense,Operating Expense
