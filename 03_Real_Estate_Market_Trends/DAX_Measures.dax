@@ -1,0 +1,49 @@
+Dim_Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE(2024,1,1), DATE(2026,12,31) ),
+    "Year", YEAR([Date]),
+    "Month No", MONTH([Date]),
+    "Month", FORMAT([Date], "MMM"),
+    "Year-Month", FORMAT([Date], "YYYY-MM")
+)
+
+Property Listings = DISTINCTCOUNT(Dim_Properties[PropertyID])
+
+Active Listings =
+CALCULATE (
+    [Property Listings],
+    Dim_Properties[ListingStatus] = "For Sale"
+)
+
+Average Listing Price = AVERAGE(Dim_Properties[ListingPrice])
+
+Average Price per SqM = AVERAGE(Fact_Market_Trends[AveragePricePerSqM])
+
+Average Monthly Rent = AVERAGE(Dim_Properties[MonthlyRent])
+
+Gross Rental Yield % =
+DIVIDE(
+    AVERAGE(Dim_Properties[MonthlyRent]) * 12,
+    AVERAGE(Dim_Properties[ListingPrice]),
+    0
+)
+
+Closed Sales = DISTINCTCOUNT(Fact_Sales[SaleID])
+
+Average Sale Price = AVERAGE(Fact_Sales[SalePrice])
+
+Average Days on Market = AVERAGE(Fact_Sales[DaysOnMarket])
+
+Demand Index = AVERAGE(Fact_Market_Trends[DemandIndex])
+
+Supply Index = AVERAGE(Fact_Market_Trends[SupplyIndex])
+
+Demand Supply Gap = [Demand Index] - [Supply Index]
+
+Average Market Rental Yield % = AVERAGE(Fact_Market_Trends[GrossRentalYieldPct])
+
+Annualized Rent =
+SUMX(Dim_Properties, Dim_Properties[MonthlyRent] * 12)
+
+Estimated Portfolio Value =
+SUM(Dim_Properties[ListingPrice])

@@ -1,0 +1,1801 @@
+﻿PropertyID,PropertyType,City,Province,District,Bedrooms,AreaSqM,ListingPrice,MonthlyRent,ListingDate,ListingStatus,Latitude,Longitude
+1,House,Ghazni,Ghazni,Rawza,5,269,123960.75,844.64,2025-08-02,Rented,33.565411,68.405616
+2,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,430,414828.97,3219.63,2025-05-20,Rented,36.699483,67.129188
+3,House,Jalalabad,Nangarhar,City Center,4,155,111726.63,824.78,2026-01-15,Sold,34.427115,70.45855
+4,House,Herat,Herat,Old City,2,237,227887.77,1114.01,2025-03-20,Sold,34.344325,62.227498
+5,Villa,Kabul,Kabul,Wazir Akbar Khan,5,90,155726.88,1102.38,2025-06-13,Off Market,34.552293,69.203867
+6,Apartment,Jalalabad,Nangarhar,City Center,1,164,97470.6,458.18,2025-12-04,Sold,34.421649,70.440786
+7,Apartment,Herat,Herat,Jebrael,2,108,71621.33,656.03,2026-09-09,For Sale,34.361945,62.219643
+8,House,Ghazni,Ghazni,Rawza,5,229,133611.85,660.24,2026-09-13,For Sale,33.562118,68.414657
+9,House,Ghazni,Ghazni,City Center,1,67,28534.38,215.53,2026-11-26,For Sale,33.549052,68.421007
+10,Apartment,Herat,Herat,Jebrael,4,104,56915.92,311.57,2025-10-23,For Sale,34.368208,62.186041
+11,Villa,Herat,Herat,Old City,3,80,97041.23,590.87,2026-08-14,Sold,34.37043,62.214702
+12,Apartment,Bamyan,Bamyan,City Center,3,55,25675.88,147.9,2025-06-18,For Sale,34.812412,67.830173
+13,Villa,Bamyan,Bamyan,Bamyan Valley,2,192,127008.4,1104.3,2026-07-05,Rented,34.811278,67.811074
+14,Apartment,Jalalabad,Nangarhar,City Center,5,223,99264.04,447.42,2025-08-15,Rented,34.415871,70.472817
+15,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,230,111638.8,829.13,2025-01-13,For Sale,36.717243,67.116936
+16,Apartment,Kabul,Kabul,Macrorayan,1,98,100039.19,919.83,2025-08-05,Rented,34.57527,69.218238
+17,Apartment,Ghazni,Ghazni,City Center,2,305,132913.88,1200.52,2025-11-30,For Sale,33.54888,68.413277
+18,Commercial,Herat,Herat,Darwaza Khosh,0,75,81122.84,421.01,2026-11-01,Sold,34.382858,62.211131
+19,Apartment,Bamyan,Bamyan,Bamyan Valley,1,90,38541.66,209.62,2026-02-01,For Sale,34.816838,67.843278
+20,Apartment,Kandahar,Kandahar,Aino Mina,2,122,64850.56,365.16,2026-11-19,Rented,31.634204,65.724567
+21,Villa,Kabul,Kabul,Macrorayan,4,109,120821.44,543.95,2025-01-07,Sold,34.55974,69.225038
+22,House,Bamyan,Bamyan,City Center,2,83,28400.91,243.91,2026-03-11,Sold,34.830883,67.819945
+23,Apartment,Jalalabad,Nangarhar,Farm Hada,5,158,65007.97,551.15,2026-01-01,Rented,34.443846,70.441862
+24,House,Bamyan,Bamyan,Bamyan Valley,5,53,27394.59,154.71,2026-05-10,For Sale,34.825838,67.826008
+25,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,257,171128.38,1436.84,2025-04-04,Rented,36.707068,67.097428
+26,House,Mazar-i-Sharif,Balkh,Rawza,3,139,88277.84,676.68,2025-05-17,For Sale,36.699587,67.118314
+27,Apartment,Jalalabad,Nangarhar,Farm Hada,1,137,58652.59,474.15,2025-07-13,Sold,34.430446,70.459196
+28,Apartment,Ghazni,Ghazni,Rawza,5,253,97858.4,860.63,2025-03-21,Rented,33.5429,68.423076
+29,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,49,23697.07,168.83,2026-04-10,For Sale,36.700781,67.119196
+30,House,Bamyan,Bamyan,City Center,1,214,76662.23,430.12,2026-02-23,Sold,34.822626,67.820991
+31,Apartment,Kabul,Kabul,Shahr-e-Naw,5,311,366972.4,2924.37,2025-08-20,Off Market,34.570682,69.226699
+32,House,Kunduz,Kunduz,City Center,1,226,138515.9,1078.46,2026-10-25,Sold,36.710241,68.871163
+33,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,526,319054.4,1603.76,2025-05-22,Sold,36.692706,67.109437
+34,Apartment,Ghazni,Ghazni,City Center,3,171,76578.28,690.54,2026-06-27,For Sale,33.539326,68.428469
+35,House,Kabul,Kabul,Karte 3,4,182,191854.82,1022.0,2025-11-06,Rented,34.559025,69.220017
+36,House,Mazar-i-Sharif,Balkh,Rawza,2,282,250869.39,1559.45,2025-06-02,Sold,36.692541,67.106062
+37,Apartment,Bamyan,Bamyan,Bamyan Valley,2,314,136651.24,1234.45,2026-01-06,Sold,34.823006,67.840333
+38,House,Ghazni,Ghazni,City Center,3,301,166285.98,789.83,2025-10-30,Sold,33.558002,68.437209
+39,House,Kunduz,Kunduz,City Center,3,99,47578.99,283.94,2025-02-13,Sold,36.748514,68.868161
+40,House,Kandahar,Kandahar,Loy Wala,3,309,180613.18,1568.55,2025-06-05,Rented,31.618239,65.730277
+41,House,Kandahar,Kandahar,Loy Wala,2,176,132193.52,816.94,2026-01-27,Sold,31.632153,65.741916
+42,House,Herat,Herat,Darwaza Khosh,1,178,155136.96,1309.68,2026-10-16,Off Market,34.374562,62.21513
+43,House,Kandahar,Kandahar,Aino Mina,5,273,194420.24,1156.37,2026-03-19,For Sale,31.614151,65.744838
+44,Commercial,Herat,Herat,Old City,0,396,420772.61,2045.68,2025-09-09,For Sale,34.369411,62.174053
+45,Apartment,Kabul,Kabul,Wazir Akbar Khan,4,62,64628.36,439.86,2026-09-05,For Sale,34.565501,69.19515
+46,Apartment,Herat,Herat,Gulha,3,197,137501.11,992.57,2025-09-02,Off Market,34.370507,62.188656
+47,House,Kunduz,Kunduz,Khanabad Road,3,240,120505.54,613.22,2025-06-07,For Sale,36.732639,68.856367
+48,Apartment,Kunduz,Kunduz,Khanabad Road,5,275,103343.51,905.92,2026-08-21,For Sale,36.74121,68.878603
+49,House,Bamyan,Bamyan,Bamyan Valley,4,143,51088.17,370.15,2026-05-06,Rented,34.815901,67.829277
+50,House,Kabul,Kabul,Karte 3,4,284,283035.72,2224.24,2026-10-23,For Sale,34.569117,69.21543
+51,Villa,Bamyan,Bamyan,City Center,2,248,176722.4,1012.66,2025-12-24,For Sale,34.811574,67.817666
+52,House,Ghazni,Ghazni,Rawza,1,122,56313.48,272.84,2026-04-28,Rented,33.554767,68.415105
+53,Commercial,Bamyan,Bamyan,Bamyan Valley,0,382,153942.47,1058.02,2026-02-10,For Sale,34.817291,67.826118
+54,Apartment,Herat,Herat,Old City,2,95,77606.69,515.66,2025-10-15,Rented,34.336729,62.207679
+55,House,Kandahar,Kandahar,Aino Mina,2,115,72878.45,590.49,2026-01-07,Sold,31.637901,65.732509
+56,Apartment,Bamyan,Bamyan,Bamyan Valley,5,270,77899.22,673.51,2026-03-22,For Sale,34.825191,67.830188
+57,Apartment,Kabul,Kabul,Macrorayan,1,248,188456.04,1526.85,2026-11-06,Rented,34.538916,69.205622
+58,House,Kandahar,Kandahar,Loy Wala,5,89,58259.04,456.1,2025-11-03,For Sale,31.63021,65.738443
+59,House,Mazar-i-Sharif,Balkh,City Center,1,253,210008.83,1676.22,2025-01-15,Sold,36.687937,67.117807
+60,Apartment,Bamyan,Bamyan,Bamyan Valley,2,47,20894.64,184.51,2026-07-26,For Sale,34.841693,67.807629
+61,Villa,Ghazni,Ghazni,City Center,4,284,145908.18,685.72,2025-02-16,Rented,33.564611,68.417341
+62,House,Jalalabad,Nangarhar,Farm Hada,1,75,47213.96,397.9,2025-05-17,Sold,34.41099,70.447504
+63,Villa,Mazar-i-Sharif,Balkh,City Center,5,288,288042.51,2501.76,2025-01-08,For Sale,36.723442,67.114419
+64,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,181,164305.47,970.78,2026-04-26,For Sale,34.577153,69.208598
+65,Commercial,Mazar-i-Sharif,Balkh,Rawza,0,176,137622.07,648.66,2025-02-03,For Sale,36.707681,67.115342
+66,Apartment,Bamyan,Bamyan,City Center,2,277,101380.34,569.73,2026-11-29,For Sale,34.833281,67.815466
+67,Apartment,Ghazni,Ghazni,Rawza,2,251,86673.19,543.08,2026-05-04,For Sale,33.553579,68.449118
+68,Apartment,Bamyan,Bamyan,City Center,5,80,36454.71,181.86,2026-09-15,Rented,34.820032,67.801868
+69,Apartment,Herat,Herat,Old City,2,316,233364.41,1655.56,2026-03-26,For Sale,34.38249,62.207371
+70,House,Bamyan,Bamyan,Bamyan Valley,1,263,137896.06,645.44,2026-07-14,Sold,34.820626,67.823092
+71,House,Kabul,Kabul,Karte 3,1,232,208029.53,1668.55,2025-10-10,Sold,34.543191,69.209262
+72,Apartment,Herat,Herat,Gulha,3,175,113464.56,789.93,2026-11-11,For Sale,34.352222,62.205399
+73,Apartment,Ghazni,Ghazni,Rawza,5,108,47286.13,266.24,2026-08-07,For Sale,33.580213,68.432665
+74,Apartment,Bamyan,Bamyan,City Center,3,245,106831.57,851.34,2026-07-11,Off Market,34.824807,67.808517
+75,Apartment,Herat,Herat,Jebrael,1,61,47927.03,318.76,2026-11-23,For Sale,34.364119,62.18505
+76,Apartment,Kandahar,Kandahar,City Center,4,137,76235.17,420.96,2025-07-07,Off Market,31.609338,65.736019
+77,Apartment,Jalalabad,Nangarhar,Behsud,1,201,104821.72,896.12,2026-06-13,Off Market,34.410599,70.449855
+78,House,Mazar-i-Sharif,Balkh,City Center,5,163,148003.78,965.91,2026-05-24,For Sale,36.714829,67.126769
+79,Apartment,Kandahar,Kandahar,Loy Wala,4,84,45054.42,262.23,2026-03-17,For Sale,31.629961,65.743418
+80,Apartment,Ghazni,Ghazni,City Center,5,316,139989.58,751.43,2026-06-23,For Sale,33.550231,68.449776
+81,House,Herat,Herat,Old City,4,256,154387.72,851.63,2026-02-14,For Sale,34.350198,62.203605
+82,Villa,Jalalabad,Nangarhar,City Center,2,252,148257.86,1264.01,2025-08-28,For Sale,34.429937,70.44392
+83,Villa,Bamyan,Bamyan,Bamyan Valley,3,176,131536.76,758.66,2026-06-23,For Sale,34.81527,67.804898
+84,Apartment,Bamyan,Bamyan,Bamyan Valley,2,120,40029.73,326.57,2026-07-28,For Sale,34.829613,67.843894
+85,Apartment,Herat,Herat,Jebrael,2,231,180943.39,1359.99,2026-02-17,For Sale,34.355648,62.208485
+86,Apartment,Herat,Herat,Old City,1,53,32284.19,246.57,2025-12-10,Off Market,34.348637,62.189802
+87,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,239,144294.81,958.95,2026-06-13,Sold,36.709537,67.095924
+88,Commercial,Kunduz,Kunduz,Khanabad Road,0,514,293607.64,1670.2,2025-02-06,Sold,36.717771,68.854931
+89,House,Kabul,Kabul,Karte 3,2,179,185401.79,961.5,2026-02-04,For Sale,34.557883,69.228081
+90,Apartment,Ghazni,Ghazni,Rawza,2,139,67347.38,304.46,2025-11-03,Sold,33.54159,68.418701
+91,Apartment,Ghazni,Ghazni,City Center,3,284,146041.85,1255.35,2026-06-26,Sold,33.550207,68.417424
+92,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,315,176481.26,1209.51,2026-01-17,Off Market,36.719802,67.107567
+93,House,Ghazni,Ghazni,City Center,2,222,100557.49,548.71,2026-05-21,Sold,33.544983,68.418415
+94,House,Kandahar,Kandahar,Aino Mina,1,154,115057.76,878.23,2026-03-29,For Sale,31.627406,65.737755
+95,House,Ghazni,Ghazni,City Center,3,114,57017.15,315.19,2026-04-18,For Sale,33.555451,68.402176
+96,House,Mazar-i-Sharif,Balkh,Rawza,5,61,33573.72,223.94,2026-03-24,For Sale,36.738066,67.113894
+97,Apartment,Ghazni,Ghazni,Rawza,2,238,95823.84,645.32,2026-01-22,Sold,33.573177,68.43706
+98,Villa,Jalalabad,Nangarhar,Farm Hada,1,143,92231.46,420.78,2025-01-04,Rented,34.434827,70.447277
+99,House,Bamyan,Bamyan,City Center,3,159,69963.67,467.74,2025-09-20,For Sale,34.817181,67.842536
+100,Apartment,Bamyan,Bamyan,Bamyan Valley,1,117,39489.41,284.88,2025-07-23,Sold,34.800833,67.848168
+101,Apartment,Herat,Herat,Darwaza Khosh,2,169,107848.69,926.55,2025-06-09,For Sale,34.350441,62.196878
+102,House,Jalalabad,Nangarhar,Farm Hada,5,257,159492.4,1509.62,2026-11-01,For Sale,34.435706,70.446272
+103,House,Kandahar,Kandahar,City Center,2,108,56026.21,477.94,2026-01-05,For Sale,31.635042,65.742392
+104,Villa,Kandahar,Kandahar,City Center,2,201,194486.66,937.18,2026-08-02,Rented,31.618383,65.73473
+105,Apartment,Jalalabad,Nangarhar,Behsud,5,266,156729.4,1135.82,2025-10-31,For Sale,34.432268,70.453161
+106,House,Kandahar,Kandahar,Aino Mina,5,155,101380.94,866.0,2026-09-02,Sold,31.63161,65.730931
+107,Apartment,Jalalabad,Nangarhar,Behsud,2,136,67710.66,354.6,2025-11-30,Sold,34.438763,70.442431
+108,Apartment,Kunduz,Kunduz,City Center,4,262,111060.69,819.72,2025-09-05,Rented,36.744456,68.880701
+109,House,Herat,Herat,Jebrael,5,161,128319.59,667.47,2026-08-21,Sold,34.352635,62.190443
+110,House,Kandahar,Kandahar,City Center,3,200,103510.65,847.19,2026-10-19,Rented,31.642815,65.74444
+111,Villa,Mazar-i-Sharif,Balkh,Rawza,1,227,155786.26,1279.1,2026-01-28,Sold,36.705545,67.109502
+112,Apartment,Kandahar,Kandahar,Loy Wala,3,123,82930.8,504.02,2025-05-12,Sold,31.625327,65.751784
+113,House,Bamyan,Bamyan,City Center,1,218,110610.98,1007.26,2025-12-21,For Sale,34.816399,67.852194
+114,Apartment,Jalalabad,Nangarhar,Behsud,3,180,100891.69,945.41,2025-07-06,For Sale,34.452531,70.449216
+115,Apartment,Ghazni,Ghazni,Rawza,4,228,97344.51,755.24,2025-04-08,For Sale,33.556985,68.408679
+116,Apartment,Bamyan,Bamyan,Bamyan Valley,3,133,56286.7,301.59,2025-09-25,Off Market,34.806793,67.804519
+117,Apartment,Ghazni,Ghazni,Rawza,3,191,66469.34,610.14,2026-03-08,For Sale,33.553822,68.403396
+118,House,Bamyan,Bamyan,Bamyan Valley,2,148,53964.48,349.2,2026-08-20,Rented,34.839387,67.812923
+119,Apartment,Kunduz,Kunduz,Khanabad Road,1,117,36873.49,167.18,2026-02-07,For Sale,36.724248,68.870196
+120,Apartment,Kabul,Kabul,Wazir Akbar Khan,2,260,247353.66,1665.51,2026-10-10,For Sale,34.540885,69.18576
+121,Apartment,Jalalabad,Nangarhar,Behsud,5,102,63851.81,504.6,2026-07-04,For Sale,34.426598,70.430301
+122,Apartment,Ghazni,Ghazni,City Center,2,118,44409.99,394.27,2026-01-29,Sold,33.559954,68.420947
+123,Apartment,Kabul,Kabul,Karte 3,2,251,292102.43,2508.31,2025-03-11,Off Market,34.529997,69.211299
+124,Apartment,Jalalabad,Nangarhar,Behsud,3,304,203251.93,1379.32,2026-07-26,For Sale,34.423992,70.455849
+125,Commercial,Jalalabad,Nangarhar,City Center,0,528,321413.86,1469.65,2025-03-03,For Sale,34.432932,70.46734
+126,Apartment,Mazar-i-Sharif,Balkh,City Center,1,231,149948.86,800.63,2026-03-23,Rented,36.701998,67.111639
+127,Villa,Mazar-i-Sharif,Balkh,City Center,4,108,74391.02,461.87,2026-11-11,Sold,36.711877,67.134202
+128,Commercial,Kabul,Kabul,Dasht-e-Barchi,0,357,513408.26,3856.09,2025-09-24,For Sale,34.558447,69.208616
+129,Villa,Jalalabad,Nangarhar,City Center,5,74,59177.2,337.03,2025-03-22,For Sale,34.447389,70.437049
+130,Apartment,Ghazni,Ghazni,City Center,1,59,22813.51,128.44,2025-06-01,Rented,33.561019,68.443671
+131,Villa,Mazar-i-Sharif,Balkh,City Center,5,297,233502.97,1459.19,2025-12-14,For Sale,36.707239,67.106451
+132,House,Kandahar,Kandahar,Loy Wala,5,151,118617.27,931.52,2025-12-05,Rented,31.624592,65.740541
+133,Apartment,Ghazni,Ghazni,City Center,4,298,123228.57,666.53,2026-10-27,For Sale,33.563064,68.447394
+134,House,Ghazni,Ghazni,Rawza,3,94,49738.88,335.79,2025-08-08,Rented,33.550457,68.439584
+135,Apartment,Ghazni,Ghazni,City Center,2,242,102217.62,499.62,2026-03-22,Sold,33.558981,68.431424
+136,Apartment,Bamyan,Bamyan,Bamyan Valley,3,314,88205.91,617.31,2026-05-30,Sold,34.814191,67.832293
+137,Apartment,Kunduz,Kunduz,Khanabad Road,4,293,103451.08,468.95,2025-09-20,Rented,36.714487,68.867731
+138,House,Bamyan,Bamyan,City Center,3,109,53810.53,423.3,2026-04-17,For Sale,34.829765,67.847862
+139,Apartment,Ghazni,Ghazni,City Center,5,229,111687.97,814.27,2026-02-10,For Sale,33.535617,68.434353
+140,Apartment,Kunduz,Kunduz,Khanabad Road,2,306,128427.58,825.14,2025-08-21,For Sale,36.723653,68.878728
+141,Apartment,Kandahar,Kandahar,Aino Mina,1,253,125313.96,1156.1,2025-05-18,Sold,31.611968,65.740227
+142,House,Kandahar,Kandahar,Loy Wala,5,225,141428.93,1144.67,2025-09-17,For Sale,31.630391,65.73459
+143,Apartment,Kabul,Kabul,Macrorayan,2,255,302724.56,2197.04,2025-05-07,For Sale,34.56318,69.189303
+144,House,Kabul,Kabul,Macrorayan,5,127,110651.6,585.77,2026-07-24,Sold,34.536114,69.194825
+145,Apartment,Herat,Herat,Darwaza Khosh,1,171,146786.75,926.11,2025-02-15,For Sale,34.340287,62.208078
+146,Villa,Kunduz,Kunduz,City Center,2,243,124795.87,1068.92,2025-05-20,For Sale,36.715024,68.887999
+147,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,73,44598.82,341.59,2026-04-12,Rented,36.69757,67.124919
+148,Villa,Kandahar,Kandahar,City Center,3,165,108973.96,760.47,2025-03-18,Off Market,31.627645,65.756705
+149,House,Kabul,Kabul,Shahr-e-Naw,5,90,117705.87,794.35,2025-11-27,For Sale,34.571433,69.213168
+150,House,Herat,Herat,Darwaza Khosh,3,216,162270.31,1164.15,2025-07-28,Rented,34.3621,62.207112
+151,House,Herat,Herat,Jebrael,2,296,270041.79,1304.67,2026-08-10,For Sale,34.345625,62.218151
+152,Apartment,Jalalabad,Nangarhar,City Center,5,289,189269.04,1061.13,2025-05-02,Rented,34.442224,70.451324
+153,Apartment,Kandahar,Kandahar,Aino Mina,4,187,94260.2,467.97,2025-10-10,For Sale,31.627894,65.742657
+154,Villa,Kandahar,Kandahar,Loy Wala,4,247,241996.65,1926.62,2025-02-06,Rented,31.632087,65.729504
+155,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,137,75919.45,367.63,2026-09-23,Rented,36.699023,67.110553
+156,Apartment,Mazar-i-Sharif,Balkh,City Center,4,177,89526.55,658.11,2025-01-22,Sold,36.718102,67.118034
+157,Apartment,Herat,Herat,Jebrael,2,157,111854.1,837.13,2025-01-23,For Sale,34.363173,62.178207
+158,House,Herat,Herat,Darwaza Khosh,5,173,169565.6,1233.86,2026-08-14,Rented,34.341518,62.184391
+159,Apartment,Mazar-i-Sharif,Balkh,City Center,1,99,55483.6,502.86,2025-03-04,Off Market,36.703296,67.117012
+160,Apartment,Kabul,Kabul,Karte 3,3,170,147457.13,1065.36,2025-04-23,For Sale,34.554942,69.199876
+161,House,Kabul,Kabul,Macrorayan,3,50,54006.04,250.85,2025-08-02,Sold,34.55882,69.207535
+162,Apartment,Mazar-i-Sharif,Balkh,City Center,3,120,78530.16,438.83,2026-10-04,Rented,36.711295,67.099894
+163,Villa,Kandahar,Kandahar,Loy Wala,5,51,53417.94,420.72,2025-08-09,Sold,31.648119,65.741779
+164,Apartment,Jalalabad,Nangarhar,Behsud,4,46,18052.59,98.34,2026-09-20,Rented,34.430958,70.429494
+165,House,Herat,Herat,Old City,5,189,131904.6,1119.51,2026-04-18,For Sale,34.352042,62.203329
+166,Commercial,Herat,Herat,Darwaza Khosh,0,64,70662.68,475.83,2025-03-06,For Sale,34.352506,62.210963
+167,House,Bamyan,Bamyan,Bamyan Valley,4,123,42915.08,214.15,2025-07-03,Rented,34.815309,67.839225
+168,Villa,Ghazni,Ghazni,Rawza,2,145,101885.15,926.87,2026-05-08,Rented,33.559213,68.415092
+169,House,Ghazni,Ghazni,Rawza,2,176,68534.44,476.19,2026-05-21,Rented,33.549756,68.413164
+170,House,Mazar-i-Sharif,Balkh,City Center,1,223,139802.49,1174.93,2025-04-04,Rented,36.7201,67.113112
+171,Apartment,Kandahar,Kandahar,City Center,3,263,126589.21,698.97,2025-11-12,Off Market,31.619941,65.73949
+172,House,Herat,Herat,Gulha,2,122,124477.7,1064.5,2026-05-04,For Sale,34.357192,62.212938
+173,Apartment,Jalalabad,Nangarhar,City Center,1,73,48494.0,372.92,2025-03-13,For Sale,34.452351,70.437073
+174,Apartment,Kabul,Kabul,Shahr-e-Naw,4,106,99623.4,571.35,2026-04-28,Sold,34.567979,69.203151
+175,Villa,Bamyan,Bamyan,City Center,5,127,69536.22,592.96,2025-05-19,Sold,34.788038,67.857391
+176,Apartment,Jalalabad,Nangarhar,City Center,3,256,162110.78,1059.37,2025-07-13,For Sale,34.425619,70.4393
+177,Apartment,Bamyan,Bamyan,Bamyan Valley,3,183,82697.83,533.63,2025-03-31,For Sale,34.839159,67.840875
+178,Villa,Kunduz,Kunduz,Khanabad Road,5,257,145380.21,1103.81,2025-01-23,Rented,36.72588,68.874418
+179,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,117,128246.23,1180.97,2026-03-17,For Sale,34.56167,69.204196
+180,Apartment,Jalalabad,Nangarhar,Farm Hada,4,89,59664.25,521.94,2025-11-23,For Sale,34.456184,70.433705
+181,Apartment,Ghazni,Ghazni,Rawza,5,277,105140.75,656.01,2026-02-06,For Sale,33.562448,68.423644
+182,Commercial,Kabul,Kabul,Macrorayan,0,516,818607.55,6643.1,2025-09-23,Sold,34.553955,69.20194
+183,Apartment,Herat,Herat,Jebrael,3,246,158907.26,762.27,2025-12-22,For Sale,34.354312,62.208853
+184,Commercial,Kabul,Kabul,Dasht-e-Barchi,0,273,416004.05,2469.96,2025-03-21,For Sale,34.543168,69.211034
+185,Apartment,Jalalabad,Nangarhar,Behsud,4,122,73569.9,616.05,2026-03-31,Rented,34.440433,70.451037
+186,Apartment,Kunduz,Kunduz,Khanabad Road,3,51,17223.86,84.49,2026-10-15,For Sale,36.723517,68.851947
+187,House,Kunduz,Kunduz,City Center,1,55,25838.62,134.41,2026-05-04,For Sale,36.734494,68.868139
+188,Villa,Herat,Herat,Gulha,4,79,77019.05,411.31,2025-02-01,Sold,34.362338,62.178512
+189,House,Kabul,Kabul,Dasht-e-Barchi,5,92,115000.59,656.1,2026-05-24,Rented,34.564683,69.212934
+190,Commercial,Herat,Herat,Gulha,0,464,375944.11,3198.51,2025-07-07,For Sale,34.352428,62.18521
+191,House,Kunduz,Kunduz,Khanabad Road,3,233,122764.63,767.84,2025-03-28,Rented,36.757299,68.86438
+192,Apartment,Mazar-i-Sharif,Balkh,City Center,4,251,173186.46,1291.57,2025-03-30,Off Market,36.717638,67.107254
+193,Apartment,Ghazni,Ghazni,City Center,4,272,87304.67,560.17,2025-04-15,For Sale,33.552229,68.416377
+194,Apartment,Jalalabad,Nangarhar,Farm Hada,4,185,121902.49,797.19,2025-06-07,For Sale,34.433754,70.453804
+195,Apartment,Kandahar,Kandahar,Aino Mina,2,281,111073.59,764.96,2026-04-06,Sold,31.622828,65.735501
+196,House,Ghazni,Ghazni,City Center,2,172,78871.25,604.96,2025-09-30,For Sale,33.544369,68.424236
+197,Commercial,Kabul,Kabul,Wazir Akbar Khan,0,93,131289.87,590.92,2025-09-10,For Sale,34.577001,69.223681
+198,House,Jalalabad,Nangarhar,City Center,4,203,144552.01,1019.7,2025-01-05,Sold,34.4322,70.443553
+199,Villa,Bamyan,Bamyan,Bamyan Valley,4,148,107863.99,937.03,2025-09-02,For Sale,34.791252,67.837183
+200,Apartment,Herat,Herat,Darwaza Khosh,1,135,110983.9,886.91,2025-12-09,Rented,34.353134,62.209596
+201,Villa,Kunduz,Kunduz,Khanabad Road,2,195,168590.95,1101.31,2026-02-08,Off Market,36.750959,68.860063
+202,House,Kunduz,Kunduz,City Center,5,177,82777.04,402.79,2026-07-01,For Sale,36.739516,68.875347
+203,Villa,Jalalabad,Nangarhar,City Center,2,307,243949.96,1918.35,2025-06-14,Sold,34.4326,70.441602
+204,Villa,Kandahar,Kandahar,City Center,5,277,245688.32,1698.18,2025-02-15,Rented,31.635022,65.716567
+205,Commercial,Kunduz,Kunduz,Khanabad Road,0,512,288865.74,2183.38,2026-08-28,For Sale,36.737277,68.876991
+206,Commercial,Kabul,Kabul,Karte 3,0,344,521430.21,3129.83,2025-06-16,For Sale,34.571633,69.20594
+207,Villa,Herat,Herat,Jebrael,5,208,277521.27,1486.22,2025-03-27,Rented,34.34961,62.208031
+208,Apartment,Kandahar,Kandahar,Aino Mina,1,109,51357.36,307.43,2026-09-17,For Sale,31.621713,65.749103
+209,Apartment,Kunduz,Kunduz,Khanabad Road,5,219,121541.48,783.51,2026-04-30,For Sale,36.732146,68.864205
+210,Apartment,Jalalabad,Nangarhar,Farm Hada,1,271,160437.17,1441.22,2025-12-11,For Sale,34.442995,70.450689
+211,House,Herat,Herat,Old City,4,145,131827.42,770.27,2026-05-28,Off Market,34.361118,62.199129
+212,Apartment,Ghazni,Ghazni,Rawza,1,283,106789.0,929.73,2025-10-18,Rented,33.569475,68.430524
+213,Commercial,Bamyan,Bamyan,Bamyan Valley,0,230,125362.67,634.49,2026-11-27,For Sale,34.805871,67.852521
+214,Apartment,Herat,Herat,Gulha,4,175,110434.63,944.21,2026-09-03,Rented,34.348802,62.208276
+215,House,Ghazni,Ghazni,City Center,3,139,56047.5,269.93,2025-10-27,For Sale,33.544632,68.441791
+216,Apartment,Jalalabad,Nangarhar,Farm Hada,3,193,73167.66,640.33,2026-10-28,Sold,34.449558,70.450303
+217,House,Mazar-i-Sharif,Balkh,City Center,5,189,111787.36,985.34,2025-03-30,Rented,36.686556,67.132055
+218,Apartment,Herat,Herat,Old City,4,72,46780.14,360.13,2026-01-24,Sold,34.352175,62.201522
+219,House,Mazar-i-Sharif,Balkh,City Center,1,92,48871.02,258.33,2026-03-20,Rented,36.69658,67.095391
+220,Commercial,Mazar-i-Sharif,Balkh,City Center,0,189,170939.75,1447.07,2025-10-08,For Sale,36.720705,67.109469
+221,Apartment,Kabul,Kabul,Karte 3,2,120,97292.51,666.79,2025-10-01,Off Market,34.538844,69.227376
+222,House,Kunduz,Kunduz,City Center,3,308,137670.57,692.17,2025-12-30,For Sale,36.732028,68.861603
+223,Apartment,Jalalabad,Nangarhar,Behsud,1,102,67861.88,476.67,2026-02-12,For Sale,34.44235,70.460378
+224,Commercial,Herat,Herat,Jebrael,0,118,113787.96,998.14,2025-05-26,Rented,34.327096,62.195023
+225,Villa,Mazar-i-Sharif,Balkh,Rawza,2,203,150773.69,910.34,2025-02-25,Sold,36.709269,67.118363
+226,Apartment,Herat,Herat,Old City,3,90,57958.78,374.01,2026-02-14,For Sale,34.336516,62.187451
+227,Apartment,Jalalabad,Nangarhar,Farm Hada,2,87,55495.43,285.87,2026-08-19,Rented,34.427032,70.443058
+228,House,Mazar-i-Sharif,Balkh,City Center,5,142,93849.82,809.9,2025-07-14,Sold,36.716476,67.109566
+229,House,Bamyan,Bamyan,City Center,3,272,135602.02,647.16,2025-05-06,Sold,34.806551,67.828831
+230,Villa,Ghazni,Ghazni,Rawza,4,230,115304.16,1072.78,2026-09-17,Sold,33.559143,68.445935
+231,Apartment,Bamyan,Bamyan,Bamyan Valley,1,234,70116.72,380.37,2025-04-15,Rented,34.837925,67.822144
+232,Apartment,Ghazni,Ghazni,Rawza,1,287,123054.1,868.29,2026-03-19,Off Market,33.553936,68.434531
+233,Apartment,Kunduz,Kunduz,City Center,5,308,157976.37,1439.74,2026-05-08,Rented,36.736148,68.890269
+234,Apartment,Kabul,Kabul,Wazir Akbar Khan,4,227,264392.35,1246.71,2025-11-14,Rented,34.573158,69.222351
+235,Apartment,Mazar-i-Sharif,Balkh,City Center,2,169,99287.19,713.47,2025-07-29,Rented,36.687725,67.092418
+236,Apartment,Herat,Herat,Darwaza Khosh,3,143,108857.2,842.81,2025-08-10,For Sale,34.361472,62.197029
+237,House,Kandahar,Kandahar,Aino Mina,4,46,37157.26,175.42,2026-02-17,Rented,31.611825,65.728177
+238,Commercial,Jalalabad,Nangarhar,Farm Hada,0,427,361093.95,2382.46,2026-04-20,For Sale,34.433603,70.446261
+239,Apartment,Kabul,Kabul,Karte 3,1,170,164145.16,1097.94,2025-07-12,For Sale,34.547673,69.206792
+240,Apartment,Herat,Herat,Darwaza Khosh,4,152,94768.4,846.88,2025-12-06,Sold,34.358491,62.220806
+241,Apartment,Ghazni,Ghazni,Rawza,1,200,92471.79,595.65,2025-09-13,Rented,33.583916,68.431251
+242,Apartment,Kunduz,Kunduz,Khanabad Road,1,277,123229.66,996.1,2025-01-30,Sold,36.727884,68.876728
+243,Commercial,Kunduz,Kunduz,City Center,0,271,119449.74,860.48,2026-07-20,Sold,36.749346,68.853429
+244,Villa,Kabul,Kabul,Karte 3,2,212,341704.51,2393.3,2025-01-06,For Sale,34.540254,69.195515
+245,Apartment,Ghazni,Ghazni,Rawza,4,78,23236.73,156.18,2026-04-08,Sold,33.558544,68.41643
+246,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,187,116541.61,930.22,2026-10-07,For Sale,36.709627,67.097238
+247,Commercial,Bamyan,Bamyan,City Center,0,204,105316.78,776.98,2025-09-05,Off Market,34.830166,67.823611
+248,Apartment,Ghazni,Ghazni,Rawza,2,314,111879.11,580.61,2026-06-25,For Sale,33.558698,68.433788
+249,Villa,Kunduz,Kunduz,City Center,2,261,188922.13,1509.76,2026-03-13,For Sale,36.724277,68.8649
+250,House,Herat,Herat,Jebrael,1,262,176898.11,1075.24,2026-08-10,Sold,34.345673,62.19722
+251,Apartment,Kandahar,Kandahar,Loy Wala,3,304,149056.22,1403.11,2026-09-24,Sold,31.634567,65.719814
+252,House,Jalalabad,Nangarhar,Behsud,3,148,109320.5,744.69,2025-07-06,Sold,34.433531,70.437568
+253,Apartment,Kandahar,Kandahar,Aino Mina,5,102,48050.03,454.41,2025-06-24,Off Market,31.623455,65.735918
+254,Commercial,Bamyan,Bamyan,Bamyan Valley,0,510,201780.01,1111.14,2025-05-23,Rented,34.823647,67.813457
+255,Apartment,Bamyan,Bamyan,Bamyan Valley,1,71,32698.2,306.04,2026-07-20,For Sale,34.831261,67.833844
+256,Apartment,Herat,Herat,Gulha,2,253,195522.14,1446.86,2025-05-24,Sold,34.334091,62.202167
+257,Commercial,Kandahar,Kandahar,Aino Mina,0,391,231593.75,2179.13,2025-07-31,Sold,31.61572,65.740645
+258,Apartment,Bamyan,Bamyan,City Center,3,110,37285.73,248.66,2026-06-01,Sold,34.829093,67.816694
+259,House,Kandahar,Kandahar,City Center,4,51,30697.14,283.18,2025-01-05,Rented,31.631806,65.730011
+260,Apartment,Jalalabad,Nangarhar,City Center,1,128,66745.97,582.2,2025-01-05,For Sale,34.424197,70.440402
+261,Apartment,Bamyan,Bamyan,City Center,5,192,56789.82,255.64,2025-02-21,For Sale,34.838851,67.829105
+262,Villa,Herat,Herat,Gulha,2,164,183161.58,1369.94,2025-06-06,For Sale,34.368209,62.200796
+263,House,Kabul,Kabul,Karte 3,3,206,222440.95,1973.6,2026-11-17,Off Market,34.554364,69.238603
+264,House,Kabul,Kabul,Dasht-e-Barchi,4,177,218646.37,1964.95,2026-03-13,Rented,34.554224,69.206549
+265,House,Jalalabad,Nangarhar,Farm Hada,3,239,107835.08,485.36,2026-07-07,Sold,34.43338,70.431947
+266,Apartment,Kunduz,Kunduz,City Center,3,308,119721.31,1010.43,2025-06-19,Sold,36.716557,68.87842
+267,Apartment,Ghazni,Ghazni,Rawza,5,102,46087.74,346.69,2025-04-07,Rented,33.572462,68.437717
+268,Apartment,Kabul,Kabul,Karte 3,3,288,216475.52,1431.12,2025-01-13,Off Market,34.575434,69.213299
+269,House,Mazar-i-Sharif,Balkh,Rawza,4,218,117329.83,714.36,2025-08-02,Sold,36.711534,67.116691
+270,Villa,Mazar-i-Sharif,Balkh,City Center,5,148,107648.25,952.67,2025-09-28,For Sale,36.70874,67.139424
+271,Apartment,Kunduz,Kunduz,Khanabad Road,1,245,88109.27,830.56,2025-02-18,Off Market,36.733215,68.869536
+272,Apartment,Herat,Herat,Old City,5,229,115907.9,1006.03,2025-06-11,For Sale,34.337697,62.214833
+273,Commercial,Kabul,Kabul,Karte 3,0,314,401036.01,1832.12,2026-03-17,For Sale,34.571933,69.222013
+274,Apartment,Mazar-i-Sharif,Balkh,City Center,2,81,51173.7,280.85,2025-01-02,Rented,36.697305,67.092242
+275,House,Bamyan,Bamyan,Bamyan Valley,1,155,74020.38,576.09,2025-08-29,Rented,34.816612,67.835964
+276,Apartment,Herat,Herat,Jebrael,1,264,183473.55,1236.26,2025-05-25,For Sale,34.335416,62.215108
+277,Villa,Ghazni,Ghazni,Rawza,1,304,209763.28,1532.72,2026-01-28,Rented,33.551905,68.438889
+278,Villa,Kabul,Kabul,Wazir Akbar Khan,2,103,165548.96,1377.36,2025-07-19,Rented,34.570635,69.226829
+279,Apartment,Herat,Herat,Jebrael,1,288,235417.27,2074.53,2026-06-23,For Sale,34.355871,62.203473
+280,Commercial,Bamyan,Bamyan,Bamyan Valley,0,459,247551.7,2030.68,2025-06-27,Sold,34.823612,67.820453
+281,Apartment,Kabul,Kabul,Macrorayan,2,149,134096.66,1198.56,2025-12-24,For Sale,34.557627,69.218987
+282,Villa,Herat,Herat,Gulha,4,134,114840.56,750.34,2025-10-21,Sold,34.37193,62.209948
+283,Apartment,Kandahar,Kandahar,City Center,4,69,43459.41,254.68,2025-07-06,Rented,31.638161,65.747947
+284,Commercial,Herat,Herat,Gulha,0,71,47973.05,450.89,2026-08-22,Sold,34.365593,62.203278
+285,Apartment,Bamyan,Bamyan,City Center,1,182,64920.86,374.65,2026-02-27,Rented,34.812297,67.82829
+286,Apartment,Kabul,Kabul,Dasht-e-Barchi,5,246,243126.84,2140.49,2025-01-06,For Sale,34.544867,69.21434
+287,Apartment,Kunduz,Kunduz,Khanabad Road,4,157,68196.96,506.37,2025-09-22,Sold,36.751201,68.878588
+288,Apartment,Kunduz,Kunduz,Khanabad Road,5,257,83186.15,598.39,2025-10-30,Sold,36.734745,68.861461
+289,Apartment,Bamyan,Bamyan,City Center,3,212,70994.41,397.93,2026-06-16,Sold,34.807002,67.834396
+290,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,53,35471.18,282.46,2026-01-03,Rented,36.714538,67.103313
+291,Apartment,Kunduz,Kunduz,Khanabad Road,2,102,56107.76,256.86,2026-04-30,Sold,36.728341,68.872588
+292,Apartment,Kandahar,Kandahar,City Center,3,239,164882.59,1015.03,2025-06-04,Sold,31.637189,65.709587
+293,Villa,Kabul,Kabul,Karte 3,3,158,262360.92,1906.14,2026-08-14,For Sale,34.553116,69.227425
+294,House,Mazar-i-Sharif,Balkh,City Center,1,203,165731.67,1287.3,2026-01-31,Sold,36.736632,67.103404
+295,Apartment,Jalalabad,Nangarhar,City Center,4,113,61872.43,371.2,2025-03-22,For Sale,34.428528,70.431132
+296,Apartment,Kunduz,Kunduz,Khanabad Road,1,274,144931.82,1161.0,2025-04-26,For Sale,36.732226,68.874851
+297,Apartment,Ghazni,Ghazni,Rawza,3,214,109275.56,646.2,2025-06-19,Off Market,33.547435,68.428721
+298,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,272,194487.64,1395.03,2025-07-17,Sold,36.704518,67.116641
+299,Apartment,Herat,Herat,Darwaza Khosh,2,188,161899.68,891.54,2025-01-16,For Sale,34.348865,62.202305
+300,Apartment,Kunduz,Kunduz,City Center,3,294,117070.36,647.65,2025-02-18,For Sale,36.736581,68.87695
+301,Apartment,Herat,Herat,Old City,5,156,118170.94,1091.43,2025-03-10,For Sale,34.346217,62.188458
+302,Villa,Jalalabad,Nangarhar,City Center,2,306,298219.21,2050.8,2026-08-24,Sold,34.437671,70.451072
+303,House,Ghazni,Ghazni,Rawza,2,228,99610.27,489.34,2025-11-07,For Sale,33.566309,68.41805
+304,House,Herat,Herat,Old City,2,77,76701.9,520.28,2025-05-14,For Sale,34.365555,62.178481
+305,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,198,90364.94,526.73,2025-01-08,Off Market,36.713755,67.118577
+306,Apartment,Kabul,Kabul,Macrorayan,5,269,220587.49,1258.46,2026-02-13,Rented,34.571945,69.203756
+307,Apartment,Kunduz,Kunduz,City Center,4,120,50173.5,456.74,2026-07-20,For Sale,36.719126,68.842092
+308,Apartment,Kandahar,Kandahar,Loy Wala,1,290,119878.87,546.04,2025-02-12,For Sale,31.627746,65.740538
+309,House,Herat,Herat,Jebrael,3,99,74161.79,595.37,2025-01-23,For Sale,34.364638,62.21917
+310,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,98,65137.95,461.19,2026-02-22,Off Market,36.732178,67.11467
+311,Commercial,Kandahar,Kandahar,Loy Wala,0,111,96599.88,436.68,2025-02-17,For Sale,31.637496,65.737378
+312,House,Jalalabad,Nangarhar,City Center,2,140,94207.93,681.75,2025-10-10,Sold,34.440608,70.453091
+313,House,Bamyan,Bamyan,City Center,3,117,37970.94,283.89,2026-05-13,For Sale,34.818469,67.839029
+314,Apartment,Ghazni,Ghazni,Rawza,2,137,65685.15,421.04,2025-07-21,Rented,33.536324,68.427298
+315,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,103,45304.78,286.42,2026-07-13,Rented,36.707115,67.104331
+316,Apartment,Jalalabad,Nangarhar,City Center,1,246,111480.91,803.31,2026-07-12,Rented,34.41741,70.461904
+317,Apartment,Ghazni,Ghazni,City Center,4,219,66368.96,601.64,2025-08-24,Rented,33.558907,68.428029
+318,Apartment,Herat,Herat,Darwaza Khosh,1,166,105054.38,497.25,2025-02-28,For Sale,34.358433,62.227342
+319,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,143,105464.67,719.33,2025-02-01,Sold,36.713643,67.107684
+320,Commercial,Herat,Herat,Old City,0,91,59957.18,498.22,2026-02-24,For Sale,34.345407,62.206262
+321,Commercial,Kandahar,Kandahar,Loy Wala,0,468,267931.55,2008.69,2026-09-15,Sold,31.621308,65.741711
+322,House,Herat,Herat,Jebrael,3,165,116451.84,524.9,2026-07-25,For Sale,34.359065,62.193057
+323,Commercial,Jalalabad,Nangarhar,Behsud,0,326,166586.36,1084.3,2026-05-21,Rented,34.456308,70.436745
+324,House,Kandahar,Kandahar,Aino Mina,3,230,108205.29,701.18,2026-11-25,Sold,31.614477,65.737001
+325,Apartment,Ghazni,Ghazni,City Center,4,315,144723.39,1175.33,2026-05-08,For Sale,33.551353,68.435228
+326,House,Mazar-i-Sharif,Balkh,Rawza,1,186,153719.8,1455.46,2026-01-01,Sold,36.697524,67.103064
+327,Commercial,Kunduz,Kunduz,Khanabad Road,0,263,186832.14,1604.13,2026-08-30,For Sale,36.750308,68.871909
+328,House,Bamyan,Bamyan,City Center,2,76,26781.4,178.86,2026-03-15,Sold,34.833175,67.808224
+329,Apartment,Kandahar,Kandahar,Loy Wala,5,305,186973.34,984.55,2025-09-08,For Sale,31.627959,65.753906
+330,House,Kandahar,Kandahar,City Center,2,173,107033.49,805.19,2025-10-02,Off Market,31.636675,65.738438
+331,Apartment,Kabul,Kabul,Shahr-e-Naw,3,222,164376.68,792.91,2025-07-25,Rented,34.547672,69.189205
+332,House,Kabul,Kabul,Macrorayan,1,289,400498.69,2263.76,2026-06-16,Sold,34.564507,69.207742
+333,Apartment,Jalalabad,Nangarhar,Farm Hada,4,206,138348.71,1292.04,2026-09-03,For Sale,34.460756,70.465102
+334,Apartment,Mazar-i-Sharif,Balkh,City Center,3,107,83515.51,491.14,2026-04-14,For Sale,36.712406,67.133924
+335,House,Bamyan,Bamyan,Bamyan Valley,3,288,151145.95,1061.88,2025-03-19,Rented,34.8275,67.806541
+336,Apartment,Kunduz,Kunduz,City Center,2,204,104352.49,940.51,2026-05-07,For Sale,36.733256,68.881144
+337,Villa,Jalalabad,Nangarhar,Farm Hada,5,64,56192.18,442.39,2026-01-06,Off Market,34.439468,70.427777
+338,House,Mazar-i-Sharif,Balkh,City Center,1,235,150340.7,1237.99,2026-03-15,Rented,36.716614,67.097583
+339,House,Kabul,Kabul,Macrorayan,2,258,245008.33,1789.99,2025-01-17,Rented,34.565519,69.224098
+340,Commercial,Kandahar,Kandahar,Loy Wala,0,297,159600.87,1205.02,2026-06-09,Rented,31.622633,65.767031
+341,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,152,117152.4,846.92,2026-06-20,Sold,36.715522,67.099754
+342,House,Jalalabad,Nangarhar,Behsud,2,204,109616.9,601.41,2026-03-10,For Sale,34.412223,70.443446
+343,House,Jalalabad,Nangarhar,Behsud,1,269,175482.03,1397.22,2025-10-28,For Sale,34.423202,70.446033
+344,Apartment,Herat,Herat,Jebrael,3,159,135434.44,843.31,2025-06-15,For Sale,34.336077,62.215183
+345,House,Mazar-i-Sharif,Balkh,City Center,1,279,156226.19,1393.72,2026-11-07,Off Market,36.712568,67.101289
+346,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,133,94168.85,711.82,2026-02-22,For Sale,36.696672,67.116167
+347,House,Ghazni,Ghazni,City Center,3,308,175485.24,987.8,2025-08-23,For Sale,33.589676,68.426727
+348,Apartment,Mazar-i-Sharif,Balkh,Rawza,2,238,157919.03,1365.98,2026-11-09,For Sale,36.717285,67.108947
+349,House,Jalalabad,Nangarhar,City Center,3,184,132420.97,799.86,2025-09-06,For Sale,34.423281,70.44536
+350,House,Ghazni,Ghazni,Rawza,2,193,76612.31,411.73,2025-11-02,Off Market,33.560414,68.425087
+351,Apartment,Herat,Herat,Jebrael,2,170,101613.15,864.85,2026-08-08,Rented,34.370198,62.190716
+352,Apartment,Kunduz,Kunduz,Khanabad Road,5,311,112949.79,873.92,2025-02-09,For Sale,36.720674,68.889878
+353,House,Kandahar,Kandahar,City Center,5,287,159806.32,1472.61,2025-06-30,Rented,31.652316,65.735397
+354,House,Kabul,Kabul,Shahr-e-Naw,3,141,144764.82,946.92,2025-01-15,For Sale,34.575479,69.214874
+355,Apartment,Kandahar,Kandahar,City Center,2,84,46021.09,289.05,2025-11-05,For Sale,31.62849,65.736957
+356,House,Ghazni,Ghazni,City Center,3,185,74572.1,347.07,2025-02-06,Sold,33.563727,68.434575
+357,House,Bamyan,Bamyan,City Center,5,166,68035.37,538.91,2025-09-10,For Sale,34.827037,67.844252
+358,Apartment,Kandahar,Kandahar,Aino Mina,5,62,43016.56,208.37,2025-05-29,For Sale,31.628979,65.736589
+359,Apartment,Ghazni,Ghazni,Rawza,2,152,60762.66,309.74,2026-11-28,For Sale,33.536587,68.440816
+360,Apartment,Kandahar,Kandahar,Loy Wala,2,64,25442.84,173.42,2025-07-11,Off Market,31.627802,65.75323
+361,Apartment,Herat,Herat,Jebrael,5,191,109430.31,877.52,2025-07-02,For Sale,34.338368,62.218029
+362,Apartment,Kabul,Kabul,Shahr-e-Naw,4,100,67840.64,555.37,2026-03-13,For Sale,34.56057,69.190032
+363,Commercial,Kabul,Kabul,Shahr-e-Naw,0,383,561746.17,2726.98,2025-11-08,Rented,34.544064,69.193145
+364,Villa,Ghazni,Ghazni,City Center,4,272,174637.96,1302.17,2025-12-05,For Sale,33.550057,68.435233
+365,Apartment,Jalalabad,Nangarhar,Farm Hada,1,63,30144.97,230.36,2025-06-05,Sold,34.436428,70.435406
+366,House,Bamyan,Bamyan,City Center,2,208,78517.01,697.26,2025-04-11,For Sale,34.841222,67.829698
+367,House,Kabul,Kabul,Shahr-e-Naw,1,127,175491.91,1569.58,2026-07-17,For Sale,34.555656,69.215287
+368,House,Kandahar,Kandahar,Aino Mina,2,180,104619.77,756.3,2025-08-08,Sold,31.622831,65.739279
+369,Apartment,Kandahar,Kandahar,Aino Mina,2,192,87570.99,550.12,2026-10-31,For Sale,31.632428,65.749656
+370,Apartment,Bamyan,Bamyan,City Center,4,289,129271.8,657.47,2025-01-12,For Sale,34.829834,67.831124
+371,Apartment,Kandahar,Kandahar,City Center,4,69,41640.8,266.47,2025-05-19,Sold,31.62298,65.751658
+372,Apartment,Ghazni,Ghazni,City Center,5,196,100081.44,865.26,2025-06-09,For Sale,33.552013,68.43875
+373,Apartment,Bamyan,Bamyan,City Center,1,88,27964.63,154.51,2026-09-10,For Sale,34.819454,67.827116
+374,House,Mazar-i-Sharif,Balkh,City Center,5,197,168007.8,1113.68,2025-01-29,Sold,36.702598,67.104466
+375,House,Herat,Herat,Jebrael,5,115,112621.63,930.4,2026-02-06,For Sale,34.360849,62.229294
+376,Apartment,Ghazni,Ghazni,City Center,5,202,92013.32,559.47,2025-10-14,For Sale,33.547166,68.452647
+377,House,Jalalabad,Nangarhar,Behsud,2,227,127940.7,611.03,2026-05-02,Sold,34.422784,70.437496
+378,Villa,Kunduz,Kunduz,City Center,5,200,155085.87,869.0,2025-04-01,For Sale,36.706091,68.866567
+379,Apartment,Bamyan,Bamyan,Bamyan Valley,5,119,39446.3,189.66,2025-07-22,Rented,34.817263,67.821723
+380,Apartment,Jalalabad,Nangarhar,Behsud,2,288,170416.72,940.62,2026-10-30,Rented,34.438062,70.450592
+381,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,150,146609.04,739.02,2025-10-18,For Sale,34.550926,69.202207
+382,Commercial,Bamyan,Bamyan,City Center,0,176,97778.81,927.02,2025-10-10,Sold,34.832168,67.820985
+383,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,268,306798.69,1483.66,2025-07-18,For Sale,36.682129,67.093981
+384,House,Herat,Herat,Jebrael,3,223,223615.11,1154.85,2025-08-15,For Sale,34.366893,62.190904
+385,House,Kabul,Kabul,Shahr-e-Naw,4,92,97386.78,764.75,2026-09-22,Rented,34.557062,69.178565
+386,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,47,23032.77,209.44,2025-05-17,For Sale,36.71189,67.114658
+387,Apartment,Herat,Herat,Darwaza Khosh,3,49,32942.79,277.78,2026-10-30,Rented,34.378645,62.196462
+388,Apartment,Herat,Herat,Jebrael,3,199,165000.87,980.58,2025-04-20,For Sale,34.345071,62.208123
+389,Apartment,Mazar-i-Sharif,Balkh,City Center,2,230,144574.88,654.08,2025-09-23,Rented,36.710477,67.119481
+390,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,242,267815.44,2328.38,2025-08-17,For Sale,36.729388,67.098613
+391,House,Herat,Herat,Old City,4,231,142137.35,1142.15,2025-10-25,Rented,34.35456,62.212479
+392,House,Ghazni,Ghazni,Rawza,3,184,96536.1,600.07,2025-08-16,Rented,33.535348,68.435739
+393,Apartment,Bamyan,Bamyan,Bamyan Valley,3,100,32495.78,283.89,2026-04-16,For Sale,34.832115,67.828515
+394,Apartment,Kabul,Kabul,Wazir Akbar Khan,2,74,67813.66,521.12,2025-05-18,For Sale,34.563067,69.19029
+395,Villa,Kabul,Kabul,Wazir Akbar Khan,3,54,80742.7,660.27,2025-06-12,Sold,34.554813,69.200896
+396,Apartment,Kunduz,Kunduz,City Center,2,190,86091.03,521.09,2025-05-04,Sold,36.706685,68.871237
+397,House,Herat,Herat,Old City,5,140,134803.59,1039.83,2026-06-04,Rented,34.348719,62.227046
+398,House,Bamyan,Bamyan,Bamyan Valley,4,146,61620.07,459.41,2026-01-10,Rented,34.806236,67.835682
+399,House,Kabul,Kabul,Dasht-e-Barchi,3,61,54361.02,359.75,2025-06-16,Sold,34.556271,69.22073
+400,House,Kabul,Kabul,Karte 3,5,307,379243.47,3578.49,2026-04-01,Off Market,34.569729,69.210579
+401,House,Ghazni,Ghazni,Rawza,2,182,72190.38,395.67,2026-07-05,Sold,33.55025,68.43837
+402,Apartment,Jalalabad,Nangarhar,City Center,3,222,142535.12,740.23,2025-05-03,For Sale,34.425284,70.474609
+403,Apartment,Bamyan,Bamyan,City Center,3,295,116550.44,847.83,2025-08-05,Rented,34.820949,67.835358
+404,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,96,66594.92,521.78,2025-04-05,Sold,36.729888,67.11605
+405,Apartment,Kabul,Kabul,Dasht-e-Barchi,1,96,79511.51,454.45,2025-03-05,Rented,34.558393,69.204792
+406,Apartment,Ghazni,Ghazni,City Center,3,203,94293.16,895.6,2025-03-10,For Sale,33.554997,68.421719
+407,House,Kabul,Kabul,Macrorayan,3,155,202175.64,974.91,2026-10-07,Sold,34.542165,69.207111
+408,House,Kunduz,Kunduz,Khanabad Road,2,115,61459.08,490.54,2025-07-20,For Sale,36.722964,68.8608
+409,Apartment,Mazar-i-Sharif,Balkh,City Center,1,254,185597.43,1258.39,2025-04-17,Rented,36.732303,67.104088
+410,Apartment,Ghazni,Ghazni,City Center,2,307,154992.8,844.77,2026-02-21,For Sale,33.549781,68.435534
+411,Apartment,Kunduz,Kunduz,Khanabad Road,4,215,113802.59,800.44,2026-02-09,For Sale,36.739069,68.871429
+412,House,Mazar-i-Sharif,Balkh,City Center,3,297,271631.69,1434.14,2026-03-25,For Sale,36.737133,67.108459
+413,House,Kabul,Kabul,Shahr-e-Naw,3,159,160485.48,1362.47,2025-04-22,For Sale,34.558235,69.232109
+414,Apartment,Kandahar,Kandahar,Loy Wala,4,199,138032.28,718.82,2025-09-14,Sold,31.61619,65.740097
+415,House,Bamyan,Bamyan,City Center,5,206,99313.9,864.09,2025-03-24,Sold,34.818989,67.826192
+416,Apartment,Mazar-i-Sharif,Balkh,City Center,3,169,80298.77,422.7,2026-10-17,For Sale,36.715536,67.112229
+417,Villa,Herat,Herat,Old City,4,49,44252.93,282.97,2025-03-13,For Sale,34.352832,62.22015
+418,Apartment,Kabul,Kabul,Shahr-e-Naw,5,98,73005.84,593.42,2026-06-17,Sold,34.560119,69.209314
+419,House,Bamyan,Bamyan,City Center,1,210,96654.45,666.99,2025-02-26,Off Market,34.832482,67.845359
+420,House,Ghazni,Ghazni,City Center,3,143,75403.05,352.73,2025-08-27,For Sale,33.55686,68.46683
+421,Apartment,Ghazni,Ghazni,City Center,1,89,46595.73,315.86,2025-01-28,For Sale,33.560303,68.427345
+422,House,Mazar-i-Sharif,Balkh,Rawza,4,47,38614.14,313.5,2026-06-01,Rented,36.707068,67.107514
+423,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,204,132363.65,637.84,2026-05-14,Rented,36.701389,67.123262
+424,Apartment,Jalalabad,Nangarhar,City Center,2,275,175471.99,1348.41,2025-03-17,For Sale,34.435191,70.446876
+425,House,Ghazni,Ghazni,Rawza,2,226,109886.11,1021.03,2026-07-09,For Sale,33.546955,68.453964
+426,Apartment,Kandahar,Kandahar,City Center,4,267,178593.18,1649.08,2025-02-21,Off Market,31.645488,65.743743
+427,Apartment,Herat,Herat,Gulha,2,293,163889.04,1082.86,2026-03-31,For Sale,34.346114,62.210751
+428,Commercial,Jalalabad,Nangarhar,City Center,0,402,227420.39,1476.61,2025-12-14,Rented,34.431183,70.461377
+429,Commercial,Kunduz,Kunduz,Khanabad Road,0,248,146923.88,726.82,2026-09-27,For Sale,36.746762,68.859475
+430,Apartment,Kabul,Kabul,Karte 3,3,153,122301.6,651.03,2025-05-12,Sold,34.543112,69.229939
+431,House,Kunduz,Kunduz,City Center,3,110,70894.36,605.15,2026-07-29,For Sale,36.725973,68.874986
+432,House,Kabul,Kabul,Karte 3,1,273,268349.58,1441.48,2026-11-27,Rented,34.548431,69.195239
+433,House,Ghazni,Ghazni,City Center,4,268,153910.58,1236.8,2026-03-27,Sold,33.555789,68.418538
+434,House,Kandahar,Kandahar,Loy Wala,1,171,80824.99,401.04,2025-05-14,For Sale,31.619266,65.741996
+435,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,66,69419.59,363.69,2025-11-12,For Sale,36.722503,67.127533
+436,Apartment,Mazar-i-Sharif,Balkh,City Center,3,198,130813.15,941.79,2026-03-06,Sold,36.724385,67.118169
+437,Apartment,Kunduz,Kunduz,City Center,3,190,103997.72,652.01,2025-08-03,Sold,36.725857,68.858478
+438,Apartment,Jalalabad,Nangarhar,City Center,1,143,67221.32,586.09,2026-09-14,Off Market,34.468982,70.459092
+439,Apartment,Kunduz,Kunduz,Khanabad Road,3,302,102437.83,695.99,2026-03-06,Rented,36.729765,68.876836
+440,Apartment,Herat,Herat,Jebrael,1,249,144508.77,790.26,2025-01-25,For Sale,34.386352,62.214631
+441,Apartment,Herat,Herat,Gulha,3,305,247056.42,2323.9,2025-12-29,Sold,34.353366,62.202808
+442,House,Bamyan,Bamyan,City Center,5,258,92005.01,798.57,2025-03-29,Sold,34.838274,67.816662
+443,Apartment,Kandahar,Kandahar,Loy Wala,3,184,115456.94,995.6,2026-09-13,For Sale,31.618678,65.748937
+444,House,Kandahar,Kandahar,Loy Wala,1,226,168379.56,1480.8,2025-04-25,For Sale,31.637551,65.749255
+445,Commercial,Kunduz,Kunduz,Khanabad Road,0,126,93102.44,770.93,2026-02-10,For Sale,36.728434,68.870549
+446,House,Kabul,Kabul,Dasht-e-Barchi,3,45,61237.08,449.26,2025-10-06,Off Market,34.551996,69.182198
+447,House,Bamyan,Bamyan,Bamyan Valley,5,301,142947.1,806.92,2025-11-03,For Sale,34.832917,67.81592
+448,Apartment,Herat,Herat,Gulha,3,76,45002.03,313.34,2026-05-31,Rented,34.366237,62.184495
+449,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,200,208796.1,1088.87,2025-10-31,For Sale,34.559113,69.202695
+450,House,Kabul,Kabul,Macrorayan,2,201,169492.96,1554.11,2025-02-01,For Sale,34.559454,69.175984
+451,House,Herat,Herat,Old City,5,272,171577.1,860.05,2025-06-25,Sold,34.352264,62.199249
+452,House,Kandahar,Kandahar,Loy Wala,5,117,79717.29,693.55,2025-06-15,For Sale,31.637766,65.73213
+453,Apartment,Bamyan,Bamyan,City Center,5,208,85858.16,472.61,2025-09-22,For Sale,34.822133,67.828416
+454,Villa,Ghazni,Ghazni,City Center,4,228,140216.97,793.89,2026-10-28,Sold,33.573023,68.446811
+455,Apartment,Ghazni,Ghazni,City Center,4,129,46726.51,395.59,2026-04-17,Sold,33.55327,68.414925
+456,Apartment,Kabul,Kabul,Wazir Akbar Khan,4,180,171486.91,1625.5,2026-05-22,Rented,34.551099,69.206292
+457,Apartment,Jalalabad,Nangarhar,City Center,3,133,69741.93,341.12,2026-01-08,For Sale,34.430043,70.434178
+458,House,Ghazni,Ghazni,City Center,3,223,117714.42,959.55,2026-04-16,For Sale,33.570623,68.422932
+459,House,Mazar-i-Sharif,Balkh,City Center,1,129,71492.74,522.67,2025-08-11,For Sale,36.721254,67.108978
+460,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,315,301479.55,1741.95,2026-04-10,Rented,36.704951,67.108457
+461,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,55,25201.14,149.32,2026-06-14,Rented,36.742737,67.131079
+462,Apartment,Kunduz,Kunduz,City Center,3,211,100537.06,551.01,2026-03-17,For Sale,36.724811,68.873671
+463,Apartment,Jalalabad,Nangarhar,Behsud,2,65,36228.45,182.68,2025-06-13,Rented,34.434803,70.435818
+464,Villa,Kabul,Kabul,Karte 3,1,168,261817.64,1213.47,2025-03-03,Rented,34.545835,69.202504
+465,House,Kandahar,Kandahar,City Center,4,267,162159.73,793.71,2026-08-12,For Sale,31.628591,65.747074
+466,House,Kabul,Kabul,Shahr-e-Naw,3,283,285768.13,1736.19,2025-09-29,For Sale,34.555134,69.20553
+467,House,Ghazni,Ghazni,City Center,5,256,155613.7,847.8,2025-08-17,For Sale,33.532782,68.418362
+468,Villa,Kandahar,Kandahar,Aino Mina,1,314,340760.87,2885.73,2025-09-25,For Sale,31.619846,65.719452
+469,Apartment,Kunduz,Kunduz,City Center,1,121,64916.53,551.58,2026-03-23,Sold,36.734566,68.875422
+470,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,133,139757.77,965.07,2026-03-23,Sold,34.535769,69.217196
+471,Commercial,Kunduz,Kunduz,City Center,0,83,46853.11,319.14,2025-10-04,For Sale,36.725273,68.884458
+472,Apartment,Kandahar,Kandahar,Aino Mina,3,144,87515.28,809.98,2026-08-18,For Sale,31.630848,65.739262
+473,House,Ghazni,Ghazni,City Center,3,63,34295.69,182.13,2026-11-17,For Sale,33.577444,68.421126
+474,House,Bamyan,Bamyan,City Center,5,234,118380.02,795.31,2025-11-01,Rented,34.819972,67.829625
+475,Commercial,Kandahar,Kandahar,City Center,0,319,286798.67,2317.76,2025-06-16,Sold,31.60708,65.755308
+476,Apartment,Kabul,Kabul,Dasht-e-Barchi,5,69,49289.63,381.26,2026-09-02,For Sale,34.54162,69.211708
+477,House,Kabul,Kabul,Shahr-e-Naw,1,294,370000.97,2147.43,2025-01-21,Off Market,34.571479,69.189516
+478,Apartment,Kunduz,Kunduz,City Center,1,273,147481.59,693.46,2026-06-23,Rented,36.749076,68.871161
+479,Apartment,Ghazni,Ghazni,Rawza,2,106,51593.02,473.1,2025-03-03,For Sale,33.559269,68.408534
+480,Apartment,Herat,Herat,Gulha,2,230,165204.4,1419.97,2025-11-13,Sold,34.349522,62.197462
+481,House,Kabul,Kabul,Karte 3,3,240,215485.06,1231.67,2026-05-14,For Sale,34.590043,69.208062
+482,Villa,Herat,Herat,Jebrael,5,110,95878.38,844.16,2026-08-10,For Sale,34.352679,62.210443
+483,House,Kabul,Kabul,Karte 3,3,148,128339.27,941.55,2026-08-01,Rented,34.562637,69.203087
+484,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,242,105986.48,749.1,2026-06-04,Rented,36.715351,67.116488
+485,House,Ghazni,Ghazni,Rawza,2,217,107473.1,597.05,2026-07-27,Rented,33.547382,68.422159
+486,Villa,Jalalabad,Nangarhar,Behsud,4,208,169430.38,796.02,2025-04-15,Rented,34.447079,70.434957
+487,Apartment,Bamyan,Bamyan,City Center,2,160,46286.14,233.56,2026-05-10,Rented,34.820656,67.835914
+488,House,Kunduz,Kunduz,City Center,5,128,73622.73,353.66,2026-08-14,Rented,36.727309,68.841233
+489,Apartment,Mazar-i-Sharif,Balkh,City Center,5,277,134958.25,862.04,2025-09-10,For Sale,36.685236,67.10732
+490,House,Jalalabad,Nangarhar,City Center,3,61,47324.16,246.93,2025-04-26,Sold,34.428559,70.456676
+491,Villa,Mazar-i-Sharif,Balkh,City Center,1,318,245112.29,2260.08,2025-04-18,For Sale,36.703542,67.107931
+492,House,Jalalabad,Nangarhar,Farm Hada,2,206,108882.28,759.05,2026-07-11,Sold,34.401345,70.448824
+493,House,Ghazni,Ghazni,City Center,2,48,18474.59,116.0,2025-09-01,Off Market,33.553167,68.42904
+494,House,Ghazni,Ghazni,Rawza,5,261,160318.97,1382.58,2025-05-01,For Sale,33.554295,68.445235
+495,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,135,68019.24,335.11,2026-03-02,For Sale,36.705814,67.124088
+496,House,Kabul,Kabul,Shahr-e-Naw,2,239,245656.74,1109.32,2026-05-23,For Sale,34.546759,69.177416
+497,House,Jalalabad,Nangarhar,City Center,5,272,132313.22,1195.15,2025-06-26,Off Market,34.411623,70.438928
+498,Apartment,Kandahar,Kandahar,City Center,4,117,74805.87,340.54,2025-12-01,Sold,31.647734,65.728988
+499,Villa,Kandahar,Kandahar,Loy Wala,3,298,284027.12,1641.36,2026-11-26,Rented,31.629445,65.736591
+500,Villa,Kabul,Kabul,Wazir Akbar Khan,5,299,419537.45,2287.87,2025-03-15,Off Market,34.54865,69.196388
+501,Commercial,Kunduz,Kunduz,City Center,0,207,109568.21,571.32,2026-10-11,Sold,36.718279,68.87892
+502,Villa,Mazar-i-Sharif,Balkh,Rawza,5,140,94954.25,822.5,2026-04-13,Rented,36.71912,67.094046
+503,Apartment,Kunduz,Kunduz,City Center,5,175,66697.5,477.84,2026-01-01,Sold,36.729381,68.888544
+504,House,Ghazni,Ghazni,City Center,3,68,24770.33,225.58,2026-07-05,For Sale,33.544093,68.440813
+505,House,Ghazni,Ghazni,Rawza,4,181,67705.69,426.48,2025-06-13,For Sale,33.566775,68.453272
+506,Apartment,Ghazni,Ghazni,City Center,5,143,61529.62,348.3,2025-09-23,Rented,33.558725,68.426323
+507,House,Kabul,Kabul,Wazir Akbar Khan,1,272,338750.51,2178.32,2025-06-26,Sold,34.575909,69.204253
+508,House,Mazar-i-Sharif,Balkh,Rawza,4,204,127472.66,718.06,2025-06-14,Sold,36.698811,67.100688
+509,Commercial,Kunduz,Kunduz,Khanabad Road,0,333,253512.06,2270.23,2025-11-16,Sold,36.747181,68.846682
+510,House,Kandahar,Kandahar,Aino Mina,2,294,159139.99,1017.22,2025-03-31,For Sale,31.625749,65.727138
+511,House,Kandahar,Kandahar,Loy Wala,5,124,64879.28,518.8,2026-09-08,Sold,31.634494,65.756149
+512,House,Jalalabad,Nangarhar,City Center,4,56,28315.73,232.39,2025-04-17,For Sale,34.437498,70.442701
+513,Apartment,Mazar-i-Sharif,Balkh,City Center,4,178,79089.69,725.68,2026-03-12,For Sale,36.714812,67.092229
+514,House,Ghazni,Ghazni,Rawza,3,123,45236.85,217.78,2026-01-30,Off Market,33.548022,68.440418
+515,Commercial,Herat,Herat,Gulha,0,499,398095.9,2868.82,2025-12-28,For Sale,34.358989,62.216515
+516,Apartment,Kandahar,Kandahar,Loy Wala,2,147,77285.88,580.25,2025-09-14,Sold,31.617904,65.72829
+517,Villa,Kunduz,Kunduz,City Center,5,225,117725.91,735.84,2025-01-12,Sold,36.727943,68.862895
+518,Commercial,Kabul,Kabul,Wazir Akbar Khan,0,108,145041.25,713.82,2025-02-25,For Sale,34.55318,69.209298
+519,Apartment,Jalalabad,Nangarhar,City Center,5,181,68431.68,345.3,2026-02-06,Rented,34.410762,70.442489
+520,Apartment,Kunduz,Kunduz,City Center,2,52,27522.52,250.09,2026-03-23,For Sale,36.741333,68.8738
+521,Villa,Kandahar,Kandahar,Loy Wala,3,53,44713.5,387.37,2026-05-30,Off Market,31.632664,65.739372
+522,House,Ghazni,Ghazni,Rawza,2,46,20431.54,100.38,2026-03-29,For Sale,33.563815,68.409541
+523,House,Kandahar,Kandahar,City Center,1,250,140245.95,1213.18,2025-03-15,For Sale,31.622383,65.738182
+524,Apartment,Bamyan,Bamyan,City Center,1,194,77687.14,412.19,2025-07-23,For Sale,34.806322,67.829878
+525,House,Kabul,Kabul,Shahr-e-Naw,2,260,271121.33,2134.53,2025-05-12,Rented,34.553185,69.218461
+526,House,Ghazni,Ghazni,City Center,3,244,86308.86,777.52,2025-08-13,For Sale,33.558521,68.406893
+527,Apartment,Mazar-i-Sharif,Balkh,City Center,5,79,59290.41,380.29,2025-08-04,Rented,36.713293,67.101217
+528,House,Bamyan,Bamyan,Bamyan Valley,3,210,74285.44,566.8,2025-05-06,Sold,34.809559,67.825784
+529,Commercial,Kabul,Kabul,Dasht-e-Barchi,0,489,669058.35,4718.26,2026-07-16,Rented,34.553784,69.206469
+530,House,Herat,Herat,Gulha,5,178,113582.79,536.06,2026-07-10,For Sale,34.337551,62.188746
+531,Apartment,Jalalabad,Nangarhar,City Center,5,153,58186.0,310.25,2026-07-02,For Sale,34.436709,70.439281
+532,Apartment,Bamyan,Bamyan,Bamyan Valley,1,317,129402.31,1199.72,2025-04-23,Off Market,34.814352,67.833707
+533,House,Kunduz,Kunduz,Khanabad Road,2,183,76492.0,670.99,2025-01-25,For Sale,36.727019,68.89241
+534,Apartment,Ghazni,Ghazni,City Center,4,123,61104.95,329.79,2025-04-18,Rented,33.544793,68.426842
+535,Apartment,Bamyan,Bamyan,City Center,2,238,70409.55,389.67,2025-02-10,Sold,34.813376,67.836166
+536,Apartment,Herat,Herat,Gulha,4,229,140163.12,1123.57,2026-07-09,For Sale,34.344578,62.238994
+537,Apartment,Herat,Herat,Darwaza Khosh,4,258,154364.75,809.99,2026-02-24,For Sale,34.360014,62.209952
+538,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,119,54883.29,435.93,2025-11-30,Rented,36.734297,67.134527
+539,Apartment,Ghazni,Ghazni,City Center,3,102,29889.89,154.01,2026-03-27,For Sale,33.551567,68.400659
+540,Apartment,Jalalabad,Nangarhar,Behsud,2,182,121843.91,614.23,2025-03-24,Rented,34.44488,70.447707
+541,Villa,Mazar-i-Sharif,Balkh,City Center,3,224,189671.77,1773.76,2026-08-01,For Sale,36.709954,67.111865
+542,Apartment,Ghazni,Ghazni,City Center,3,266,95306.81,815.86,2026-10-21,For Sale,33.558788,68.42415
+543,Apartment,Ghazni,Ghazni,City Center,4,280,147032.86,699.82,2025-06-04,Off Market,33.578048,68.431541
+544,Apartment,Bamyan,Bamyan,City Center,1,140,43680.7,403.05,2025-10-12,For Sale,34.811173,67.823992
+545,Apartment,Ghazni,Ghazni,City Center,4,134,43540.41,312.67,2026-01-22,For Sale,33.530111,68.41135
+546,House,Bamyan,Bamyan,City Center,2,226,122267.72,861.77,2025-03-23,Rented,34.833196,67.825989
+547,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,209,147828.1,1145.71,2026-03-20,Sold,36.713052,67.131117
+548,Villa,Herat,Herat,Jebrael,4,260,238392.25,1683.44,2025-05-28,Sold,34.353479,62.199225
+549,House,Herat,Herat,Gulha,1,98,90154.92,747.27,2026-06-01,For Sale,34.359239,62.200524
+550,House,Mazar-i-Sharif,Balkh,Rawza,4,226,163066.44,1138.58,2026-08-03,For Sale,36.694987,67.089286
+551,Apartment,Bamyan,Bamyan,City Center,2,144,60617.12,528.97,2025-12-04,For Sale,34.827905,67.809535
+552,Villa,Kandahar,Kandahar,Aino Mina,5,285,216555.93,1559.76,2026-06-21,Sold,31.613181,65.733194
+553,Apartment,Kunduz,Kunduz,Khanabad Road,5,121,48975.96,361.86,2025-03-11,For Sale,36.717414,68.874193
+554,House,Kabul,Kabul,Dasht-e-Barchi,2,212,288540.7,2603.68,2026-07-21,Sold,34.568979,69.205525
+555,Apartment,Ghazni,Ghazni,City Center,1,71,29060.62,206.54,2025-09-14,Off Market,33.563844,68.433665
+556,Apartment,Bamyan,Bamyan,Bamyan Valley,4,311,122784.89,1083.09,2025-08-05,For Sale,34.820144,67.828434
+557,Villa,Kandahar,Kandahar,Aino Mina,3,250,246638.57,2110.05,2026-03-14,Rented,31.624811,65.741674
+558,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,158,141794.78,781.02,2026-03-02,For Sale,34.557551,69.187912
+559,Apartment,Mazar-i-Sharif,Balkh,City Center,5,124,65677.7,338.5,2026-03-05,Sold,36.716857,67.107315
+560,House,Kandahar,Kandahar,Aino Mina,3,87,47958.8,230.65,2025-04-05,For Sale,31.624218,65.753706
+561,Commercial,Herat,Herat,Darwaza Khosh,0,345,365807.8,3228.55,2026-09-27,Sold,34.339625,62.20732
+562,House,Kabul,Kabul,Macrorayan,2,173,222526.41,1686.48,2026-10-02,Rented,34.557452,69.187182
+563,House,Herat,Herat,Jebrael,2,187,150092.95,1413.21,2025-10-16,For Sale,34.363006,62.221292
+564,House,Herat,Herat,Jebrael,4,189,110713.71,680.75,2025-09-27,Sold,34.362341,62.182713
+565,Commercial,Herat,Herat,Gulha,0,288,194710.68,1162.27,2026-09-05,For Sale,34.341328,62.211248
+566,House,Bamyan,Bamyan,Bamyan Valley,5,292,161773.62,867.19,2026-03-29,Off Market,34.822277,67.825255
+567,Apartment,Kandahar,Kandahar,City Center,2,92,59243.69,507.72,2026-09-19,Rented,31.643773,65.745092
+568,Commercial,Kabul,Kabul,Wazir Akbar Khan,0,351,369749.06,1922.43,2025-12-10,For Sale,34.53332,69.210396
+569,House,Kunduz,Kunduz,City Center,1,203,119368.0,622.79,2026-03-14,Off Market,36.729602,68.860949
+570,Commercial,Ghazni,Ghazni,Rawza,0,233,129772.13,663.18,2026-10-04,Rented,33.543537,68.421472
+571,House,Jalalabad,Nangarhar,Behsud,5,132,64016.94,292.12,2025-03-29,For Sale,34.409113,70.436864
+572,Villa,Kunduz,Kunduz,City Center,4,55,38196.96,255.04,2025-04-24,Rented,36.721452,68.890418
+573,Apartment,Herat,Herat,Gulha,3,281,244805.21,1536.86,2026-03-12,Rented,34.379475,62.200377
+574,House,Kabul,Kabul,Karte 3,4,148,164954.55,1201.49,2026-09-28,Rented,34.542957,69.195432
+575,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,260,179361.98,893.04,2026-10-26,Rented,36.694649,67.123649
+576,Apartment,Ghazni,Ghazni,City Center,3,145,49154.17,306.53,2026-03-15,Rented,33.551419,68.438758
+577,Commercial,Kabul,Kabul,Macrorayan,0,418,658308.7,3171.06,2026-06-30,Rented,34.561548,69.192364
+578,Commercial,Herat,Herat,Gulha,0,276,309772.87,2073.06,2026-04-18,For Sale,34.356001,62.206296
+579,House,Bamyan,Bamyan,City Center,3,53,17453.13,138.89,2025-01-21,Rented,34.813348,67.814405
+580,House,Ghazni,Ghazni,City Center,2,67,40490.67,264.8,2026-04-11,Sold,33.551414,68.403626
+581,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,239,164098.89,1243.79,2026-04-03,Rented,36.710794,67.114395
+582,House,Kabul,Kabul,Dasht-e-Barchi,5,179,160300.48,1313.96,2025-10-18,Rented,34.545182,69.195875
+583,Apartment,Kabul,Kabul,Shahr-e-Naw,4,298,321021.17,2291.48,2025-07-23,For Sale,34.568152,69.216848
+584,Apartment,Kunduz,Kunduz,City Center,5,79,36475.81,288.16,2025-10-30,For Sale,36.723115,68.869867
+585,House,Kunduz,Kunduz,Khanabad Road,3,265,145790.88,1350.71,2025-01-15,For Sale,36.71059,68.869694
+586,House,Bamyan,Bamyan,City Center,2,303,108576.33,515.63,2025-12-28,For Sale,34.838604,67.843351
+587,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,220,139379.09,1124.03,2026-09-03,Rented,36.710893,67.113995
+588,Villa,Kunduz,Kunduz,City Center,1,271,206655.38,1700.18,2026-07-01,For Sale,36.721514,68.855175
+589,Apartment,Ghazni,Ghazni,City Center,3,222,81523.79,372.61,2025-05-15,For Sale,33.561871,68.422876
+590,Villa,Kunduz,Kunduz,City Center,4,289,246822.86,1192.43,2025-05-31,Rented,36.723028,68.872355
+591,House,Kandahar,Kandahar,Loy Wala,4,234,112971.35,986.16,2026-05-02,For Sale,31.62394,65.736433
+592,House,Jalalabad,Nangarhar,City Center,4,304,210674.2,1899.22,2025-04-06,Sold,34.439354,70.433715
+593,House,Kandahar,Kandahar,Loy Wala,2,165,128027.11,1071.36,2025-03-15,Off Market,31.636189,65.732916
+594,Apartment,Herat,Herat,Old City,1,132,105196.23,591.54,2025-09-03,For Sale,34.358333,62.182658
+595,Apartment,Kunduz,Kunduz,Khanabad Road,4,178,58661.22,310.91,2025-11-11,Sold,36.714703,68.878402
+596,Villa,Mazar-i-Sharif,Balkh,City Center,5,211,152341.7,1280.09,2025-05-25,For Sale,36.727374,67.100814
+597,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,317,172813.39,1186.49,2026-08-24,Rented,36.723808,67.120389
+598,Apartment,Kandahar,Kandahar,Loy Wala,4,229,101814.43,677.34,2025-11-13,Rented,31.638097,65.738314
+599,Apartment,Kunduz,Kunduz,City Center,2,302,153354.55,983.35,2025-06-13,Sold,36.722421,68.861361
+600,Apartment,Ghazni,Ghazni,Rawza,5,304,104428.44,513.53,2025-03-23,For Sale,33.569462,68.414523
+601,Commercial,Jalalabad,Nangarhar,Behsud,0,152,106051.63,589.73,2026-11-13,Off Market,34.447261,70.448783
+602,Apartment,Kunduz,Kunduz,Khanabad Road,3,65,21799.73,171.7,2026-02-02,For Sale,36.706297,68.848719
+603,Villa,Jalalabad,Nangarhar,City Center,3,92,90342.37,742.02,2026-04-22,For Sale,34.424809,70.448868
+604,House,Jalalabad,Nangarhar,Behsud,5,177,105459.22,759.67,2025-11-27,For Sale,34.465486,70.449534
+605,Commercial,Herat,Herat,Gulha,0,271,257913.63,1669.83,2025-03-27,For Sale,34.364298,62.190092
+606,Apartment,Bamyan,Bamyan,Bamyan Valley,5,85,30028.21,256.39,2026-03-06,For Sale,34.814631,67.829538
+607,Apartment,Kandahar,Kandahar,City Center,3,305,160468.94,1455.24,2025-06-27,For Sale,31.630925,65.720477
+608,Apartment,Kandahar,Kandahar,City Center,5,274,150656.23,1094.08,2026-05-27,For Sale,31.635673,65.732845
+609,Apartment,Bamyan,Bamyan,City Center,1,134,57588.7,404.59,2026-02-11,Sold,34.819106,67.825784
+610,Apartment,Herat,Herat,Jebrael,2,231,145932.22,680.9,2026-03-25,For Sale,34.362802,62.198555
+611,Apartment,Ghazni,Ghazni,City Center,2,109,39185.25,314.45,2025-12-29,Sold,33.524468,68.456257
+612,House,Kandahar,Kandahar,City Center,4,75,36642.35,277.26,2025-08-07,Rented,31.626057,65.747074
+613,Apartment,Kabul,Kabul,Shahr-e-Naw,3,206,178956.09,1292.4,2026-01-04,Rented,34.572596,69.205581
+614,Apartment,Herat,Herat,Old City,4,135,94180.59,456.63,2025-07-15,Sold,34.344395,62.215334
+615,House,Kabul,Kabul,Macrorayan,2,104,83314.23,657.92,2026-06-24,For Sale,34.55912,69.194533
+616,House,Herat,Herat,Old City,5,78,54516.65,444.53,2026-11-20,Rented,34.358296,62.206904
+617,House,Mazar-i-Sharif,Balkh,Rawza,1,45,28544.76,267.81,2026-11-06,For Sale,36.719156,67.106637
+618,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,105,63479.89,335.18,2026-09-21,Rented,36.707402,67.126011
+619,Apartment,Kunduz,Kunduz,Khanabad Road,4,89,35030.45,183.13,2026-06-04,Sold,36.725894,68.870461
+620,Apartment,Ghazni,Ghazni,Rawza,1,118,38524.12,180.61,2025-02-02,Off Market,33.550015,68.413384
+621,House,Bamyan,Bamyan,City Center,2,249,80268.78,483.41,2025-07-14,For Sale,34.795416,67.830792
+622,House,Mazar-i-Sharif,Balkh,Rawza,3,72,45106.82,203.01,2026-11-23,For Sale,36.714116,67.116954
+623,House,Jalalabad,Nangarhar,Behsud,2,313,201664.99,1713.52,2026-05-05,For Sale,34.444187,70.443098
+624,Commercial,Ghazni,Ghazni,Rawza,0,591,396895.47,2646.8,2026-07-16,Sold,33.556888,68.423039
+625,Apartment,Jalalabad,Nangarhar,Behsud,1,146,72354.41,634.86,2026-07-04,For Sale,34.418395,70.460795
+626,Commercial,Herat,Herat,Gulha,0,588,447257.45,2713.67,2025-08-22,Sold,34.35294,62.21624
+627,Apartment,Kunduz,Kunduz,City Center,4,117,41730.57,202.62,2025-04-02,Off Market,36.723507,68.860374
+628,Apartment,Kabul,Kabul,Karte 3,4,139,99909.14,906.49,2025-02-01,Sold,34.543689,69.2136
+629,House,Kandahar,Kandahar,Aino Mina,4,102,55986.87,269.79,2025-07-15,Sold,31.623136,65.740217
+630,Apartment,Kandahar,Kandahar,Aino Mina,1,82,45727.89,278.95,2025-09-27,Sold,31.637786,65.714306
+631,Villa,Kunduz,Kunduz,City Center,5,112,89299.4,519.7,2026-05-25,For Sale,36.710072,68.862398
+632,Apartment,Kunduz,Kunduz,City Center,1,167,85027.65,439.03,2025-10-16,For Sale,36.734229,68.866724
+633,House,Ghazni,Ghazni,City Center,1,109,55969.95,267.55,2026-06-14,For Sale,33.563476,68.433924
+634,Apartment,Jalalabad,Nangarhar,Behsud,2,131,54948.5,267.92,2026-05-09,Sold,34.43397,70.430276
+635,Apartment,Ghazni,Ghazni,Rawza,3,129,48070.74,311.78,2025-03-28,Rented,33.55481,68.419317
+636,House,Mazar-i-Sharif,Balkh,City Center,3,286,174546.55,1473.71,2025-07-05,Sold,36.709257,67.104219
+637,Apartment,Ghazni,Ghazni,Rawza,2,279,106608.22,577.83,2026-01-24,Rented,33.551008,68.443611
+638,House,Jalalabad,Nangarhar,City Center,4,271,186525.95,989.51,2026-09-07,For Sale,34.455633,70.462163
+639,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,196,147791.97,667.89,2026-06-23,Rented,36.713572,67.106771
+640,Villa,Mazar-i-Sharif,Balkh,City Center,5,120,115662.23,779.66,2026-08-23,For Sale,36.699375,67.097343
+641,Villa,Kandahar,Kandahar,Loy Wala,5,226,232840.38,1856.27,2026-06-13,For Sale,31.613864,65.731873
+642,House,Herat,Herat,Old City,5,297,276378.4,1727.33,2026-06-24,For Sale,34.358645,62.193269
+643,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,316,246089.16,1690.44,2026-07-02,For Sale,36.712825,67.101075
+644,House,Kabul,Kabul,Wazir Akbar Khan,4,149,207605.76,1969.39,2026-03-31,Rented,34.568077,69.23013
+645,House,Ghazni,Ghazni,City Center,3,235,96559.23,436.02,2025-10-11,Sold,33.531643,68.415783
+646,Apartment,Ghazni,Ghazni,Rawza,4,164,49156.81,323.54,2026-01-22,For Sale,33.544598,68.429058
+647,Apartment,Kunduz,Kunduz,Khanabad Road,4,216,76660.92,675.7,2026-02-28,For Sale,36.718994,68.876385
+648,House,Ghazni,Ghazni,Rawza,2,119,58055.98,402.36,2026-09-07,For Sale,33.558499,68.422482
+649,House,Mazar-i-Sharif,Balkh,Rawza,4,188,143314.27,738.8,2025-01-21,Sold,36.686027,67.094532
+650,Apartment,Bamyan,Bamyan,Bamyan Valley,3,91,31674.14,222.36,2026-04-08,Sold,34.823786,67.825832
+651,House,Jalalabad,Nangarhar,Behsud,3,264,144197.13,836.02,2026-11-28,For Sale,34.437615,70.448711
+652,Apartment,Kabul,Kabul,Dasht-e-Barchi,4,198,166552.59,1387.82,2025-10-27,Rented,34.558672,69.211317
+653,Apartment,Bamyan,Bamyan,City Center,1,226,102168.45,965.62,2025-09-07,Sold,34.807888,67.819522
+654,Apartment,Herat,Herat,Jebrael,3,60,41374.13,208.45,2026-08-15,Rented,34.369959,62.190928
+655,Commercial,Bamyan,Bamyan,City Center,0,337,147930.35,1029.95,2026-11-05,Rented,34.817611,67.821976
+656,Apartment,Herat,Herat,Gulha,3,206,126607.23,754.84,2025-08-10,For Sale,34.33555,62.197374
+657,Commercial,Kandahar,Kandahar,Aino Mina,0,77,47815.13,307.02,2025-08-03,Sold,31.639113,65.731821
+658,Apartment,Kabul,Kabul,Dasht-e-Barchi,5,245,226513.18,1414.74,2026-11-17,For Sale,34.557121,69.186694
+659,House,Kandahar,Kandahar,Aino Mina,2,106,86266.52,704.91,2026-05-28,Sold,31.659145,65.746992
+660,House,Ghazni,Ghazni,City Center,4,198,109544.65,629.29,2025-03-05,Sold,33.552319,68.443962
+661,Apartment,Jalalabad,Nangarhar,City Center,3,52,19993.52,120.95,2026-06-26,Rented,34.446512,70.424536
+662,Apartment,Mazar-i-Sharif,Balkh,City Center,5,294,203017.89,1568.85,2025-10-04,For Sale,36.694145,67.095058
+663,Apartment,Kandahar,Kandahar,City Center,2,208,83417.74,691.63,2025-11-07,Off Market,31.64055,65.732177
+664,Apartment,Ghazni,Ghazni,Rawza,2,178,84027.13,409.69,2026-03-28,Sold,33.553082,68.423407
+665,Apartment,Bamyan,Bamyan,Bamyan Valley,5,258,116976.18,749.88,2025-02-10,Sold,34.844916,67.843258
+666,Commercial,Kandahar,Kandahar,City Center,0,488,307616.14,2773.39,2025-07-02,Rented,31.60689,65.748779
+667,House,Jalalabad,Nangarhar,Farm Hada,3,235,113829.14,568.92,2025-01-08,Off Market,34.430152,70.445231
+668,Apartment,Herat,Herat,Gulha,5,275,233262.24,1278.35,2025-05-20,Rented,34.347881,62.235518
+669,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,297,268218.28,2133.27,2026-03-07,For Sale,34.543127,69.194442
+670,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,303,136276.18,1282.13,2025-04-24,For Sale,36.700694,67.107868
+671,House,Bamyan,Bamyan,City Center,4,127,66311.8,373.15,2025-06-30,Off Market,34.810466,67.836775
+672,House,Kandahar,Kandahar,City Center,1,317,177441.96,1406.19,2026-10-21,Sold,31.652019,65.719552
+673,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,139,109995.67,944.46,2026-01-21,Rented,36.710867,67.128055
+674,Apartment,Kandahar,Kandahar,Loy Wala,5,296,187399.48,850.42,2026-06-05,For Sale,31.63652,65.737449
+675,Apartment,Herat,Herat,Old City,1,234,117692.68,975.31,2026-09-23,For Sale,34.345637,62.212911
+676,Apartment,Kandahar,Kandahar,City Center,5,258,139654.99,678.0,2025-07-04,Sold,31.626486,65.751647
+677,House,Bamyan,Bamyan,Bamyan Valley,5,177,70427.46,447.41,2026-11-20,Off Market,34.792094,67.830953
+678,Apartment,Bamyan,Bamyan,Bamyan Valley,1,286,132061.9,948.5,2025-05-26,For Sale,34.817263,67.827651
+679,Apartment,Kunduz,Kunduz,Khanabad Road,2,109,49205.3,223.78,2026-01-31,Rented,36.721599,68.90193
+680,House,Kabul,Kabul,Wazir Akbar Khan,2,263,286071.67,1559.67,2025-01-20,Off Market,34.557479,69.184557
+681,Apartment,Kandahar,Kandahar,Aino Mina,3,86,52381.77,344.63,2026-01-28,Off Market,31.616062,65.737726
+682,House,Ghazni,Ghazni,Rawza,2,103,39392.26,189.25,2025-07-04,Sold,33.549375,68.409913
+683,Apartment,Herat,Herat,Jebrael,4,53,40474.15,240.52,2026-11-15,For Sale,34.353814,62.198852
+684,Villa,Kandahar,Kandahar,Aino Mina,4,230,197297.6,1407.61,2026-05-10,Rented,31.609469,65.737975
+685,House,Kabul,Kabul,Shahr-e-Naw,3,235,308978.5,1865.98,2026-06-08,Rented,34.547206,69.21771
+686,House,Kunduz,Kunduz,City Center,1,128,78255.72,731.45,2025-09-08,For Sale,36.748542,68.860915
+687,Apartment,Bamyan,Bamyan,City Center,5,297,131912.14,926.2,2026-06-16,Sold,34.824836,67.827612
+688,House,Kabul,Kabul,Wazir Akbar Khan,5,53,51717.67,402.59,2025-12-13,For Sale,34.541478,69.184733
+689,Commercial,Ghazni,Ghazni,Rawza,0,132,70041.23,445.52,2025-12-05,For Sale,33.54882,68.425147
+690,House,Herat,Herat,Gulha,5,291,247030.89,2290.73,2025-10-16,For Sale,34.367411,62.202049
+691,House,Kabul,Kabul,Wazir Akbar Khan,2,297,316424.16,1854.3,2025-05-18,Sold,34.576778,69.181166
+692,Apartment,Kandahar,Kandahar,Loy Wala,5,143,90871.15,609.67,2026-07-06,Sold,31.624119,65.769132
+693,Apartment,Bamyan,Bamyan,City Center,2,265,85137.67,528.08,2025-08-12,Sold,34.807874,67.833874
+694,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,195,164077.86,1496.41,2026-10-08,Sold,34.565523,69.183225
+695,Apartment,Herat,Herat,Jebrael,3,311,190989.32,1733.84,2026-01-13,For Sale,34.35957,62.198164
+696,Apartment,Mazar-i-Sharif,Balkh,City Center,1,291,201255.37,1383.81,2025-03-27,Rented,36.691334,67.114321
+697,Apartment,Bamyan,Bamyan,Bamyan Valley,5,82,25682.85,138.78,2025-02-23,For Sale,34.825623,67.829694
+698,Apartment,Kandahar,Kandahar,Loy Wala,5,162,96032.49,558.11,2026-04-07,Rented,31.623902,65.747192
+699,Apartment,Kandahar,Kandahar,City Center,1,117,77515.21,440.31,2025-03-13,Rented,31.62077,65.766054
+700,Apartment,Ghazni,Ghazni,City Center,3,292,113531.83,536.07,2026-10-28,Rented,33.559199,68.427762
+701,House,Bamyan,Bamyan,Bamyan Valley,1,73,35566.91,178.33,2025-09-17,Sold,34.811346,67.820679
+702,Apartment,Herat,Herat,Jebrael,1,284,169034.63,1099.52,2026-10-02,Sold,34.342706,62.217304
+703,Apartment,Herat,Herat,Gulha,2,141,103440.45,788.31,2025-12-12,For Sale,34.379524,62.209672
+704,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,223,159041.01,968.78,2026-09-13,Sold,36.713885,67.126869
+705,Commercial,Kunduz,Kunduz,Khanabad Road,0,369,212915.22,1893.33,2026-01-26,For Sale,36.737692,68.876793
+706,Apartment,Ghazni,Ghazni,City Center,4,129,57455.56,455.49,2026-11-23,Sold,33.545918,68.432434
+707,Commercial,Kunduz,Kunduz,Khanabad Road,0,345,245537.25,2222.93,2025-07-26,For Sale,36.726786,68.854009
+708,Villa,Herat,Herat,Old City,5,285,366772.37,2491.86,2025-01-04,Sold,34.375798,62.202031
+709,House,Kandahar,Kandahar,City Center,2,120,64310.91,460.64,2025-06-26,Rented,31.614621,65.718656
+710,House,Mazar-i-Sharif,Balkh,City Center,5,304,219080.81,2043.31,2026-03-12,Rented,36.713918,67.092314
+711,Apartment,Herat,Herat,Jebrael,5,235,165426.76,915.8,2026-09-09,Rented,34.359099,62.203374
+712,Apartment,Jalalabad,Nangarhar,Behsud,4,294,144925.47,895.44,2026-11-30,Off Market,34.432917,70.454564
+713,House,Kunduz,Kunduz,City Center,4,126,66188.96,302.08,2026-09-08,For Sale,36.723621,68.880052
+714,Villa,Kandahar,Kandahar,Aino Mina,4,177,123437.97,704.82,2026-03-27,For Sale,31.617205,65.736767
+715,Apartment,Mazar-i-Sharif,Balkh,City Center,5,56,28160.99,258.42,2026-03-23,Off Market,36.690439,67.11543
+716,Apartment,Ghazni,Ghazni,Rawza,5,262,123448.02,752.85,2025-04-04,Rented,33.542017,68.443293
+717,House,Kandahar,Kandahar,Aino Mina,5,222,131956.69,827.42,2026-04-02,For Sale,31.647665,65.729872
+718,Apartment,Kabul,Kabul,Wazir Akbar Khan,5,234,178872.06,809.56,2025-04-16,Sold,34.54794,69.217113
+719,Apartment,Ghazni,Ghazni,Rawza,3,114,37006.67,212.05,2025-12-31,Rented,33.549852,68.442063
+720,Apartment,Kandahar,Kandahar,Loy Wala,1,125,76556.4,585.59,2026-06-07,Sold,31.632361,65.729279
+721,Apartment,Herat,Herat,Jebrael,2,266,164189.82,1521.58,2025-08-16,For Sale,34.348065,62.207378
+722,Apartment,Kabul,Kabul,Karte 3,2,273,320661.72,2193.78,2026-01-04,Sold,34.547197,69.198448
+723,Apartment,Kabul,Kabul,Dasht-e-Barchi,3,318,296905.61,1785.26,2026-02-21,For Sale,34.545653,69.184199
+724,Villa,Kunduz,Kunduz,Khanabad Road,2,67,45976.18,214.86,2025-11-30,For Sale,36.735654,68.86234
+725,Apartment,Bamyan,Bamyan,Bamyan Valley,4,139,51258.89,323.02,2025-11-30,Sold,34.824904,67.83846
+726,Apartment,Herat,Herat,Darwaza Khosh,2,143,80621.82,501.96,2025-07-09,Rented,34.387981,62.220603
+727,Apartment,Kunduz,Kunduz,City Center,5,121,58432.87,271.91,2026-08-26,Sold,36.723769,68.860908
+728,Apartment,Jalalabad,Nangarhar,Farm Hada,2,145,66677.77,407.19,2026-04-24,For Sale,34.425532,70.429998
+729,Apartment,Bamyan,Bamyan,City Center,3,62,23067.51,132.33,2026-03-29,For Sale,34.838141,67.832285
+730,House,Herat,Herat,Old City,4,80,53359.21,319.24,2026-02-01,Rented,34.37343,62.191105
+731,Apartment,Kandahar,Kandahar,City Center,3,195,95418.45,799.28,2026-09-07,Off Market,31.642693,65.755508
+732,Apartment,Kandahar,Kandahar,Aino Mina,2,121,70227.62,341.55,2026-01-13,For Sale,31.657762,65.760515
+733,Apartment,Bamyan,Bamyan,City Center,1,223,102444.06,657.96,2025-06-12,Rented,34.826598,67.842589
+734,Villa,Herat,Herat,Gulha,1,101,92234.42,725.33,2026-06-07,Sold,34.352646,62.183622
+735,Apartment,Herat,Herat,Old City,5,286,228251.55,1341.15,2025-08-07,For Sale,34.341125,62.22751
+736,House,Kunduz,Kunduz,City Center,4,288,137807.01,1264.08,2026-02-23,Rented,36.737087,68.862544
+737,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,67,56445.68,257.6,2026-01-07,For Sale,34.546884,69.219036
+738,House,Bamyan,Bamyan,City Center,3,308,161605.48,1324.78,2025-09-13,For Sale,34.822518,67.838455
+739,Apartment,Jalalabad,Nangarhar,Farm Hada,3,244,131898.25,1128.57,2025-05-24,Rented,34.42455,70.447598
+740,Apartment,Bamyan,Bamyan,City Center,2,79,29195.35,134.09,2026-02-24,Sold,34.84626,67.845915
+741,House,Herat,Herat,Gulha,3,100,103521.86,566.51,2026-05-14,For Sale,34.339437,62.198791
+742,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,260,158873.27,1168.26,2025-02-17,Sold,36.716377,67.106078
+743,Apartment,Kunduz,Kunduz,Khanabad Road,3,309,127089.37,882.02,2025-04-21,Sold,36.734396,68.869253
+744,Apartment,Bamyan,Bamyan,City Center,2,231,108885.21,1002.18,2026-06-29,For Sale,34.842707,67.852383
+745,Apartment,Kunduz,Kunduz,City Center,3,222,106704.75,988.48,2025-09-10,Sold,36.726007,68.879237
+746,Apartment,Ghazni,Ghazni,Rawza,1,106,51620.31,332.86,2025-09-10,Sold,33.539047,68.425517
+747,Villa,Jalalabad,Nangarhar,Farm Hada,4,74,67011.97,384.39,2025-04-26,Sold,34.436148,70.448187
+748,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,215,102309.3,636.99,2025-10-02,Rented,36.720659,67.113271
+749,Villa,Kandahar,Kandahar,City Center,5,248,171364.04,1421.39,2025-12-11,Sold,31.632625,65.723727
+750,Apartment,Kabul,Kabul,Macrorayan,4,117,130918.27,912.41,2026-01-08,Off Market,34.544745,69.209341
+751,Apartment,Ghazni,Ghazni,Rawza,5,302,145259.19,824.82,2025-03-21,For Sale,33.561684,68.421595
+752,House,Kabul,Kabul,Wazir Akbar Khan,4,176,227535.11,1806.82,2025-06-13,Sold,34.550002,69.211193
+753,House,Bamyan,Bamyan,City Center,1,88,32894.42,217.61,2026-02-23,Sold,34.834906,67.834261
+754,Apartment,Jalalabad,Nangarhar,Farm Hada,1,303,177263.08,867.62,2025-06-12,Sold,34.424299,70.458408
+755,House,Kandahar,Kandahar,Aino Mina,3,228,186983.82,1023.3,2025-04-23,Off Market,31.635412,65.719576
+756,House,Jalalabad,Nangarhar,Behsud,5,100,45100.05,326.54,2025-07-24,For Sale,34.432384,70.441447
+757,Apartment,Herat,Herat,Darwaza Khosh,5,237,167112.05,1021.71,2025-06-16,For Sale,34.339374,62.194158
+758,Villa,Kabul,Kabul,Dasht-e-Barchi,1,300,482116.39,3814.97,2025-06-14,For Sale,34.558939,69.199893
+759,Commercial,Bamyan,Bamyan,Bamyan Valley,0,322,164691.38,899.14,2026-10-24,For Sale,34.839715,67.826482
+760,House,Kandahar,Kandahar,Loy Wala,1,115,75575.05,638.65,2025-06-11,For Sale,31.617704,65.72743
+761,House,Bamyan,Bamyan,Bamyan Valley,5,49,28063.34,198.82,2025-09-21,Sold,34.824415,67.811542
+762,Apartment,Jalalabad,Nangarhar,City Center,3,179,87046.8,817.3,2025-10-13,Off Market,34.457047,70.448309
+763,Apartment,Mazar-i-Sharif,Balkh,City Center,4,275,133892.85,956.96,2026-07-05,For Sale,36.718832,67.108087
+764,Apartment,Bamyan,Bamyan,City Center,3,91,42399.68,325.46,2026-08-06,For Sale,34.821742,67.827586
+765,House,Mazar-i-Sharif,Balkh,City Center,5,74,63907.04,296.78,2025-03-29,Rented,36.724074,67.104163
+766,House,Jalalabad,Nangarhar,Behsud,5,170,102449.92,614.64,2025-04-13,Off Market,34.451871,70.428083
+767,Villa,Bamyan,Bamyan,Bamyan Valley,4,159,80407.21,412.96,2025-08-25,For Sale,34.837029,67.839763
+768,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,69,61607.18,351.29,2026-10-02,Sold,36.704193,67.091508
+769,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,55,24006.82,180.62,2025-01-07,Rented,36.714895,67.093173
+770,Villa,Bamyan,Bamyan,City Center,1,299,163484.67,1312.09,2026-05-22,Rented,34.84718,67.840139
+771,Apartment,Herat,Herat,Jebrael,3,130,63758.66,434.34,2025-11-17,For Sale,34.363976,62.181835
+772,House,Kabul,Kabul,Karte 3,4,193,176528.62,1662.65,2025-03-15,Sold,34.546628,69.213366
+773,Villa,Herat,Herat,Old City,3,65,80130.39,540.28,2026-09-05,Off Market,34.381369,62.191673
+774,Apartment,Kandahar,Kandahar,Loy Wala,1,258,178591.06,1582.02,2025-11-28,Sold,31.625016,65.724342
+775,Villa,Bamyan,Bamyan,City Center,1,268,145201.54,1213.46,2025-04-09,Sold,34.82671,67.831678
+776,Commercial,Bamyan,Bamyan,Bamyan Valley,0,333,199417.94,1813.28,2025-02-20,Sold,34.823476,67.82664
+777,Villa,Kabul,Kabul,Dasht-e-Barchi,2,172,244337.38,1331.83,2026-09-14,Sold,34.54116,69.202215
+778,Villa,Ghazni,Ghazni,City Center,1,72,40509.17,203.06,2026-04-19,For Sale,33.534877,68.408974
+779,House,Mazar-i-Sharif,Balkh,Rawza,5,210,133778.67,1080.38,2026-06-15,Rented,36.723554,67.121252
+780,House,Kandahar,Kandahar,Loy Wala,3,176,101874.4,673.98,2025-06-01,Rented,31.616526,65.752728
+781,Apartment,Kunduz,Kunduz,City Center,3,90,28905.75,153.73,2025-12-14,For Sale,36.72615,68.868475
+782,Villa,Kabul,Kabul,Wazir Akbar Khan,3,238,429381.56,3552.21,2025-12-13,For Sale,34.574385,69.209023
+783,Apartment,Ghazni,Ghazni,City Center,2,157,81833.78,569.96,2026-04-22,Rented,33.572744,68.437548
+784,Villa,Mazar-i-Sharif,Balkh,City Center,5,218,248613.13,2018.85,2026-10-02,For Sale,36.709358,67.097625
+785,House,Jalalabad,Nangarhar,Behsud,5,249,184497.9,1696.54,2026-09-13,For Sale,34.43582,70.415481
+786,Commercial,Herat,Herat,Gulha,0,174,185627.79,1544.19,2026-01-24,Rented,34.353293,62.206911
+787,House,Jalalabad,Nangarhar,Farm Hada,3,263,197980.41,1520.74,2025-02-11,Rented,34.456356,70.442082
+788,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,275,175118.47,1388.54,2025-11-25,Sold,36.719799,67.102729
+789,House,Bamyan,Bamyan,City Center,2,125,68095.87,625.46,2026-06-18,For Sale,34.813736,67.830384
+790,Apartment,Kunduz,Kunduz,City Center,3,104,51967.33,245.78,2025-04-28,For Sale,36.763025,68.846244
+791,Apartment,Ghazni,Ghazni,Rawza,2,187,66353.6,457.98,2026-07-11,For Sale,33.555116,68.435134
+792,Apartment,Kandahar,Kandahar,Loy Wala,3,286,160596.47,1225.88,2025-09-29,For Sale,31.625186,65.733452
+793,Apartment,Kandahar,Kandahar,Aino Mina,4,285,199466.96,1235.7,2025-03-31,For Sale,31.635521,65.741164
+794,House,Bamyan,Bamyan,Bamyan Valley,1,194,71556.81,563.92,2025-02-07,Sold,34.831434,67.811746
+795,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,145,75121.75,700.46,2026-09-22,For Sale,36.694297,67.095644
+796,House,Ghazni,Ghazni,Rawza,4,162,96679.59,550.5,2026-01-12,For Sale,33.549871,68.417966
+797,House,Ghazni,Ghazni,Rawza,1,101,58167.12,416.75,2025-05-11,Sold,33.550957,68.422849
+798,Apartment,Kabul,Kabul,Shahr-e-Naw,2,120,92715.18,878.58,2025-12-18,Rented,34.561329,69.237474
+799,Apartment,Herat,Herat,Darwaza Khosh,1,253,172961.98,786.74,2026-11-22,For Sale,34.333575,62.224413
+800,Apartment,Herat,Herat,Darwaza Khosh,4,269,169674.4,1231.46,2025-06-24,For Sale,34.353279,62.197312
+801,Villa,Kandahar,Kandahar,Loy Wala,3,260,252433.12,2282.1,2025-12-30,For Sale,31.623121,65.750953
+802,Apartment,Mazar-i-Sharif,Balkh,City Center,3,211,109842.43,499.3,2025-07-17,Off Market,36.737938,67.121087
+803,House,Jalalabad,Nangarhar,Behsud,1,121,59107.3,278.55,2025-10-11,Rented,34.423927,70.45258
+804,House,Kandahar,Kandahar,Aino Mina,3,147,109692.66,960.69,2026-10-28,Sold,31.619848,65.696574
+805,Apartment,Jalalabad,Nangarhar,Behsud,1,201,124218.68,909.19,2025-05-02,For Sale,34.436501,70.444694
+806,House,Bamyan,Bamyan,City Center,3,95,47050.69,306.8,2026-09-21,For Sale,34.799868,67.812728
+807,Apartment,Herat,Herat,Old City,4,255,173160.2,1092.36,2026-08-23,For Sale,34.35136,62.20024
+808,Apartment,Kandahar,Kandahar,Loy Wala,2,237,106870.06,1005.05,2026-08-28,Sold,31.619082,65.722059
+809,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,244,231845.16,1958.39,2026-05-26,Sold,36.702476,67.113055
+810,Apartment,Ghazni,Ghazni,Rawza,5,108,49244.85,389.85,2025-08-28,For Sale,33.559729,68.419777
+811,Apartment,Kabul,Kabul,Wazir Akbar Khan,2,227,202116.14,1661.99,2025-08-29,Off Market,34.556244,69.204421
+812,Apartment,Jalalabad,Nangarhar,Farm Hada,5,235,129480.19,736.31,2025-09-23,Rented,34.46244,70.448219
+813,House,Kunduz,Kunduz,City Center,4,190,92123.66,606.29,2025-07-24,Sold,36.741712,68.881351
+814,Villa,Kunduz,Kunduz,Khanabad Road,1,139,112453.42,766.76,2026-10-24,For Sale,36.749151,68.889133
+815,Apartment,Bamyan,Bamyan,City Center,4,249,96807.02,676.04,2025-04-30,For Sale,34.830653,67.843614
+816,Apartment,Ghazni,Ghazni,City Center,2,240,124756.9,729.33,2026-10-22,For Sale,33.559533,68.437813
+817,Apartment,Jalalabad,Nangarhar,Farm Hada,2,263,105601.13,991.45,2025-06-12,Sold,34.426176,70.461714
+818,Villa,Ghazni,Ghazni,Rawza,1,143,73049.52,341.79,2025-11-29,Rented,33.571816,68.417136
+819,House,Herat,Herat,Darwaza Khosh,2,84,76801.49,628.13,2025-11-01,For Sale,34.34596,62.208912
+820,House,Kabul,Kabul,Wazir Akbar Khan,1,182,157018.51,736.94,2026-07-05,Off Market,34.566616,69.216685
+821,Apartment,Ghazni,Ghazni,City Center,1,294,95119.84,852.04,2025-04-09,Rented,33.5514,68.422803
+822,Apartment,Jalalabad,Nangarhar,Behsud,4,291,172044.48,1185.19,2025-05-18,For Sale,34.440395,70.470319
+823,House,Herat,Herat,Jebrael,3,45,42133.59,324.63,2026-12-01,Sold,34.347896,62.196483
+824,House,Ghazni,Ghazni,Rawza,3,47,16518.26,139.17,2025-09-17,Off Market,33.545032,68.427116
+825,House,Kandahar,Kandahar,Loy Wala,2,186,101438.85,850.44,2025-08-12,Rented,31.631553,65.731781
+826,Apartment,Bamyan,Bamyan,Bamyan Valley,5,166,49096.79,378.42,2026-07-16,Rented,34.835973,67.813812
+827,Apartment,Herat,Herat,Darwaza Khosh,5,241,210348.65,1872.04,2025-10-04,Rented,34.360072,62.222852
+828,Apartment,Kabul,Kabul,Dasht-e-Barchi,4,78,60144.88,348.45,2026-01-14,Rented,34.557367,69.214976
+829,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,124,92265.81,857.22,2025-06-08,Sold,36.725505,67.11338
+830,Apartment,Kunduz,Kunduz,City Center,1,265,148269.22,1148.85,2025-01-31,Off Market,36.719342,68.862824
+831,Apartment,Kunduz,Kunduz,Khanabad Road,3,51,21659.45,190.31,2025-03-20,Rented,36.744027,68.863574
+832,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,252,260925.39,1519.43,2025-06-17,Rented,34.568001,69.220688
+833,Apartment,Ghazni,Ghazni,Rawza,2,169,82232.56,588.22,2025-05-09,For Sale,33.55452,68.445202
+834,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,309,226274.54,1486.14,2026-09-08,Rented,36.713409,67.113881
+835,House,Kunduz,Kunduz,City Center,2,286,143291.29,701.94,2025-08-28,For Sale,36.725281,68.88424
+836,Apartment,Kabul,Kabul,Dasht-e-Barchi,1,137,136155.31,974.31,2026-04-11,Sold,34.564229,69.199691
+837,Villa,Jalalabad,Nangarhar,Behsud,5,253,162615.66,1336.16,2025-08-01,For Sale,34.437018,70.437184
+838,Apartment,Jalalabad,Nangarhar,Farm Hada,1,304,139803.02,1161.07,2025-10-26,For Sale,34.447478,70.454662
+839,House,Ghazni,Ghazni,Rawza,3,263,162527.53,975.2,2026-03-29,For Sale,33.562983,68.439079
+840,House,Ghazni,Ghazni,Rawza,5,114,59236.02,492.04,2026-08-13,For Sale,33.547391,68.412665
+841,Apartment,Jalalabad,Nangarhar,Farm Hada,4,128,59168.4,507.95,2026-01-14,Sold,34.417928,70.441065
+842,Apartment,Kunduz,Kunduz,Khanabad Road,2,257,103922.99,821.93,2026-03-11,For Sale,36.73275,68.865657
+843,House,Kunduz,Kunduz,Khanabad Road,5,144,85485.25,468.78,2026-11-14,For Sale,36.740315,68.870627
+844,House,Jalalabad,Nangarhar,City Center,1,261,170795.16,962.71,2025-04-25,Off Market,34.433827,70.450288
+845,Apartment,Kabul,Kabul,Karte 3,5,238,285332.39,1334.7,2026-07-28,For Sale,34.559273,69.202398
+846,House,Jalalabad,Nangarhar,City Center,2,147,83770.33,627.26,2026-02-12,Sold,34.447022,70.454188
+847,House,Mazar-i-Sharif,Balkh,Rawza,3,244,195448.12,1149.77,2025-10-21,For Sale,36.683573,67.124817
+848,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,240,249489.9,2142.45,2026-02-02,Rented,34.560587,69.195001
+849,Apartment,Kunduz,Kunduz,Khanabad Road,5,164,51661.95,373.3,2026-07-24,For Sale,36.731952,68.856957
+850,Villa,Mazar-i-Sharif,Balkh,City Center,2,155,170512.4,824.16,2025-03-31,For Sale,36.699888,67.119167
+851,Apartment,Jalalabad,Nangarhar,Farm Hada,1,233,116466.45,585.62,2026-02-18,Sold,34.441749,70.462222
+852,Commercial,Ghazni,Ghazni,Rawza,0,227,145271.42,712.51,2026-10-02,Rented,33.55614,68.431002
+853,Apartment,Jalalabad,Nangarhar,Behsud,3,286,159875.68,856.9,2026-01-13,Sold,34.442429,70.468208
+854,Apartment,Herat,Herat,Jebrael,4,154,129146.83,905.69,2025-07-06,For Sale,34.359207,62.205241
+855,House,Jalalabad,Nangarhar,Farm Hada,2,122,73898.73,417.84,2026-06-14,For Sale,34.444166,70.452589
+856,House,Jalalabad,Nangarhar,Farm Hada,3,153,87059.71,568.49,2025-03-25,Rented,34.440266,70.463312
+857,Apartment,Kabul,Kabul,Dasht-e-Barchi,3,177,185712.45,866.48,2025-07-05,Off Market,34.544442,69.198211
+858,Apartment,Kabul,Kabul,Macrorayan,3,167,184574.96,1338.37,2026-03-07,Rented,34.556205,69.204397
+859,House,Bamyan,Bamyan,City Center,4,308,113694.81,535.74,2025-10-15,Off Market,34.79517,67.821411
+860,Villa,Kandahar,Kandahar,Loy Wala,1,194,117634.12,980.6,2025-08-13,For Sale,31.637125,65.739057
+861,Apartment,Kunduz,Kunduz,City Center,1,170,71720.84,452.47,2026-07-08,Sold,36.736789,68.874328
+862,Apartment,Jalalabad,Nangarhar,Farm Hada,4,225,85888.08,765.15,2025-01-10,Off Market,34.438752,70.453072
+863,Villa,Jalalabad,Nangarhar,Farm Hada,5,73,50214.87,347.83,2026-11-14,Rented,34.438828,70.433462
+864,Apartment,Herat,Herat,Jebrael,2,81,58503.11,337.55,2026-07-06,For Sale,34.364577,62.198916
+865,Apartment,Kabul,Kabul,Macrorayan,2,78,80856.23,618.87,2025-01-29,For Sale,34.550373,69.212379
+866,Apartment,Kunduz,Kunduz,Khanabad Road,4,109,36538.84,231.31,2025-07-26,For Sale,36.753321,68.884954
+867,Apartment,Kabul,Kabul,Shahr-e-Naw,3,153,125377.67,828.5,2025-02-28,For Sale,34.565764,69.20381
+868,Commercial,Kunduz,Kunduz,City Center,0,490,274528.36,1503.13,2025-04-09,Off Market,36.724731,68.881156
+869,Apartment,Jalalabad,Nangarhar,Behsud,5,250,99782.51,612.93,2025-10-28,Sold,34.426688,70.428985
+870,House,Kandahar,Kandahar,City Center,3,111,59980.76,340.41,2025-11-22,Sold,31.621319,65.745276
+871,Apartment,Jalalabad,Nangarhar,Farm Hada,5,288,161978.06,1182.28,2026-08-24,Sold,34.433374,70.454451
+872,Apartment,Jalalabad,Nangarhar,Behsud,5,238,132051.27,890.65,2025-06-08,For Sale,34.428122,70.45773
+873,Apartment,Bamyan,Bamyan,City Center,4,188,72472.08,511.22,2025-12-30,For Sale,34.821621,67.828589
+874,Apartment,Herat,Herat,Jebrael,3,135,84279.64,386.21,2025-04-24,Off Market,34.355619,62.201654
+875,Apartment,Bamyan,Bamyan,Bamyan Valley,1,232,75068.53,664.26,2026-07-13,Rented,34.821542,67.821974
+876,Apartment,Herat,Herat,Gulha,1,173,132416.66,831.78,2025-08-31,Off Market,34.353332,62.196363
+877,Apartment,Kandahar,Kandahar,Loy Wala,1,261,152953.04,1276.36,2026-10-05,For Sale,31.630314,65.735963
+878,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,274,187073.8,1303.8,2026-11-28,For Sale,36.71487,67.125176
+879,House,Ghazni,Ghazni,Rawza,1,120,67921.02,342.55,2026-05-27,Sold,33.560167,68.44934
+880,House,Kunduz,Kunduz,City Center,5,203,134508.56,1198.79,2025-05-26,Sold,36.739637,68.875202
+881,House,Herat,Herat,Jebrael,2,51,34033.9,269.58,2025-04-19,For Sale,34.341716,62.219963
+882,Apartment,Kabul,Kabul,Shahr-e-Naw,3,202,169100.13,1475.79,2025-10-24,Sold,34.565514,69.226412
+883,Apartment,Kabul,Kabul,Shahr-e-Naw,1,271,320566.9,3004.26,2025-01-01,Off Market,34.56869,69.219735
+884,House,Kunduz,Kunduz,City Center,2,278,112980.14,556.21,2025-08-19,Rented,36.720789,68.880772
+885,House,Jalalabad,Nangarhar,City Center,4,70,48974.99,258.32,2026-02-05,For Sale,34.424994,70.427689
+886,Apartment,Jalalabad,Nangarhar,Behsud,1,159,95856.03,829.82,2026-07-24,Sold,34.443542,70.453906
+887,House,Herat,Herat,Gulha,3,53,53437.62,312.42,2025-11-30,Sold,34.351211,62.211844
+888,Apartment,Bamyan,Bamyan,City Center,4,139,57309.25,480.25,2025-07-11,For Sale,34.801268,67.835812
+889,Apartment,Ghazni,Ghazni,Rawza,3,140,52354.51,330.8,2026-03-09,For Sale,33.565162,68.431509
+890,Villa,Jalalabad,Nangarhar,Farm Hada,1,153,117212.62,631.06,2026-11-07,Off Market,34.425286,70.433349
+891,Apartment,Jalalabad,Nangarhar,City Center,1,223,150119.61,1177.99,2026-06-21,Sold,34.405019,70.457796
+892,House,Kunduz,Kunduz,City Center,4,272,152947.47,1056.66,2025-10-11,Rented,36.734357,68.866741
+893,House,Bamyan,Bamyan,City Center,4,203,86066.18,771.6,2025-04-21,Rented,34.828179,67.834769
+894,Apartment,Kunduz,Kunduz,City Center,4,258,137697.58,985.5,2026-05-27,Rented,36.71687,68.864853
+895,Commercial,Bamyan,Bamyan,Bamyan Valley,0,263,159612.84,869.44,2026-06-30,Rented,34.816146,67.800733
+896,Villa,Ghazni,Ghazni,Rawza,5,294,231218.83,1651.13,2025-03-02,Rented,33.565777,68.429715
+897,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,125,95269.67,445.22,2026-05-29,Sold,36.685019,67.120827
+898,Apartment,Kabul,Kabul,Macrorayan,2,198,197331.99,1002.51,2026-05-29,Off Market,34.564582,69.213668
+899,Villa,Mazar-i-Sharif,Balkh,Rawza,1,249,211472.96,1933.33,2025-10-20,For Sale,36.724327,67.102967
+900,Apartment,Mazar-i-Sharif,Balkh,City Center,4,207,157338.76,1417.19,2025-10-17,For Sale,36.693668,67.115012
+901,House,Ghazni,Ghazni,City Center,3,297,163716.55,900.72,2025-06-24,For Sale,33.575089,68.431025
+902,Villa,Kandahar,Kandahar,Loy Wala,3,61,52003.99,492.88,2025-12-13,Rented,31.619062,65.736381
+903,Apartment,Bamyan,Bamyan,City Center,1,240,83594.16,480.06,2026-09-25,For Sale,34.811589,67.812571
+904,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,399,304095.07,2076.19,2025-01-26,Off Market,36.708567,67.120326
+905,Apartment,Bamyan,Bamyan,City Center,4,80,27069.19,201.03,2026-11-21,Off Market,34.83079,67.819689
+906,Commercial,Kandahar,Kandahar,Loy Wala,0,282,190631.09,963.66,2026-07-27,Rented,31.624617,65.734821
+907,House,Kabul,Kabul,Shahr-e-Naw,3,264,323814.72,2741.89,2025-10-26,Rented,34.557279,69.218941
+908,Apartment,Mazar-i-Sharif,Balkh,City Center,4,232,129044.52,1079.42,2026-09-07,For Sale,36.694584,67.107243
+909,Apartment,Kabul,Kabul,Wazir Akbar Khan,1,136,164418.3,1328.45,2026-11-05,For Sale,34.564336,69.223925
+910,Apartment,Kabul,Kabul,Macrorayan,4,122,116485.2,957.9,2026-11-09,Rented,34.565577,69.213628
+911,Apartment,Ghazni,Ghazni,City Center,4,143,53474.25,257.35,2025-08-28,For Sale,33.558923,68.422472
+912,House,Bamyan,Bamyan,City Center,2,263,84906.46,633.57,2025-01-30,For Sale,34.83222,67.806154
+913,Apartment,Jalalabad,Nangarhar,City Center,3,312,138422.07,955.97,2025-01-17,For Sale,34.44902,70.429068
+914,Apartment,Jalalabad,Nangarhar,Behsud,5,139,66257.25,350.23,2026-10-15,Sold,34.435063,70.457005
+915,Commercial,Jalalabad,Nangarhar,Behsud,0,296,177887.34,1207.03,2026-08-23,Rented,34.419606,70.44861
+916,House,Herat,Herat,Gulha,3,278,213508.94,1882.59,2026-01-21,Sold,34.344198,62.211248
+917,Apartment,Jalalabad,Nangarhar,Behsud,4,232,108663.91,626.85,2026-06-03,Sold,34.447672,70.435548
+918,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,248,134897.92,1094.15,2026-09-05,For Sale,36.700478,67.112301
+919,Villa,Kunduz,Kunduz,City Center,4,90,69924.55,382.34,2025-10-29,Sold,36.747159,68.86916
+920,Apartment,Kabul,Kabul,Wazir Akbar Khan,5,275,208762.72,1711.27,2025-11-07,Sold,34.550373,69.226516
+921,Villa,Bamyan,Bamyan,City Center,3,54,25295.1,123.83,2025-02-06,For Sale,34.823909,67.822642
+922,Apartment,Kabul,Kabul,Karte 3,2,60,65752.78,438.26,2025-02-10,Sold,34.556231,69.23412
+923,Apartment,Ghazni,Ghazni,City Center,5,144,75478.81,578.12,2026-01-25,For Sale,33.533962,68.418426
+924,Apartment,Kabul,Kabul,Macrorayan,4,178,149832.62,1032.6,2026-04-24,Off Market,34.53298,69.218647
+925,Apartment,Ghazni,Ghazni,Rawza,5,95,37377.93,183.69,2026-08-11,For Sale,33.549116,68.436825
+926,Apartment,Kunduz,Kunduz,City Center,1,231,87758.36,437.19,2025-10-14,For Sale,36.711208,68.867514
+927,Commercial,Kandahar,Kandahar,City Center,0,257,187943.84,1534.74,2025-02-12,For Sale,31.629845,65.744192
+928,Apartment,Kunduz,Kunduz,Khanabad Road,1,180,73136.67,350.49,2025-01-15,Rented,36.726172,68.875332
+929,Apartment,Bamyan,Bamyan,Bamyan Valley,1,156,42352.46,326.91,2026-01-31,Rented,34.824155,67.821234
+930,Apartment,Kandahar,Kandahar,City Center,4,219,133834.6,979.42,2026-08-24,Rented,31.630597,65.728075
+931,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,99,67791.01,543.54,2025-06-28,Sold,36.709311,67.10446
+932,Apartment,Ghazni,Ghazni,City Center,1,250,105365.36,979.17,2025-11-27,Rented,33.540493,68.427251
+933,House,Kandahar,Kandahar,Loy Wala,3,257,148495.86,897.52,2026-11-04,Rented,31.621032,65.743323
+934,Apartment,Herat,Herat,Gulha,5,72,57518.82,389.69,2025-10-15,Off Market,34.355693,62.211659
+935,Apartment,Herat,Herat,Gulha,5,167,128763.65,1138.75,2026-09-02,For Sale,34.332456,62.19517
+936,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,164,104171.28,476.43,2026-06-21,Sold,36.701856,67.092309
+937,Villa,Bamyan,Bamyan,City Center,2,213,109200.58,544.85,2025-04-05,For Sale,34.836132,67.815901
+938,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,161,73883.66,431.97,2025-06-21,For Sale,36.727353,67.112504
+939,Apartment,Kunduz,Kunduz,City Center,5,139,69022.23,472.62,2025-09-28,Off Market,36.717835,68.878471
+940,Apartment,Ghazni,Ghazni,City Center,1,86,28640.84,197.99,2026-02-04,Off Market,33.562956,68.43175
+941,Commercial,Kunduz,Kunduz,Khanabad Road,0,308,154830.82,1019.67,2026-04-27,Off Market,36.74438,68.855362
+942,Apartment,Kunduz,Kunduz,City Center,5,193,100374.51,720.22,2026-02-01,For Sale,36.711483,68.851672
+943,House,Bamyan,Bamyan,City Center,5,188,77912.06,635.58,2025-10-30,For Sale,34.811913,67.827914
+944,House,Mazar-i-Sharif,Balkh,City Center,4,135,97562.06,544.95,2025-08-06,For Sale,36.711548,67.094815
+945,Apartment,Herat,Herat,Jebrael,4,244,207003.86,1013.1,2025-01-15,Sold,34.364026,62.201434
+946,Apartment,Jalalabad,Nangarhar,Farm Hada,5,180,78027.02,638.34,2026-03-19,Sold,34.425407,70.45542
+947,Apartment,Mazar-i-Sharif,Balkh,City Center,2,314,206724.2,1146.94,2025-07-28,For Sale,36.717593,67.103444
+948,Apartment,Bamyan,Bamyan,Bamyan Valley,5,99,31863.11,227.4,2025-12-17,Rented,34.823446,67.81621
+949,Villa,Kabul,Kabul,Karte 3,2,260,357682.55,2352.55,2025-02-02,Sold,34.555105,69.214537
+950,Apartment,Kunduz,Kunduz,Khanabad Road,2,200,92481.89,725.91,2026-09-10,For Sale,36.746105,68.868912
+951,Apartment,Jalalabad,Nangarhar,City Center,1,107,61198.2,456.06,2025-11-15,Sold,34.447075,70.457082
+952,Apartment,Kunduz,Kunduz,City Center,5,219,98483.7,445.98,2026-11-02,Rented,36.734838,68.8765
+953,Apartment,Mazar-i-Sharif,Balkh,Rawza,2,225,163836.56,1513.4,2025-01-11,Sold,36.727616,67.124172
+954,House,Kabul,Kabul,Wazir Akbar Khan,5,181,246947.85,1959.94,2026-03-04,For Sale,34.571855,69.185157
+955,House,Herat,Herat,Darwaza Khosh,2,64,65367.82,620.18,2026-05-26,For Sale,34.352053,62.212671
+956,Apartment,Ghazni,Ghazni,City Center,4,215,95279.77,701.33,2025-09-23,For Sale,33.541879,68.422942
+957,Villa,Kandahar,Kandahar,City Center,3,124,125185.88,809.76,2026-10-24,For Sale,31.634297,65.726449
+958,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,185,99371.65,801.23,2025-09-26,Off Market,36.700912,67.113311
+959,Villa,Kunduz,Kunduz,Khanabad Road,4,231,186133.73,1701.13,2026-11-20,Sold,36.720266,68.858706
+960,Apartment,Kabul,Kabul,Dasht-e-Barchi,5,302,305541.32,1605.19,2026-09-21,Rented,34.542775,69.193624
+961,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,114,81321.64,678.95,2025-12-17,For Sale,36.691251,67.110018
+962,Apartment,Kandahar,Kandahar,Aino Mina,5,239,117100.13,1072.28,2025-03-16,Off Market,31.619985,65.727572
+963,Commercial,Ghazni,Ghazni,Rawza,0,528,349786.87,3098.01,2025-10-31,Rented,33.541488,68.430371
+964,House,Kabul,Kabul,Karte 3,3,134,154776.61,1297.81,2025-01-29,For Sale,34.528794,69.196718
+965,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,166,164637.29,1466.48,2025-02-03,Rented,34.584092,69.212369
+966,Villa,Mazar-i-Sharif,Balkh,City Center,4,145,167779.16,1454.96,2026-04-10,Sold,36.708156,67.120432
+967,Apartment,Herat,Herat,Old City,1,169,147147.54,799.75,2025-03-08,For Sale,34.356907,62.211641
+968,Apartment,Kunduz,Kunduz,Khanabad Road,4,93,36408.65,178.5,2026-11-27,Sold,36.720072,68.881053
+969,Villa,Kabul,Kabul,Wazir Akbar Khan,5,203,379724.53,2621.45,2026-04-10,For Sale,34.567659,69.224954
+970,Apartment,Kabul,Kabul,Dasht-e-Barchi,1,155,150275.98,953.67,2025-05-16,Sold,34.565191,69.194281
+971,House,Kunduz,Kunduz,Khanabad Road,2,295,135989.56,763.62,2025-08-31,For Sale,36.729271,68.863534
+972,Villa,Jalalabad,Nangarhar,Behsud,5,305,244004.88,1567.68,2026-09-09,Sold,34.430712,70.438341
+973,Villa,Herat,Herat,Darwaza Khosh,4,108,112315.02,714.39,2026-05-27,Rented,34.349205,62.208326
+974,House,Kunduz,Kunduz,City Center,5,64,28950.4,243.62,2025-03-27,For Sale,36.714479,68.862926
+975,Apartment,Bamyan,Bamyan,City Center,3,203,74907.01,672.37,2025-10-06,Rented,34.811734,67.839399
+976,Apartment,Ghazni,Ghazni,Rawza,2,159,66201.8,332.55,2025-10-31,Rented,33.566051,68.406666
+977,House,Bamyan,Bamyan,City Center,2,88,50435.95,250.29,2025-04-25,For Sale,34.836372,67.835128
+978,Commercial,Mazar-i-Sharif,Balkh,Rawza,0,543,347651.86,2780.21,2026-11-05,For Sale,36.699492,67.116117
+979,Apartment,Herat,Herat,Old City,4,182,144766.4,1282.07,2025-05-01,Sold,34.348328,62.224474
+980,Apartment,Kabul,Kabul,Karte 3,2,219,210145.46,1587.23,2026-02-14,For Sale,34.555228,69.180251
+981,Apartment,Ghazni,Ghazni,Rawza,1,119,48947.81,233.48,2026-11-10,For Sale,33.565074,68.396315
+982,Apartment,Jalalabad,Nangarhar,Behsud,5,225,94829.17,442.39,2025-07-30,Sold,34.431263,70.453319
+983,Apartment,Kunduz,Kunduz,City Center,4,102,35350.58,237.34,2026-05-29,Rented,36.713752,68.89161
+984,Villa,Kunduz,Kunduz,City Center,4,295,223094.82,1029.69,2025-08-06,For Sale,36.723388,68.870996
+985,Villa,Ghazni,Ghazni,Rawza,1,110,74507.37,392.13,2026-06-07,Off Market,33.548506,68.417195
+986,House,Kabul,Kabul,Dasht-e-Barchi,3,110,115955.01,770.16,2026-03-16,Rented,34.581801,69.204528
+987,Commercial,Kandahar,Kandahar,City Center,0,377,306081.09,2054.39,2026-02-13,Off Market,31.634375,65.755622
+988,House,Kandahar,Kandahar,City Center,3,54,36609.85,333.28,2026-07-15,Off Market,31.639723,65.743517
+989,Apartment,Kandahar,Kandahar,Loy Wala,5,171,75943.87,688.12,2026-05-10,Off Market,31.62343,65.742431
+990,Apartment,Jalalabad,Nangarhar,City Center,4,114,47358.08,307.28,2025-11-15,For Sale,34.427406,70.444416
+991,Apartment,Kunduz,Kunduz,Khanabad Road,4,273,121297.09,817.54,2026-04-26,Rented,36.720026,68.843492
+992,House,Jalalabad,Nangarhar,Farm Hada,1,282,177169.65,1561.13,2026-06-03,For Sale,34.427876,70.468177
+993,Apartment,Kunduz,Kunduz,Khanabad Road,3,237,75450.17,605.69,2025-10-27,For Sale,36.725609,68.878041
+994,Apartment,Mazar-i-Sharif,Balkh,City Center,1,250,163393.09,1089.87,2025-05-29,For Sale,36.72531,67.118918
+995,House,Kabul,Kabul,Karte 3,5,118,140469.98,1060.1,2025-08-09,For Sale,34.533053,69.194342
+996,Apartment,Herat,Herat,Darwaza Khosh,1,217,142749.46,1072.81,2025-05-24,Rented,34.352617,62.206969
+997,House,Kabul,Kabul,Shahr-e-Naw,4,192,237891.98,1443.18,2026-04-26,Rented,34.574276,69.217661
+998,Commercial,Herat,Herat,Gulha,0,278,283565.19,1754.22,2026-10-28,Off Market,34.362476,62.212645
+999,Apartment,Ghazni,Ghazni,City Center,2,237,104970.59,479.25,2026-03-19,Off Market,33.543665,68.401164
+1000,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,273,144922.53,882.07,2026-11-02,For Sale,36.705645,67.102738
+1001,Apartment,Ghazni,Ghazni,City Center,3,160,57326.79,432.31,2025-09-29,Sold,33.535358,68.443397
+1002,Apartment,Kabul,Kabul,Shahr-e-Naw,4,215,202099.17,1043.91,2026-10-26,Rented,34.553366,69.214842
+1003,Villa,Kunduz,Kunduz,City Center,5,261,184554.17,1030.62,2025-11-18,Off Market,36.751915,68.86324
+1004,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,451,474559.13,4386.51,2025-06-13,Sold,36.7114,67.117488
+1005,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,291,167729.77,1555.54,2026-02-27,Off Market,36.696768,67.13119
+1006,Villa,Kunduz,Kunduz,City Center,2,256,196766.66,909.27,2025-08-31,For Sale,36.712088,68.869115
+1007,House,Ghazni,Ghazni,City Center,5,77,27298.61,171.02,2025-05-17,Sold,33.552791,68.435877
+1008,Apartment,Herat,Herat,Jebrael,2,311,163123.27,1325.26,2026-08-02,For Sale,34.343297,62.210364
+1009,Commercial,Kunduz,Kunduz,Khanabad Road,0,391,217066.15,1569.12,2025-11-06,Sold,36.730733,68.874729
+1010,House,Bamyan,Bamyan,City Center,3,98,51757.83,275.69,2026-02-15,Rented,34.847397,67.835289
+1011,Apartment,Bamyan,Bamyan,Bamyan Valley,4,157,54958.79,409.74,2025-08-08,Off Market,34.797537,67.814937
+1012,House,Herat,Herat,Jebrael,5,304,203576.21,1031.07,2025-09-10,Sold,34.362273,62.169991
+1013,House,Bamyan,Bamyan,Bamyan Valley,3,68,29854.9,261.23,2026-07-14,For Sale,34.807761,67.816952
+1014,House,Kunduz,Kunduz,City Center,1,214,112515.84,1044.57,2026-04-15,Off Market,36.740265,68.869331
+1015,Apartment,Kabul,Kabul,Dasht-e-Barchi,3,202,197235.51,1560.3,2026-04-08,For Sale,34.570787,69.20261
+1016,Commercial,Kandahar,Kandahar,Aino Mina,0,217,192399.74,1506.1,2025-05-17,Sold,31.649025,65.728482
+1017,House,Kandahar,Kandahar,Aino Mina,1,318,188163.94,1179.52,2026-06-09,Rented,31.62563,65.728851
+1018,Apartment,Jalalabad,Nangarhar,City Center,5,162,72728.68,469.37,2026-03-13,Off Market,34.417791,70.470162
+1019,Apartment,Ghazni,Ghazni,Rawza,1,239,79220.79,514.84,2026-05-28,Rented,33.548941,68.435033
+1020,Apartment,Herat,Herat,Old City,5,61,30294.68,155.62,2025-05-01,For Sale,34.340217,62.223454
+1021,Commercial,Kandahar,Kandahar,Loy Wala,0,366,312274.13,2644.1,2025-07-24,For Sale,31.607385,65.731282
+1022,Commercial,Mazar-i-Sharif,Balkh,City Center,0,183,129925.68,1169.17,2025-11-21,For Sale,36.710696,67.125043
+1023,House,Kunduz,Kunduz,City Center,5,213,137148.08,739.8,2026-05-18,For Sale,36.712815,68.882458
+1024,Apartment,Kunduz,Kunduz,Khanabad Road,2,195,75206.76,570.68,2026-09-03,For Sale,36.730517,68.872184
+1025,House,Bamyan,Bamyan,City Center,4,188,94160.31,667.84,2026-03-10,Rented,34.830997,67.830613
+1026,House,Ghazni,Ghazni,City Center,2,303,175632.64,1548.96,2025-09-12,Off Market,33.55299,68.418981
+1027,House,Herat,Herat,Gulha,2,303,277466.71,1290.25,2026-07-31,Sold,34.34889,62.216346
+1028,Apartment,Jalalabad,Nangarhar,City Center,4,201,82621.2,702.95,2025-01-21,Sold,34.422549,70.432708
+1029,House,Bamyan,Bamyan,City Center,2,159,83957.88,392.71,2026-08-07,Sold,34.839963,67.809895
+1030,House,Kandahar,Kandahar,City Center,5,255,202773.96,1700.97,2025-08-05,Rented,31.641823,65.742915
+1031,House,Jalalabad,Nangarhar,Farm Hada,5,295,208569.9,1373.26,2026-03-31,Off Market,34.440311,70.460372
+1032,Apartment,Kandahar,Kandahar,City Center,3,215,107706.48,651.44,2026-08-13,For Sale,31.628519,65.746711
+1033,House,Ghazni,Ghazni,Rawza,2,305,169193.97,1128.02,2026-04-06,Sold,33.556682,68.410562
+1034,Apartment,Kunduz,Kunduz,Khanabad Road,1,93,37447.77,347.7,2025-05-23,For Sale,36.713025,68.882379
+1035,Apartment,Kabul,Kabul,Macrorayan,5,73,62298.82,559.32,2025-12-22,For Sale,34.572898,69.218638
+1036,Apartment,Kunduz,Kunduz,City Center,5,258,119335.6,567.3,2025-07-08,Sold,36.71575,68.865443
+1037,Apartment,Jalalabad,Nangarhar,City Center,1,45,20010.06,105.28,2025-04-19,Rented,34.451836,70.456509
+1038,House,Kabul,Kabul,Dasht-e-Barchi,2,262,247260.07,2159.67,2025-04-26,Sold,34.544599,69.190808
+1039,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,68,44921.49,261.82,2025-01-27,For Sale,36.711768,67.117907
+1040,Apartment,Herat,Herat,Old City,4,79,54359.71,515.32,2025-10-09,Sold,34.36741,62.207068
+1041,House,Kabul,Kabul,Wazir Akbar Khan,3,197,184553.43,1642.12,2025-10-19,Sold,34.555734,69.218819
+1042,Apartment,Kunduz,Kunduz,Khanabad Road,5,201,76062.31,580.5,2026-05-03,Rented,36.709883,68.857221
+1043,Apartment,Jalalabad,Nangarhar,City Center,3,196,107024.08,861.44,2026-03-11,For Sale,34.44475,70.451795
+1044,Apartment,Herat,Herat,Jebrael,3,231,136316.07,982.64,2026-04-09,Rented,34.327393,62.218925
+1045,Apartment,Kabul,Kabul,Macrorayan,5,62,58931.21,268.06,2026-04-21,Sold,34.539536,69.209321
+1046,House,Kunduz,Kunduz,Khanabad Road,2,278,174260.2,1633.76,2026-11-23,Off Market,36.73935,68.876618
+1047,Villa,Kunduz,Kunduz,City Center,5,122,73718.91,357.91,2025-04-05,Sold,36.726952,68.852422
+1048,House,Mazar-i-Sharif,Balkh,Rawza,5,115,92764.58,621.78,2026-09-16,Rented,36.714198,67.104053
+1049,Apartment,Jalalabad,Nangarhar,City Center,3,235,113094.97,581.65,2026-09-20,For Sale,34.443108,70.455521
+1050,House,Ghazni,Ghazni,City Center,4,169,76362.38,703.32,2026-12-01,Sold,33.554896,68.391385
+1051,Apartment,Mazar-i-Sharif,Balkh,City Center,2,297,215099.48,1278.41,2026-07-20,For Sale,36.714392,67.117189
+1052,Apartment,Herat,Herat,Old City,5,193,131699.74,946.01,2026-04-17,Off Market,34.349939,62.193832
+1053,Apartment,Mazar-i-Sharif,Balkh,City Center,5,94,65635.14,372.23,2026-03-21,Rented,36.700204,67.128433
+1054,Villa,Kunduz,Kunduz,City Center,4,166,105919.87,942.79,2025-07-16,For Sale,36.740765,68.866017
+1055,Apartment,Mazar-i-Sharif,Balkh,City Center,1,57,36714.42,241.87,2026-07-05,Sold,36.725261,67.113883
+1056,House,Herat,Herat,Jebrael,3,272,268202.6,1771.81,2025-08-02,Rented,34.343387,62.210387
+1057,Apartment,Herat,Herat,Old City,1,143,74345.48,392.3,2026-01-27,Off Market,34.360802,62.20126
+1058,House,Bamyan,Bamyan,City Center,4,213,76769.41,497.55,2025-02-27,Sold,34.810744,67.827768
+1059,Apartment,Ghazni,Ghazni,Rawza,3,183,84939.51,652.21,2026-10-30,For Sale,33.559375,68.415058
+1060,House,Kandahar,Kandahar,Loy Wala,4,145,75187.89,606.36,2026-02-28,For Sale,31.636038,65.747948
+1061,House,Herat,Herat,Gulha,3,282,210639.72,1052.95,2025-03-04,Sold,34.345606,62.202087
+1062,Apartment,Bamyan,Bamyan,Bamyan Valley,5,238,85860.07,610.02,2025-07-27,Sold,34.838947,67.838869
+1063,House,Kabul,Kabul,Karte 3,5,186,238679.51,2085.81,2026-05-09,Sold,34.536854,69.210513
+1064,Apartment,Kandahar,Kandahar,Loy Wala,1,118,74089.12,626.53,2025-08-04,Sold,31.629694,65.753301
+1065,Apartment,Kandahar,Kandahar,Loy Wala,2,68,29209.88,167.13,2025-07-11,Off Market,31.623138,65.734249
+1066,House,Mazar-i-Sharif,Balkh,City Center,2,230,135906.55,729.13,2025-04-24,Rented,36.710218,67.11536
+1067,Apartment,Jalalabad,Nangarhar,City Center,1,90,45397.14,260.47,2025-09-07,Sold,34.445497,70.45588
+1068,Commercial,Herat,Herat,Gulha,0,259,194298.81,1100.17,2025-01-18,For Sale,34.349827,62.191024
+1069,Apartment,Mazar-i-Sharif,Balkh,City Center,1,85,53565.38,309.1,2025-11-21,For Sale,36.709593,67.12179
+1070,House,Jalalabad,Nangarhar,City Center,3,249,135205.43,1123.72,2025-07-18,Rented,34.415217,70.422854
+1071,House,Mazar-i-Sharif,Balkh,Rawza,1,176,106688.43,960.49,2025-06-16,For Sale,36.69546,67.102175
+1072,Apartment,Herat,Herat,Darwaza Khosh,1,72,36952.79,206.82,2026-06-17,Rented,34.374135,62.19332
+1073,House,Kandahar,Kandahar,Loy Wala,1,77,53791.98,495.45,2025-05-05,Off Market,31.631955,65.749021
+1074,Apartment,Herat,Herat,Darwaza Khosh,4,226,161741.7,1287.71,2025-01-31,Off Market,34.343579,62.212328
+1075,House,Kandahar,Kandahar,Loy Wala,3,290,203180.56,1837.46,2025-11-28,Sold,31.612255,65.715543
+1076,Apartment,Kabul,Kabul,Wazir Akbar Khan,4,225,236829.32,2034.61,2026-09-22,Rented,34.552839,69.205088
+1077,Commercial,Jalalabad,Nangarhar,City Center,0,456,237449.16,2175.95,2026-07-14,Sold,34.432652,70.441232
+1078,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,123,64361.3,372.34,2025-07-26,Rented,36.72162,67.110771
+1079,House,Mazar-i-Sharif,Balkh,Rawza,3,232,156122.15,1459.15,2025-11-27,For Sale,36.70342,67.107305
+1080,Apartment,Kandahar,Kandahar,Aino Mina,5,281,145359.75,766.91,2026-04-24,Sold,31.656955,65.725453
+1081,Apartment,Herat,Herat,Gulha,5,141,119840.14,1051.15,2026-09-22,Sold,34.360104,62.202188
+1082,Apartment,Jalalabad,Nangarhar,City Center,3,254,157262.01,1101.11,2026-03-24,For Sale,34.431993,70.450092
+1083,House,Kunduz,Kunduz,Khanabad Road,1,103,57512.05,398.58,2026-03-25,Rented,36.728876,68.898849
+1084,Apartment,Bamyan,Bamyan,City Center,1,131,39607.68,292.7,2025-11-04,For Sale,34.816756,67.848754
+1085,Apartment,Kandahar,Kandahar,Aino Mina,2,88,49883.23,309.28,2026-10-31,For Sale,31.638868,65.733635
+1086,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,543,540998.23,4171.89,2026-08-23,For Sale,36.708132,67.115555
+1087,Apartment,Herat,Herat,Old City,3,319,160299.33,1022.03,2026-09-21,For Sale,34.34443,62.205679
+1088,House,Mazar-i-Sharif,Balkh,City Center,4,54,29967.68,238.36,2025-08-23,Off Market,36.68938,67.099323
+1089,Commercial,Herat,Herat,Jebrael,0,438,418291.8,3318.17,2025-09-29,For Sale,34.364003,62.212384
+1090,Apartment,Jalalabad,Nangarhar,City Center,1,72,31833.14,289.51,2025-02-04,For Sale,34.433806,70.461579
+1091,House,Mazar-i-Sharif,Balkh,City Center,3,283,218773.48,2058.25,2026-03-26,Sold,36.692671,67.09907
+1092,Apartment,Herat,Herat,Old City,5,133,92346.79,599.47,2025-04-10,For Sale,34.34931,62.225273
+1093,Apartment,Kunduz,Kunduz,Khanabad Road,3,274,153087.32,849.15,2026-09-18,Sold,36.734777,68.875523
+1094,Apartment,Ghazni,Ghazni,City Center,4,202,83279.91,487.42,2026-10-17,Sold,33.573502,68.393489
+1095,Apartment,Ghazni,Ghazni,City Center,4,114,54337.75,412.35,2025-08-08,For Sale,33.548858,68.410609
+1096,House,Herat,Herat,Darwaza Khosh,2,126,103103.17,634.56,2025-11-10,Sold,34.367372,62.197618
+1097,Apartment,Kunduz,Kunduz,Khanabad Road,3,188,92921.52,850.48,2025-01-12,Rented,36.726269,68.881024
+1098,House,Jalalabad,Nangarhar,Farm Hada,1,78,43658.64,318.82,2025-11-06,Rented,34.445363,70.43358
+1099,Commercial,Ghazni,Ghazni,City Center,0,165,66660.58,479.08,2025-10-01,Sold,33.555291,68.44405
+1100,House,Kandahar,Kandahar,City Center,5,63,45563.59,261.38,2025-09-15,For Sale,31.635555,65.777383
+1101,Apartment,Ghazni,Ghazni,City Center,4,162,78361.28,651.0,2025-02-20,For Sale,33.550101,68.428466
+1102,Apartment,Ghazni,Ghazni,City Center,4,240,102054.5,533.28,2026-01-03,Sold,33.574948,68.42532
+1103,Apartment,Herat,Herat,Jebrael,4,297,176734.94,1020.87,2026-08-04,For Sale,34.351333,62.188652
+1104,House,Ghazni,Ghazni,Rawza,2,80,34593.44,269.67,2025-02-28,Off Market,33.545806,68.424245
+1105,Apartment,Kunduz,Kunduz,City Center,1,93,42362.97,243.35,2026-01-01,For Sale,36.731586,68.853197
+1106,Commercial,Bamyan,Bamyan,City Center,0,438,282827.91,1342.39,2025-10-17,Rented,34.828044,67.814022
+1107,Apartment,Ghazni,Ghazni,Rawza,1,101,51640.23,342.24,2026-04-23,For Sale,33.533704,68.422453
+1108,House,Herat,Herat,Gulha,1,303,305248.81,2233.3,2026-10-06,Rented,34.377736,62.184327
+1109,Apartment,Jalalabad,Nangarhar,City Center,4,159,70646.94,344.77,2026-02-01,Rented,34.45646,70.477452
+1110,House,Mazar-i-Sharif,Balkh,Rawza,2,279,144715.42,665.7,2025-10-03,Off Market,36.694969,67.116457
+1111,Commercial,Bamyan,Bamyan,Bamyan Valley,0,596,367786.37,2873.56,2025-04-23,For Sale,34.824998,67.820085
+1112,Apartment,Kabul,Kabul,Shahr-e-Naw,2,312,279297.12,1587.49,2026-04-15,For Sale,34.564666,69.197514
+1113,Commercial,Jalalabad,Nangarhar,City Center,0,343,283984.25,2415.06,2026-08-22,Off Market,34.436686,70.453721
+1114,Apartment,Kandahar,Kandahar,City Center,4,179,77861.14,449.45,2026-09-08,Sold,31.621434,65.723063
+1115,Apartment,Bamyan,Bamyan,Bamyan Valley,4,184,69516.54,353.43,2026-01-24,For Sale,34.817207,67.822023
+1116,Villa,Kunduz,Kunduz,Khanabad Road,4,281,235320.82,2198.43,2025-10-20,Sold,36.755754,68.858142
+1117,House,Jalalabad,Nangarhar,Farm Hada,1,124,56860.72,376.88,2025-01-16,Sold,34.437504,70.473239
+1118,House,Jalalabad,Nangarhar,Behsud,2,215,123605.15,789.83,2026-09-16,Off Market,34.432313,70.434118
+1119,Commercial,Kunduz,Kunduz,City Center,0,476,311998.86,2282.26,2025-06-28,For Sale,36.689533,68.871423
+1120,Apartment,Ghazni,Ghazni,Rawza,3,297,101591.73,667.77,2026-08-31,Rented,33.549005,68.438065
+1121,Apartment,Ghazni,Ghazni,Rawza,2,87,42402.36,368.54,2025-08-05,Sold,33.555433,68.425155
+1122,Apartment,Herat,Herat,Jebrael,4,316,271623.56,2044.97,2026-01-09,Off Market,34.329903,62.201835
+1123,Apartment,Herat,Herat,Old City,1,105,67003.44,535.7,2026-02-25,For Sale,34.347233,62.199064
+1124,House,Kabul,Kabul,Dasht-e-Barchi,3,293,244683.46,1425.19,2025-12-26,Off Market,34.54912,69.196566
+1125,House,Jalalabad,Nangarhar,City Center,5,231,176825.18,1514.29,2026-11-14,Sold,34.445721,70.446647
+1126,House,Ghazni,Ghazni,Rawza,1,109,43313.44,405.08,2025-11-05,For Sale,33.56988,68.429171
+1127,Apartment,Ghazni,Ghazni,City Center,1,85,26271.71,126.33,2026-01-16,Sold,33.558824,68.443656
+1128,Villa,Herat,Herat,Gulha,2,220,252867.39,1514.24,2026-11-02,For Sale,34.344491,62.183806
+1129,Apartment,Jalalabad,Nangarhar,Behsud,4,286,181650.22,1689.69,2026-04-23,For Sale,34.449379,70.459395
+1130,Apartment,Herat,Herat,Darwaza Khosh,3,54,31151.49,170.84,2026-07-19,For Sale,34.359102,62.20965
+1131,Commercial,Kabul,Kabul,Dasht-e-Barchi,0,222,287373.95,2226.78,2025-01-21,Off Market,34.546931,69.211358
+1132,Apartment,Kandahar,Kandahar,City Center,5,228,127778.31,883.43,2026-04-11,Sold,31.608989,65.732644
+1133,Apartment,Herat,Herat,Darwaza Khosh,5,202,171892.22,1156.71,2026-11-08,For Sale,34.343035,62.223112
+1134,House,Kandahar,Kandahar,Loy Wala,3,72,48306.68,360.0,2025-01-29,For Sale,31.632085,65.739193
+1135,Apartment,Ghazni,Ghazni,City Center,5,45,21936.46,134.87,2025-04-25,Sold,33.551337,68.428288
+1136,Commercial,Herat,Herat,Old City,0,445,510169.73,2498.09,2026-06-06,Sold,34.346296,62.196781
+1137,House,Kabul,Kabul,Wazir Akbar Khan,3,135,165692.2,988.03,2025-08-28,Sold,34.552999,69.210353
+1138,Commercial,Bamyan,Bamyan,City Center,0,232,101507.57,944.8,2026-03-14,Sold,34.824826,67.823546
+1139,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,398,277697.02,1491.0,2025-12-25,For Sale,36.70215,67.109113
+1140,Apartment,Bamyan,Bamyan,Bamyan Valley,1,248,94307.26,605.64,2026-07-30,Off Market,34.824182,67.822826
+1141,Apartment,Kunduz,Kunduz,Khanabad Road,4,307,155018.89,1047.22,2026-04-21,For Sale,36.744451,68.850516
+1142,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,109,52900.45,327.94,2026-02-04,Off Market,36.68967,67.095145
+1143,Apartment,Jalalabad,Nangarhar,Behsud,2,49,25584.94,211.41,2025-11-02,Sold,34.431197,70.461216
+1144,Apartment,Bamyan,Bamyan,City Center,2,45,12424.39,93.58,2025-09-17,Rented,34.81325,67.833072
+1145,House,Kabul,Kabul,Karte 3,5,120,106499.03,950.02,2025-05-27,For Sale,34.573087,69.223787
+1146,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,287,183611.37,991.76,2025-12-28,Rented,36.719622,67.115989
+1147,House,Mazar-i-Sharif,Balkh,Rawza,4,76,54132.94,333.73,2026-03-08,For Sale,36.702775,67.087933
+1148,Apartment,Ghazni,Ghazni,City Center,3,135,52303.21,396.1,2025-04-04,Rented,33.567795,68.423642
+1149,Villa,Jalalabad,Nangarhar,City Center,5,255,217871.49,1093.55,2025-07-24,Rented,34.423009,70.435066
+1150,Villa,Kunduz,Kunduz,City Center,4,94,79017.26,520.4,2026-11-12,Sold,36.752004,68.851228
+1151,Commercial,Kabul,Kabul,Dasht-e-Barchi,0,422,564301.38,2885.2,2025-06-22,For Sale,34.551764,69.198773
+1152,Apartment,Kabul,Kabul,Macrorayan,5,319,260266.94,2171.88,2026-04-19,Off Market,34.55162,69.204925
+1153,House,Mazar-i-Sharif,Balkh,City Center,4,120,100538.47,908.21,2026-03-18,For Sale,36.712455,67.100475
+1154,Apartment,Kunduz,Kunduz,City Center,5,159,54321.56,396.51,2025-12-30,Sold,36.731935,68.873585
+1155,Apartment,Herat,Herat,Jebrael,5,234,127667.49,955.34,2025-02-06,Rented,34.352911,62.179177
+1156,House,Herat,Herat,Gulha,3,65,53878.43,366.44,2025-04-30,For Sale,34.345709,62.236033
+1157,House,Herat,Herat,Old City,1,294,269278.96,1493.9,2025-05-09,For Sale,34.356841,62.192849
+1158,Apartment,Kandahar,Kandahar,City Center,2,287,121315.98,877.32,2026-11-17,For Sale,31.649608,65.724985
+1159,House,Kunduz,Kunduz,Khanabad Road,4,312,158849.57,1284.61,2025-04-11,Rented,36.735247,68.875143
+1160,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,51,54942.94,252.94,2025-04-27,For Sale,36.713372,67.122718
+1161,House,Mazar-i-Sharif,Balkh,Rawza,1,210,139291.53,815.16,2025-07-18,Rented,36.693423,67.110092
+1162,Apartment,Kandahar,Kandahar,Loy Wala,1,194,125370.4,744.4,2025-07-02,Sold,31.635407,65.719401
+1163,Villa,Kunduz,Kunduz,City Center,4,180,99666.5,457.02,2025-07-11,Sold,36.715492,68.860304
+1164,Apartment,Kandahar,Kandahar,Loy Wala,4,231,146144.69,949.75,2025-10-13,For Sale,31.618113,65.742617
+1165,Apartment,Bamyan,Bamyan,City Center,3,203,98372.41,513.08,2026-03-27,Rented,34.799268,67.820173
+1166,Apartment,Kabul,Kabul,Shahr-e-Naw,2,60,66219.83,537.36,2025-03-17,Sold,34.562601,69.209965
+1167,Apartment,Kunduz,Kunduz,Khanabad Road,3,203,72711.1,431.08,2025-04-19,For Sale,36.736993,68.883013
+1168,House,Herat,Herat,Gulha,2,140,133356.63,940.69,2026-04-08,Off Market,34.378312,62.210883
+1169,Apartment,Ghazni,Ghazni,Rawza,2,263,81528.93,489.77,2025-06-23,For Sale,33.552835,68.411612
+1170,House,Kabul,Kabul,Macrorayan,4,48,42426.48,351.55,2026-03-02,For Sale,34.541315,69.198272
+1171,House,Herat,Herat,Jebrael,5,111,89179.71,842.49,2026-01-16,Sold,34.369858,62.208651
+1172,Apartment,Ghazni,Ghazni,City Center,1,126,52213.22,354.06,2025-12-24,For Sale,33.555099,68.408378
+1173,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,266,204438.62,1113.63,2025-05-08,For Sale,36.700248,67.115605
+1174,Villa,Kandahar,Kandahar,Loy Wala,5,307,222133.19,1846.06,2025-11-02,Rented,31.63964,65.735653
+1175,House,Mazar-i-Sharif,Balkh,Rawza,1,124,74175.92,658.55,2026-09-12,Off Market,36.72519,67.099329
+1176,Commercial,Ghazni,Ghazni,Rawza,0,338,224566.48,1506.94,2026-08-04,Sold,33.568251,68.412382
+1177,Apartment,Ghazni,Ghazni,Rawza,1,144,45601.1,233.44,2025-05-24,For Sale,33.545054,68.42011
+1178,Apartment,Mazar-i-Sharif,Balkh,City Center,5,184,124358.81,1077.35,2025-07-26,Off Market,36.71756,67.090726
+1179,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,3,179,86510.1,715.02,2025-05-01,For Sale,36.692625,67.115145
+1180,House,Kabul,Kabul,Karte 3,1,128,157842.5,1100.45,2025-08-22,Sold,34.543242,69.226949
+1181,Commercial,Jalalabad,Nangarhar,Behsud,0,542,420770.92,3247.22,2026-08-11,For Sale,34.44169,70.442022
+1182,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,290,254281.19,1217.54,2026-09-21,Sold,36.721862,67.095806
+1183,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,49,27822.94,248.75,2025-03-15,Off Market,36.690953,67.117715
+1184,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,294,274781.86,1899.21,2026-02-17,Sold,34.551315,69.200561
+1185,Apartment,Kunduz,Kunduz,Khanabad Road,1,97,40814.9,333.24,2025-04-17,Sold,36.737481,68.887759
+1186,Villa,Kandahar,Kandahar,Loy Wala,3,299,305723.87,2184.85,2026-02-12,Rented,31.630202,65.730274
+1187,Villa,Bamyan,Bamyan,City Center,5,248,132872.69,1014.38,2026-08-29,For Sale,34.82438,67.843888
+1188,Apartment,Kabul,Kabul,Macrorayan,3,86,59251.34,486.45,2025-10-13,Sold,34.569806,69.205776
+1189,Apartment,Jalalabad,Nangarhar,Farm Hada,4,116,64764.01,459.18,2025-03-23,For Sale,34.412288,70.459675
+1190,Apartment,Kunduz,Kunduz,Khanabad Road,4,185,86861.84,552.25,2025-02-24,Rented,36.719961,68.884532
+1191,House,Herat,Herat,Old City,5,282,186062.5,890.72,2026-07-13,For Sale,34.357465,62.19232
+1192,Apartment,Herat,Herat,Gulha,5,262,169787.79,802.23,2025-07-14,For Sale,34.346162,62.188402
+1193,House,Kabul,Kabul,Macrorayan,1,163,225322.29,1298.5,2025-08-23,For Sale,34.542446,69.22071
+1194,House,Kandahar,Kandahar,Loy Wala,4,281,199825.97,1669.17,2025-07-22,Sold,31.629729,65.731308
+1195,Apartment,Kunduz,Kunduz,Khanabad Road,5,111,38573.21,182.94,2025-03-14,For Sale,36.719878,68.875462
+1196,Apartment,Bamyan,Bamyan,City Center,4,267,80623.41,477.02,2026-11-07,For Sale,34.816644,67.820293
+1197,Commercial,Mazar-i-Sharif,Balkh,Rawza,0,72,49625.73,443.96,2025-10-26,Sold,36.699906,67.116128
+1198,Apartment,Herat,Herat,Old City,2,46,36107.53,165.35,2026-01-25,Sold,34.349932,62.213355
+1199,House,Herat,Herat,Darwaza Khosh,5,196,193418.08,1589.72,2026-06-25,Off Market,34.361445,62.197289
+1200,Apartment,Kunduz,Kunduz,City Center,5,245,113744.06,770.42,2026-03-21,For Sale,36.746584,68.86038
+1201,House,Ghazni,Ghazni,Rawza,3,271,124198.11,848.85,2025-03-28,For Sale,33.563678,68.421847
+1202,House,Bamyan,Bamyan,City Center,5,294,166199.05,788.6,2025-01-14,For Sale,34.808409,67.805898
+1203,Apartment,Kabul,Kabul,Shahr-e-Naw,3,83,59524.78,331.85,2025-12-12,For Sale,34.548913,69.194542
+1204,Apartment,Kabul,Kabul,Shahr-e-Naw,1,149,170705.7,793.1,2025-04-09,Rented,34.565073,69.200418
+1205,Apartment,Kabul,Kabul,Macrorayan,4,229,167238.68,1563.04,2025-03-20,Sold,34.552006,69.207358
+1206,Apartment,Herat,Herat,Jebrael,4,274,144617.51,742.56,2025-08-15,Sold,34.350345,62.199593
+1207,Apartment,Jalalabad,Nangarhar,City Center,1,149,66265.57,555.74,2026-03-26,For Sale,34.427417,70.441935
+1208,Villa,Ghazni,Ghazni,Rawza,4,102,69553.21,402.06,2025-02-28,Rented,33.576842,68.428853
+1209,Apartment,Bamyan,Bamyan,Bamyan Valley,1,75,24985.41,140.58,2026-07-03,Rented,34.824633,67.800618
+1210,Apartment,Kandahar,Kandahar,City Center,5,158,83426.57,426.95,2026-11-03,For Sale,31.646677,65.726338
+1211,Apartment,Kandahar,Kandahar,Aino Mina,3,94,37199.37,227.92,2026-02-02,Rented,31.627279,65.728642
+1212,Apartment,Mazar-i-Sharif,Balkh,City Center,4,67,39679.9,194.25,2025-08-04,For Sale,36.707798,67.110465
+1213,Commercial,Bamyan,Bamyan,Bamyan Valley,0,261,129640.87,907.71,2026-06-09,Sold,34.805804,67.837631
+1214,Apartment,Ghazni,Ghazni,City Center,5,111,34891.84,195.52,2025-01-22,Sold,33.582522,68.424406
+1215,Apartment,Jalalabad,Nangarhar,Behsud,1,304,153003.31,1330.1,2025-07-18,Rented,34.418837,70.46993
+1216,Apartment,Ghazni,Ghazni,Rawza,2,116,47705.25,407.7,2025-09-23,For Sale,33.55618,68.408854
+1217,Apartment,Mazar-i-Sharif,Balkh,City Center,1,68,43969.38,330.04,2025-03-16,For Sale,36.694849,67.086329
+1218,House,Herat,Herat,Old City,4,75,51068.32,256.51,2026-08-14,For Sale,34.350236,62.199073
+1219,House,Kunduz,Kunduz,Khanabad Road,2,225,111498.74,696.58,2026-10-05,For Sale,36.733565,68.878017
+1220,House,Bamyan,Bamyan,City Center,5,115,44565.94,303.03,2025-11-17,For Sale,34.824888,67.828511
+1221,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,253,230692.88,1295.17,2026-03-22,For Sale,34.536236,69.202456
+1222,Apartment,Bamyan,Bamyan,Bamyan Valley,4,211,59665.44,418.56,2025-06-11,For Sale,34.821649,67.817192
+1223,Apartment,Bamyan,Bamyan,Bamyan Valley,3,268,119149.96,828.11,2026-09-14,Rented,34.802974,67.825067
+1224,Villa,Jalalabad,Nangarhar,City Center,5,190,138052.79,933.49,2025-12-29,For Sale,34.41876,70.465797
+1225,Villa,Ghazni,Ghazni,City Center,3,104,52000.07,463.82,2026-10-13,For Sale,33.550062,68.43637
+1226,Villa,Jalalabad,Nangarhar,Farm Hada,1,152,109105.25,627.3,2026-06-11,For Sale,34.429695,70.448416
+1227,Apartment,Kandahar,Kandahar,City Center,5,63,27617.56,205.54,2026-05-04,Sold,31.635057,65.732312
+1228,Apartment,Kandahar,Kandahar,City Center,3,229,159341.54,1067.4,2026-06-23,Sold,31.634881,65.748594
+1229,House,Ghazni,Ghazni,Rawza,5,212,109332.24,999.29,2025-11-17,Off Market,33.563707,68.438183
+1230,Apartment,Herat,Herat,Darwaza Khosh,3,118,60104.6,304.27,2026-08-13,Rented,34.354156,62.215082
+1231,House,Mazar-i-Sharif,Balkh,Rawza,1,236,132557.04,709.53,2026-08-18,For Sale,36.699538,67.111199
+1232,Apartment,Kandahar,Kandahar,City Center,4,91,42142.73,234.46,2025-01-31,For Sale,31.63406,65.742596
+1233,Apartment,Kabul,Kabul,Shahr-e-Naw,2,305,347448.59,2346.68,2026-05-06,For Sale,34.550317,69.208783
+1234,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,57,32991.87,198.17,2026-08-23,Sold,36.715962,67.095627
+1235,Apartment,Jalalabad,Nangarhar,Farm Hada,5,234,127955.16,740.16,2025-07-16,For Sale,34.438401,70.441983
+1236,Villa,Jalalabad,Nangarhar,Behsud,3,221,191897.8,1789.8,2026-09-17,Rented,34.43417,70.43443
+1237,House,Kunduz,Kunduz,Khanabad Road,4,58,35932.93,230.6,2026-04-17,For Sale,36.744098,68.868973
+1238,House,Ghazni,Ghazni,Rawza,5,47,23937.86,161.76,2026-01-06,For Sale,33.54652,68.428941
+1239,Villa,Jalalabad,Nangarhar,Farm Hada,4,145,132759.99,809.58,2026-10-12,Off Market,34.430074,70.454069
+1240,Apartment,Kandahar,Kandahar,Aino Mina,5,107,45107.9,345.01,2025-10-18,For Sale,31.630752,65.736901
+1241,House,Jalalabad,Nangarhar,Behsud,4,193,88244.36,487.54,2026-01-11,For Sale,34.440432,70.465922
+1242,House,Kandahar,Kandahar,Loy Wala,4,148,84608.37,663.95,2025-01-02,For Sale,31.62763,65.724196
+1243,Apartment,Jalalabad,Nangarhar,City Center,5,193,99606.22,786.13,2026-10-29,Rented,34.412973,70.439951
+1244,Villa,Jalalabad,Nangarhar,Behsud,4,145,86424.85,421.18,2025-06-20,For Sale,34.426229,70.451247
+1245,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,79,36707.43,192.27,2025-01-21,For Sale,36.691136,67.095017
+1246,Apartment,Ghazni,Ghazni,City Center,1,116,35693.45,227.53,2026-01-23,Sold,33.56492,68.423289
+1247,Apartment,Jalalabad,Nangarhar,City Center,3,147,69975.9,487.66,2025-10-08,For Sale,34.447766,70.455313
+1248,Apartment,Bamyan,Bamyan,City Center,4,209,96516.04,769.6,2025-02-08,Sold,34.829881,67.834869
+1249,House,Bamyan,Bamyan,Bamyan Valley,1,193,65116.39,525.61,2026-02-22,Rented,34.830901,67.832466
+1250,Apartment,Kunduz,Kunduz,Khanabad Road,1,50,16449.67,106.32,2025-01-20,Rented,36.706575,68.859007
+1251,Apartment,Kunduz,Kunduz,City Center,4,74,30325.94,258.4,2025-05-08,Sold,36.722462,68.859621
+1252,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,228,117107.29,607.28,2025-11-06,For Sale,36.711397,67.085566
+1253,House,Jalalabad,Nangarhar,Farm Hada,2,181,80287.48,573.72,2025-08-29,Sold,34.435639,70.455005
+1254,Apartment,Herat,Herat,Old City,2,154,117145.94,1052.15,2026-07-21,Rented,34.345131,62.200277
+1255,Apartment,Kabul,Kabul,Karte 3,3,289,243219.5,2066.7,2025-02-23,Sold,34.557607,69.214028
+1256,Apartment,Herat,Herat,Gulha,5,237,178388.07,1575.32,2025-07-02,For Sale,34.345868,62.214708
+1257,Villa,Kunduz,Kunduz,Khanabad Road,4,109,71188.67,593.88,2026-09-11,Sold,36.722184,68.890223
+1258,Apartment,Kandahar,Kandahar,Loy Wala,3,109,65916.39,331.9,2025-12-27,For Sale,31.633767,65.726081
+1259,Commercial,Bamyan,Bamyan,Bamyan Valley,0,114,51474.99,348.56,2025-12-02,Rented,34.824584,67.840759
+1260,Commercial,Herat,Herat,Old City,0,227,216607.97,1852.93,2026-08-25,Rented,34.370907,62.189177
+1261,House,Jalalabad,Nangarhar,City Center,1,138,67878.03,608.05,2025-04-24,Rented,34.433484,70.425578
+1262,House,Jalalabad,Nangarhar,City Center,5,162,101075.65,857.79,2026-02-22,For Sale,34.411175,70.454817
+1263,Apartment,Herat,Herat,Darwaza Khosh,1,268,190978.11,1229.82,2025-04-04,Off Market,34.347054,62.209918
+1264,Villa,Kabul,Kabul,Shahr-e-Naw,4,231,371500.88,3219.46,2025-08-06,For Sale,34.553238,69.241605
+1265,Villa,Kandahar,Kandahar,Loy Wala,2,68,55368.68,495.6,2025-02-22,For Sale,31.629227,65.757284
+1266,Apartment,Mazar-i-Sharif,Balkh,Rawza,2,87,50099.48,419.17,2025-09-11,For Sale,36.716264,67.134656
+1267,Apartment,Bamyan,Bamyan,City Center,5,166,76152.2,410.75,2025-01-23,For Sale,34.817817,67.817585
+1268,Apartment,Herat,Herat,Gulha,1,249,181233.47,1169.26,2026-05-05,For Sale,34.360868,62.221794
+1269,House,Ghazni,Ghazni,Rawza,3,162,87722.15,750.22,2025-04-02,Sold,33.527149,68.425532
+1270,Apartment,Kabul,Kabul,Karte 3,4,246,294822.25,2557.07,2025-01-17,Sold,34.550618,69.204491
+1271,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,87,46158.93,238.94,2026-06-09,For Sale,36.703125,67.123678
+1272,Apartment,Kabul,Kabul,Wazir Akbar Khan,5,271,243665.25,1701.31,2025-05-10,Sold,34.546102,69.219586
+1273,Apartment,Bamyan,Bamyan,Bamyan Valley,1,308,102508.75,938.51,2026-07-21,For Sale,34.820033,67.849713
+1274,Apartment,Jalalabad,Nangarhar,City Center,5,162,89225.96,418.59,2026-08-07,For Sale,34.433693,70.427026
+1275,Apartment,Kunduz,Kunduz,Khanabad Road,3,264,124805.81,868.86,2025-02-07,For Sale,36.729374,68.87257
+1276,Apartment,Kabul,Kabul,Dasht-e-Barchi,1,293,306656.07,1486.63,2026-08-04,Sold,34.550949,69.223008
+1277,Apartment,Jalalabad,Nangarhar,Farm Hada,4,298,124829.07,669.82,2026-06-12,For Sale,34.43278,70.458868
+1278,House,Kunduz,Kunduz,City Center,1,96,46825.84,437.09,2025-02-15,Sold,36.736062,68.841207
+1279,Apartment,Kandahar,Kandahar,Aino Mina,2,84,49038.99,363.17,2025-08-16,Rented,31.642996,65.722595
+1280,Apartment,Kandahar,Kandahar,City Center,5,224,87398.88,498.61,2025-10-11,For Sale,31.643035,65.750567
+1281,House,Ghazni,Ghazni,City Center,1,283,99531.68,885.86,2026-09-02,For Sale,33.557834,68.393659
+1282,Apartment,Kabul,Kabul,Karte 3,5,218,253081.98,1393.28,2026-09-06,For Sale,34.568396,69.20563
+1283,Apartment,Ghazni,Ghazni,City Center,4,101,38850.06,240.23,2025-05-03,For Sale,33.550812,68.402148
+1284,House,Ghazni,Ghazni,City Center,3,103,51224.87,367.29,2025-05-03,For Sale,33.542934,68.418761
+1285,Villa,Bamyan,Bamyan,Bamyan Valley,2,222,113354.53,707.43,2025-05-07,For Sale,34.805595,67.838689
+1286,House,Kunduz,Kunduz,City Center,5,222,139109.87,1112.16,2026-11-13,For Sale,36.723524,68.867722
+1287,Apartment,Mazar-i-Sharif,Balkh,City Center,3,221,127787.42,598.12,2025-08-15,For Sale,36.709724,67.09527
+1288,Commercial,Herat,Herat,Jebrael,0,257,267575.97,1348.48,2025-12-10,For Sale,34.355377,62.209388
+1289,Villa,Jalalabad,Nangarhar,City Center,2,155,157491.08,1420.6,2025-01-04,For Sale,34.446862,70.441502
+1290,Apartment,Kandahar,Kandahar,Aino Mina,3,274,167431.43,1181.85,2025-06-18,Off Market,31.623412,65.720657
+1291,Apartment,Kabul,Kabul,Wazir Akbar Khan,1,286,295809.47,2785.09,2026-09-20,For Sale,34.547487,69.226079
+1292,Apartment,Kabul,Kabul,Shahr-e-Naw,3,176,129423.99,1165.7,2025-03-07,Sold,34.541374,69.206829
+1293,Apartment,Mazar-i-Sharif,Balkh,City Center,2,166,101691.79,477.04,2026-07-19,Sold,36.682525,67.10291
+1294,Villa,Bamyan,Bamyan,Bamyan Valley,4,211,131885.41,730.99,2025-04-01,Sold,34.823925,67.82251
+1295,House,Bamyan,Bamyan,Bamyan Valley,3,302,118090.79,559.53,2026-03-10,Off Market,34.811604,67.798786
+1296,Apartment,Bamyan,Bamyan,City Center,1,282,129471.26,903.91,2026-11-02,For Sale,34.834877,67.82053
+1297,Commercial,Mazar-i-Sharif,Balkh,Rawza,0,279,226146.53,2142.93,2026-01-21,For Sale,36.703404,67.119813
+1298,House,Kandahar,Kandahar,Aino Mina,4,71,57135.08,354.34,2025-04-16,Off Market,31.640631,65.737144
+1299,House,Bamyan,Bamyan,City Center,4,71,35679.38,216.18,2026-02-19,For Sale,34.830115,67.840629
+1300,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,232,111760.21,957.01,2026-08-26,Rented,36.702692,67.129068
+1301,Apartment,Kunduz,Kunduz,Khanabad Road,2,319,100850.79,878.61,2025-03-27,Sold,36.732262,68.854594
+1302,Villa,Jalalabad,Nangarhar,City Center,3,295,286747.58,2309.3,2025-09-10,Sold,34.421652,70.450182
+1303,House,Kandahar,Kandahar,City Center,3,232,110852.7,564.12,2026-05-27,Rented,31.636805,65.733558
+1304,House,Herat,Herat,Old City,1,45,36021.73,178.2,2025-10-04,For Sale,34.376792,62.202257
+1305,Commercial,Herat,Herat,Gulha,0,456,495079.47,2551.14,2025-02-28,For Sale,34.344583,62.179425
+1306,Apartment,Kabul,Kabul,Dasht-e-Barchi,3,258,181165.51,1124.37,2025-07-14,For Sale,34.555218,69.194679
+1307,Villa,Ghazni,Ghazni,City Center,3,130,90006.0,473.33,2025-06-21,Sold,33.561377,68.405042
+1308,Apartment,Herat,Herat,Gulha,2,58,30081.39,253.82,2025-09-23,For Sale,34.347302,62.221574
+1309,House,Jalalabad,Nangarhar,City Center,5,132,72414.82,684.96,2026-06-23,Sold,34.4177,70.446631
+1310,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,280,212700.42,1025.74,2026-08-18,Rented,36.720808,67.088076
+1311,House,Jalalabad,Nangarhar,Farm Hada,5,220,115451.95,772.62,2025-09-17,For Sale,34.435714,70.45112
+1312,House,Herat,Herat,Jebrael,2,143,105171.78,828.05,2026-11-26,For Sale,34.362809,62.196637
+1313,Commercial,Bamyan,Bamyan,City Center,0,373,208506.62,1189.78,2025-12-03,Sold,34.803018,67.806989
+1314,House,Kandahar,Kandahar,Aino Mina,3,227,112106.86,1051.81,2026-09-19,For Sale,31.635249,65.747522
+1315,Villa,Kunduz,Kunduz,City Center,4,124,104362.42,899.62,2025-09-06,For Sale,36.726322,68.861554
+1316,Apartment,Ghazni,Ghazni,Rawza,1,138,40822.21,381.23,2025-04-15,Sold,33.552213,68.428763
+1317,Villa,Ghazni,Ghazni,City Center,4,179,91381.94,779.11,2025-10-27,For Sale,33.545916,68.439506
+1318,House,Kabul,Kabul,Shahr-e-Naw,1,280,308307.83,2646.04,2026-05-19,Sold,34.572655,69.196122
+1319,Apartment,Jalalabad,Nangarhar,City Center,5,306,134313.27,767.43,2025-11-17,Rented,34.422024,70.45677
+1320,House,Jalalabad,Nangarhar,Behsud,5,155,85643.98,461.96,2026-08-13,Rented,34.447982,70.437487
+1321,Apartment,Kunduz,Kunduz,City Center,3,181,90621.78,656.47,2026-07-25,Rented,36.743583,68.852968
+1322,Villa,Kabul,Kabul,Macrorayan,5,60,68841.93,423.9,2025-01-12,Rented,34.548539,69.207248
+1323,Apartment,Kunduz,Kunduz,Khanabad Road,3,120,58084.65,465.69,2025-02-22,Sold,36.725042,68.859339
+1324,House,Kandahar,Kandahar,City Center,3,253,150203.8,802.28,2025-05-10,Rented,31.624697,65.733371
+1325,Apartment,Mazar-i-Sharif,Balkh,City Center,5,114,59199.16,532.25,2026-06-01,Rented,36.716174,67.108609
+1326,Commercial,Mazar-i-Sharif,Balkh,Rawza,0,366,329273.45,2704.09,2025-12-01,Rented,36.694087,67.123153
+1327,Apartment,Ghazni,Ghazni,Rawza,2,309,133420.23,663.54,2025-02-20,For Sale,33.549476,68.44082
+1328,Apartment,Bamyan,Bamyan,Bamyan Valley,5,217,79980.78,581.09,2026-02-11,For Sale,34.821645,67.83022
+1329,Apartment,Mazar-i-Sharif,Balkh,Rawza,4,54,34132.13,311.22,2025-12-04,For Sale,36.718655,67.09999
+1330,House,Kunduz,Kunduz,City Center,4,298,174375.58,1070.96,2025-10-10,For Sale,36.728251,68.8534
+1331,House,Kabul,Kabul,Shahr-e-Naw,3,205,231609.12,1257.64,2025-06-26,Rented,34.573607,69.191606
+1332,House,Mazar-i-Sharif,Balkh,Rawza,4,311,238024.04,2125.89,2026-03-19,For Sale,36.701147,67.132622
+1333,Apartment,Ghazni,Ghazni,Rawza,5,148,51239.69,271.06,2026-09-22,For Sale,33.549631,68.428709
+1334,House,Kunduz,Kunduz,Khanabad Road,4,301,200836.6,1759.67,2026-06-27,Sold,36.725878,68.855521
+1335,Apartment,Kandahar,Kandahar,Loy Wala,5,211,83784.88,709.79,2026-03-25,Rented,31.623118,65.736269
+1336,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,209,174908.82,1519.5,2025-06-06,For Sale,36.695788,67.097599
+1337,House,Jalalabad,Nangarhar,City Center,2,75,46267.27,394.41,2025-10-03,Off Market,34.430759,70.451437
+1338,Apartment,Ghazni,Ghazni,Rawza,5,247,122966.47,1140.09,2026-10-01,For Sale,33.547264,68.416534
+1339,House,Kabul,Kabul,Wazir Akbar Khan,2,53,75835.98,514.18,2025-12-20,Rented,34.554701,69.186934
+1340,Apartment,Kandahar,Kandahar,Loy Wala,3,145,68897.35,407.44,2025-08-10,For Sale,31.623562,65.740686
+1341,Apartment,Kabul,Kabul,Shahr-e-Naw,4,295,285296.01,2488.03,2025-07-02,Rented,34.558781,69.2003
+1342,Apartment,Mazar-i-Sharif,Balkh,City Center,1,308,213296.32,1645.36,2025-05-26,Rented,36.725193,67.111942
+1343,Apartment,Mazar-i-Sharif,Balkh,City Center,1,215,164685.14,1004.95,2025-12-25,Sold,36.704417,67.094063
+1344,House,Kunduz,Kunduz,City Center,2,317,191360.83,993.54,2025-12-25,Rented,36.721567,68.87027
+1345,House,Kunduz,Kunduz,Khanabad Road,3,86,52605.89,299.88,2026-04-14,Sold,36.707428,68.857138
+1346,Commercial,Bamyan,Bamyan,City Center,0,330,200045.62,1363.56,2025-03-28,For Sale,34.794396,67.832936
+1347,House,Herat,Herat,Darwaza Khosh,2,57,37867.68,314.61,2026-02-27,For Sale,34.374301,62.200373
+1348,House,Jalalabad,Nangarhar,Farm Hada,2,292,219479.28,1776.58,2026-08-18,For Sale,34.431261,70.44029
+1349,House,Jalalabad,Nangarhar,Behsud,1,162,77180.03,577.48,2026-04-05,Sold,34.441279,70.41944
+1350,Apartment,Kabul,Kabul,Dasht-e-Barchi,1,130,102530.76,532.06,2026-04-18,For Sale,34.534611,69.210159
+1351,Apartment,Bamyan,Bamyan,City Center,1,201,88269.0,687.68,2025-04-15,Rented,34.813176,67.833781
+1352,House,Kunduz,Kunduz,Khanabad Road,4,81,40208.18,242.35,2026-03-23,Sold,36.724477,68.868487
+1353,Apartment,Ghazni,Ghazni,Rawza,2,91,36913.44,219.48,2025-03-03,Sold,33.546932,68.437941
+1354,House,Herat,Herat,Jebrael,4,278,161959.28,836.81,2025-11-19,Sold,34.344152,62.197795
+1355,House,Jalalabad,Nangarhar,City Center,3,256,193280.8,1179.31,2026-05-26,For Sale,34.429471,70.427823
+1356,Villa,Ghazni,Ghazni,City Center,3,275,219608.33,1654.88,2025-10-22,For Sale,33.566301,68.436367
+1357,Apartment,Mazar-i-Sharif,Balkh,City Center,4,172,85544.37,774.98,2026-02-23,Sold,36.695803,67.095742
+1358,Apartment,Jalalabad,Nangarhar,City Center,2,99,46624.62,392.08,2025-05-21,For Sale,34.43428,70.432876
+1359,Apartment,Herat,Herat,Old City,5,261,228233.88,1799.78,2025-01-21,Rented,34.338,62.219589
+1360,Apartment,Herat,Herat,Jebrael,4,171,140147.89,645.28,2025-12-26,Rented,34.352757,62.192041
+1361,House,Ghazni,Ghazni,Rawza,2,277,119112.89,1055.03,2025-06-24,Rented,33.549131,68.430373
+1362,House,Herat,Herat,Jebrael,2,85,72346.16,663.94,2025-10-20,Rented,34.350956,62.189414
+1363,House,Herat,Herat,Jebrael,1,308,256528.14,2393.2,2026-11-02,For Sale,34.371134,62.215522
+1364,Apartment,Ghazni,Ghazni,City Center,5,194,64281.48,435.04,2025-12-03,For Sale,33.541822,68.402482
+1365,Apartment,Kabul,Kabul,Shahr-e-Naw,2,309,369124.12,1696.15,2026-08-01,For Sale,34.547024,69.214327
+1366,House,Mazar-i-Sharif,Balkh,Rawza,3,84,73356.19,647.95,2026-10-25,For Sale,36.722064,67.11115
+1367,Villa,Kandahar,Kandahar,Loy Wala,5,122,106425.96,640.36,2025-04-10,For Sale,31.604374,65.751217
+1368,Apartment,Kabul,Kabul,Shahr-e-Naw,5,318,266122.91,2025.32,2026-09-03,For Sale,34.566759,69.189621
+1369,House,Kandahar,Kandahar,City Center,5,89,63285.38,422.5,2025-04-25,For Sale,31.624245,65.74404
+1370,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,214,159259.75,1248.55,2025-03-10,Sold,36.708864,67.108202
+1371,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,285,175841.57,998.21,2025-04-23,Rented,36.720873,67.101356
+1372,Apartment,Kabul,Kabul,Macrorayan,3,268,274999.83,1438.25,2026-09-23,For Sale,34.542806,69.190947
+1373,Villa,Mazar-i-Sharif,Balkh,City Center,1,271,295874.13,2423.88,2025-01-03,Sold,36.699828,67.111383
+1374,Apartment,Kandahar,Kandahar,Aino Mina,5,261,109881.51,747.45,2026-06-25,Rented,31.645633,65.738166
+1375,House,Ghazni,Ghazni,City Center,5,317,168334.51,1146.95,2026-04-08,Sold,33.549366,68.419113
+1376,Villa,Kandahar,Kandahar,Loy Wala,3,178,137440.48,794.69,2025-09-07,For Sale,31.615209,65.737805
+1377,House,Herat,Herat,Gulha,2,122,105615.54,1001.31,2026-02-14,Rented,34.368169,62.194711
+1378,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,71,49674.17,349.93,2025-01-08,For Sale,36.692782,67.098299
+1379,Commercial,Jalalabad,Nangarhar,City Center,0,527,465005.52,3654.11,2025-02-17,For Sale,34.423543,70.432149
+1380,Apartment,Kandahar,Kandahar,Aino Mina,4,202,80164.75,577.42,2026-07-15,Rented,31.620415,65.737452
+1381,Villa,Kandahar,Kandahar,Aino Mina,5,244,236555.95,2116.04,2025-08-17,Sold,31.620524,65.728039
+1382,House,Herat,Herat,Jebrael,4,123,107768.46,952.71,2026-01-12,Sold,34.354556,62.206603
+1383,Villa,Kunduz,Kunduz,City Center,3,192,133329.83,1032.44,2025-03-03,Rented,36.732064,68.874802
+1384,Apartment,Bamyan,Bamyan,City Center,4,249,93749.55,517.53,2025-06-23,Off Market,34.807941,67.829723
+1385,Commercial,Ghazni,Ghazni,Rawza,0,555,366991.9,2646.47,2025-04-13,Rented,33.547664,68.428203
+1386,House,Herat,Herat,Darwaza Khosh,2,123,71756.56,324.12,2026-10-30,For Sale,34.348733,62.181774
+1387,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,158,97112.06,556.14,2026-07-13,Sold,36.718518,67.110264
+1388,Villa,Herat,Herat,Jebrael,5,141,154952.11,1218.4,2026-10-09,Sold,34.343334,62.224408
+1389,House,Herat,Herat,Gulha,3,70,67934.64,522.24,2025-10-14,Rented,34.359851,62.193432
+1390,Apartment,Ghazni,Ghazni,City Center,3,186,82030.48,535.69,2025-03-21,Off Market,33.558116,68.430686
+1391,Commercial,Kunduz,Kunduz,City Center,0,128,83959.39,658.74,2025-02-23,For Sale,36.741588,68.864471
+1392,Apartment,Jalalabad,Nangarhar,Behsud,5,140,74652.41,380.56,2025-10-07,Rented,34.410343,70.451436
+1393,Commercial,Kabul,Kabul,Shahr-e-Naw,0,458,634523.43,3698.23,2025-08-08,Sold,34.53756,69.211552
+1394,Apartment,Ghazni,Ghazni,Rawza,2,51,18173.37,166.81,2025-11-23,Sold,33.555838,68.441039
+1395,House,Ghazni,Ghazni,Rawza,1,209,107441.22,820.19,2026-04-02,Rented,33.569449,68.424078
+1396,Apartment,Herat,Herat,Darwaza Khosh,3,179,154557.54,794.54,2026-09-25,Rented,34.369754,62.193545
+1397,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,310,197157.86,1713.47,2025-02-16,For Sale,36.717773,67.123604
+1398,House,Ghazni,Ghazni,Rawza,4,115,43807.97,383.81,2026-04-23,For Sale,33.56247,68.440179
+1399,Villa,Jalalabad,Nangarhar,Behsud,5,133,82644.17,632.71,2026-02-17,Rented,34.452161,70.456444
+1400,Apartment,Kabul,Kabul,Shahr-e-Naw,1,252,185562.64,1114.52,2025-05-06,Rented,34.559794,69.213994
+1401,Apartment,Ghazni,Ghazni,Rawza,5,317,111073.54,766.89,2026-03-11,Off Market,33.548487,68.431166
+1402,House,Herat,Herat,Gulha,1,164,95718.56,769.75,2025-08-17,Rented,34.342825,62.198502
+1403,Apartment,Bamyan,Bamyan,Bamyan Valley,2,129,57505.58,481.92,2026-07-02,For Sale,34.836733,67.813736
+1404,House,Jalalabad,Nangarhar,Behsud,5,159,92081.21,525.34,2026-09-07,Rented,34.42774,70.459721
+1405,House,Kunduz,Kunduz,Khanabad Road,3,313,182308.86,1223.93,2026-11-14,Sold,36.73396,68.88165
+1406,Apartment,Ghazni,Ghazni,City Center,3,163,56142.67,398.91,2025-08-12,Off Market,33.56216,68.430211
+1407,Apartment,Jalalabad,Nangarhar,Farm Hada,4,263,127251.64,728.11,2025-06-02,Rented,34.436165,70.450543
+1408,House,Bamyan,Bamyan,City Center,4,123,70281.95,543.16,2025-09-30,Rented,34.826178,67.827167
+1409,House,Ghazni,Ghazni,City Center,1,256,104861.17,897.02,2025-12-17,Rented,33.567957,68.439144
+1410,Apartment,Ghazni,Ghazni,City Center,2,265,116572.12,529.09,2025-05-14,Rented,33.564308,68.444736
+1411,Apartment,Jalalabad,Nangarhar,Behsud,2,251,98867.49,909.96,2026-07-22,For Sale,34.422884,70.431943
+1412,House,Mazar-i-Sharif,Balkh,Rawza,2,276,187710.32,1448.26,2025-06-08,Rented,36.691435,67.105139
+1413,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,212,215491.86,1879.78,2025-03-10,For Sale,34.544167,69.202262
+1414,Apartment,Mazar-i-Sharif,Balkh,City Center,2,247,141035.44,859.52,2025-10-06,Off Market,36.709012,67.116889
+1415,Apartment,Ghazni,Ghazni,City Center,1,192,69131.93,607.98,2025-07-08,Rented,33.546725,68.436934
+1416,Villa,Kabul,Kabul,Dasht-e-Barchi,4,281,403075.03,3274.01,2025-03-31,For Sale,34.556132,69.191335
+1417,Apartment,Jalalabad,Nangarhar,City Center,2,110,56475.0,507.91,2026-03-01,For Sale,34.42038,70.456103
+1418,House,Kabul,Kabul,Dasht-e-Barchi,1,59,79929.77,753.2,2026-01-02,Rented,34.553914,69.206385
+1419,Villa,Kandahar,Kandahar,City Center,4,293,306353.72,2432.99,2025-06-15,Sold,31.623966,65.729192
+1420,Apartment,Bamyan,Bamyan,City Center,1,185,52283.04,407.92,2025-03-01,Sold,34.836534,67.829562
+1421,Apartment,Bamyan,Bamyan,City Center,1,221,103029.36,504.69,2025-08-27,Sold,34.841568,67.825423
+1422,Apartment,Kunduz,Kunduz,City Center,4,282,141142.28,1316.3,2026-05-13,Sold,36.744791,68.869073
+1423,Commercial,Mazar-i-Sharif,Balkh,Rawza,0,435,349843.98,2917.55,2026-04-05,Rented,36.712799,67.110438
+1424,Apartment,Kabul,Kabul,Karte 3,4,95,72110.82,441.2,2026-05-29,For Sale,34.566478,69.209864
+1425,House,Ghazni,Ghazni,Rawza,1,295,121326.99,599.66,2026-08-14,For Sale,33.561984,68.415586
+1426,Apartment,Kandahar,Kandahar,City Center,4,250,110443.44,902.87,2025-06-24,Off Market,31.626658,65.725789
+1427,Apartment,Ghazni,Ghazni,City Center,3,104,43863.56,289.77,2025-07-05,Rented,33.569221,68.43274
+1428,Commercial,Bamyan,Bamyan,Bamyan Valley,0,87,55237.37,471.71,2026-05-29,Sold,34.815864,67.826751
+1429,Apartment,Ghazni,Ghazni,Rawza,3,80,39031.79,288.4,2026-01-20,For Sale,33.55363,68.419572
+1430,House,Kabul,Kabul,Shahr-e-Naw,1,264,226997.59,1797.62,2025-02-01,Rented,34.574293,69.205889
+1431,Villa,Ghazni,Ghazni,City Center,3,65,29779.63,165.06,2025-06-24,Sold,33.55061,68.44215
+1432,House,Herat,Herat,Darwaza Khosh,3,230,215892.57,1849.35,2026-01-27,For Sale,34.354201,62.181088
+1433,Apartment,Herat,Herat,Darwaza Khosh,1,87,44573.95,206.56,2026-01-05,For Sale,34.361308,62.207216
+1434,Commercial,Jalalabad,Nangarhar,Behsud,0,380,249581.8,1999.6,2026-01-03,For Sale,34.430958,70.445266
+1435,Apartment,Kabul,Kabul,Karte 3,3,115,89480.43,541.71,2025-07-28,For Sale,34.556117,69.214148
+1436,House,Ghazni,Ghazni,Rawza,1,141,74672.52,415.84,2025-12-15,Off Market,33.556226,68.431126
+1437,Apartment,Mazar-i-Sharif,Balkh,City Center,1,202,100972.93,862.14,2025-08-16,For Sale,36.69259,67.105908
+1438,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,307,183990.99,1146.87,2025-01-06,Off Market,36.713025,67.102189
+1439,Villa,Ghazni,Ghazni,Rawza,3,221,109966.4,621.2,2025-01-14,For Sale,33.56625,68.425543
+1440,Apartment,Mazar-i-Sharif,Balkh,City Center,2,302,232833.65,1577.37,2025-08-25,Sold,36.708482,67.122322
+1441,Apartment,Kabul,Kabul,Karte 3,1,247,239796.47,1799.31,2025-10-21,For Sale,34.550067,69.184724
+1442,House,Bamyan,Bamyan,Bamyan Valley,5,242,137838.4,678.3,2025-10-22,For Sale,34.825199,67.833792
+1443,Villa,Bamyan,Bamyan,Bamyan Valley,2,233,125646.38,1097.02,2026-03-05,For Sale,34.836671,67.807544
+1444,Apartment,Kunduz,Kunduz,Khanabad Road,4,49,22610.41,170.16,2025-03-12,For Sale,36.741592,68.870803
+1445,Apartment,Kunduz,Kunduz,City Center,4,192,85333.75,662.88,2026-04-08,Sold,36.741872,68.850017
+1446,Apartment,Kandahar,Kandahar,Aino Mina,2,94,65970.66,534.35,2025-03-21,Rented,31.630023,65.756067
+1447,Apartment,Mazar-i-Sharif,Balkh,City Center,2,283,212731.51,1725.13,2025-09-18,Sold,36.720829,67.104517
+1448,Apartment,Herat,Herat,Old City,4,299,147576.41,1029.64,2026-12-01,Sold,34.33122,62.210395
+1449,House,Kabul,Kabul,Shahr-e-Naw,3,247,295583.24,1440.58,2025-03-28,For Sale,34.572651,69.222019
+1450,Commercial,Herat,Herat,Gulha,0,187,135650.3,1266.43,2025-12-19,For Sale,34.32477,62.21113
+1451,Commercial,Kandahar,Kandahar,Loy Wala,0,120,105218.74,807.05,2026-04-12,Rented,31.645191,65.740774
+1452,House,Bamyan,Bamyan,Bamyan Valley,4,178,85912.15,473.41,2026-10-17,For Sale,34.829066,67.822621
+1453,House,Kandahar,Kandahar,Loy Wala,2,287,216263.86,1299.8,2026-11-04,Rented,31.628764,65.755429
+1454,House,Kunduz,Kunduz,Khanabad Road,4,230,95832.07,600.58,2026-08-11,For Sale,36.728703,68.872235
+1455,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,85,47185.97,327.88,2026-03-09,For Sale,36.698766,67.091229
+1456,Apartment,Kunduz,Kunduz,Khanabad Road,5,90,32180.54,191.43,2026-04-13,For Sale,36.737861,68.873537
+1457,Apartment,Bamyan,Bamyan,City Center,3,244,81923.59,390.91,2026-02-13,For Sale,34.822306,67.83681
+1458,Apartment,Kabul,Kabul,Wazir Akbar Khan,1,196,197172.41,1565.31,2026-01-11,For Sale,34.555327,69.225875
+1459,Apartment,Kunduz,Kunduz,Khanabad Road,2,172,90384.49,618.55,2025-03-20,For Sale,36.742789,68.856304
+1460,Apartment,Bamyan,Bamyan,Bamyan Valley,3,261,110888.76,862.87,2026-03-10,Rented,34.821632,67.827854
+1461,Apartment,Kandahar,Kandahar,City Center,2,129,57651.72,526.5,2025-06-05,For Sale,31.615436,65.754544
+1462,Apartment,Jalalabad,Nangarhar,Farm Hada,4,143,58889.64,438.84,2026-11-05,Sold,34.410417,70.447473
+1463,Apartment,Herat,Herat,Gulha,5,98,53640.71,257.69,2025-08-27,For Sale,34.349357,62.201704
+1464,Apartment,Kandahar,Kandahar,Loy Wala,5,215,139570.96,1278.6,2026-11-24,Sold,31.633307,65.738452
+1465,Apartment,Kandahar,Kandahar,Loy Wala,1,282,152165.14,1230.23,2025-08-09,For Sale,31.646634,65.743734
+1466,Apartment,Kabul,Kabul,Shahr-e-Naw,3,149,143387.37,902.9,2026-06-08,For Sale,34.579283,69.212665
+1467,Apartment,Ghazni,Ghazni,City Center,5,175,78947.9,536.04,2025-09-14,Sold,33.542868,68.442623
+1468,Villa,Kandahar,Kandahar,Loy Wala,5,195,201893.73,1679.02,2026-08-17,Rented,31.640771,65.740495
+1469,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,196,99000.82,551.63,2025-02-27,For Sale,36.742068,67.109749
+1470,Villa,Mazar-i-Sharif,Balkh,Rawza,1,113,108714.0,963.8,2025-02-16,Rented,36.726927,67.099297
+1471,Apartment,Mazar-i-Sharif,Balkh,City Center,2,47,28062.63,146.87,2026-01-17,Rented,36.710161,67.115722
+1472,Villa,Jalalabad,Nangarhar,Farm Hada,2,279,247085.51,1369.27,2026-05-14,Rented,34.431004,70.437893
+1473,Apartment,Herat,Herat,Darwaza Khosh,2,137,88568.41,528.11,2025-09-27,For Sale,34.339228,62.205062
+1474,Apartment,Ghazni,Ghazni,Rawza,5,205,74189.4,483.4,2025-05-22,Sold,33.573073,68.404551
+1475,House,Kandahar,Kandahar,Loy Wala,5,117,67989.29,314.09,2026-11-28,Sold,31.636511,65.758432
+1476,Apartment,Kabul,Kabul,Wazir Akbar Khan,2,118,87168.74,780.18,2026-06-03,Rented,34.538886,69.199928
+1477,Apartment,Kunduz,Kunduz,Khanabad Road,4,301,148980.84,1253.54,2026-09-20,Rented,36.724352,68.873644
+1478,Villa,Jalalabad,Nangarhar,Behsud,3,187,192816.66,1015.5,2025-12-01,Rented,34.462764,70.436733
+1479,Apartment,Bamyan,Bamyan,City Center,5,202,73444.66,588.15,2025-07-25,For Sale,34.832893,67.816843
+1480,House,Ghazni,Ghazni,Rawza,4,280,138796.66,1178.14,2026-03-10,For Sale,33.558837,68.407497
+1481,Apartment,Kandahar,Kandahar,Loy Wala,2,50,22104.27,136.67,2025-11-22,For Sale,31.619096,65.745115
+1482,Villa,Jalalabad,Nangarhar,Farm Hada,4,280,257645.49,1959.96,2026-02-24,Rented,34.440627,70.432978
+1483,Commercial,Jalalabad,Nangarhar,Behsud,0,238,164213.8,1486.96,2025-10-08,For Sale,34.421242,70.459475
+1484,House,Kabul,Kabul,Dasht-e-Barchi,5,189,265340.39,1326.76,2026-04-17,For Sale,34.570812,69.198866
+1485,Apartment,Kunduz,Kunduz,City Center,5,308,97690.19,447.18,2025-08-21,Rented,36.726704,68.873716
+1486,Apartment,Kunduz,Kunduz,Khanabad Road,5,304,107617.26,746.73,2026-01-06,Sold,36.728077,68.877734
+1487,Villa,Jalalabad,Nangarhar,Farm Hada,3,234,183728.86,953.35,2026-10-10,For Sale,34.439459,70.440758
+1488,Apartment,Ghazni,Ghazni,Rawza,3,303,155267.41,770.24,2026-04-22,Off Market,33.555427,68.413755
+1489,House,Bamyan,Bamyan,Bamyan Valley,3,223,126192.26,713.31,2025-12-02,Rented,34.826624,67.853416
+1490,Apartment,Bamyan,Bamyan,Bamyan Valley,3,128,58085.81,469.46,2026-06-06,Sold,34.800333,67.83497
+1491,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,390,283647.68,2035.15,2025-05-21,Sold,36.705449,67.103927
+1492,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,227,215240.88,1405.58,2025-08-27,For Sale,34.548262,69.211409
+1493,House,Bamyan,Bamyan,City Center,2,286,94738.28,438.94,2025-12-23,Rented,34.790493,67.835316
+1494,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,148,65206.57,385.57,2025-05-21,Rented,36.708135,67.120731
+1495,Villa,Bamyan,Bamyan,Bamyan Valley,2,165,122234.76,671.96,2026-08-31,Rented,34.821909,67.839332
+1496,Villa,Jalalabad,Nangarhar,Farm Hada,3,279,286922.07,2319.2,2025-05-12,For Sale,34.427399,70.450865
+1497,House,Herat,Herat,Jebrael,5,144,84229.37,764.43,2025-06-20,Sold,34.353802,62.185927
+1498,House,Ghazni,Ghazni,Rawza,4,172,95609.3,670.78,2025-08-04,Sold,33.551935,68.428734
+1499,Apartment,Herat,Herat,Old City,3,299,165083.12,1006.1,2026-09-16,Sold,34.33818,62.205895
+1500,House,Kandahar,Kandahar,City Center,5,217,104757.69,511.37,2026-08-28,For Sale,31.631897,65.735667
+1501,House,Herat,Herat,Gulha,4,239,196044.19,1299.82,2026-07-06,Rented,34.362365,62.218636
+1502,Apartment,Herat,Herat,Old City,4,182,143124.87,983.33,2025-10-05,Off Market,34.379974,62.199034
+1503,House,Kabul,Kabul,Dasht-e-Barchi,4,262,337762.72,2501.34,2025-09-13,Rented,34.540359,69.177737
+1504,Villa,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,309,343865.52,2185.5,2025-05-18,Rented,36.714423,67.120787
+1505,Apartment,Kabul,Kabul,Macrorayan,2,154,132286.04,707.79,2026-11-23,For Sale,34.561701,69.211873
+1506,House,Ghazni,Ghazni,Rawza,3,131,64641.5,379.85,2025-12-06,For Sale,33.550358,68.451181
+1507,House,Herat,Herat,Old City,4,265,186351.79,851.46,2026-10-22,Sold,34.366468,62.203728
+1508,Commercial,Bamyan,Bamyan,Bamyan Valley,0,289,140220.71,1031.93,2025-05-28,For Sale,34.822807,67.828265
+1509,Apartment,Kandahar,Kandahar,Loy Wala,4,264,111087.67,733.43,2026-04-29,For Sale,31.632891,65.741936
+1510,Apartment,Herat,Herat,Old City,5,130,97747.75,880.74,2026-08-22,For Sale,34.341202,62.217802
+1511,Apartment,Kabul,Kabul,Shahr-e-Naw,1,151,174433.27,1461.3,2026-08-26,Sold,34.564707,69.195192
+1512,Apartment,Bamyan,Bamyan,Bamyan Valley,1,299,113869.93,776.41,2026-10-28,Rented,34.841253,67.824981
+1513,Apartment,Kunduz,Kunduz,City Center,1,231,127622.86,719.18,2025-03-31,Sold,36.733674,68.882077
+1514,House,Kabul,Kabul,Dasht-e-Barchi,2,58,52335.27,389.29,2026-11-04,For Sale,34.562083,69.210046
+1515,Villa,Herat,Herat,Old City,2,140,165730.41,858.3,2026-05-15,Sold,34.344744,62.21792
+1516,Apartment,Jalalabad,Nangarhar,Farm Hada,2,237,101316.14,800.39,2026-07-08,Sold,34.422335,70.433177
+1517,House,Kandahar,Kandahar,Aino Mina,2,290,175174.54,1265.52,2026-06-14,For Sale,31.627325,65.716761
+1518,Commercial,Kunduz,Kunduz,Khanabad Road,0,232,135953.7,1187.55,2025-06-17,Sold,36.725815,68.861404
+1519,Apartment,Kandahar,Kandahar,City Center,4,64,29462.94,258.14,2025-05-11,For Sale,31.636517,65.746429
+1520,Apartment,Herat,Herat,Gulha,3,199,143169.72,1092.91,2026-02-18,For Sale,34.369266,62.213881
+1521,Apartment,Kandahar,Kandahar,Loy Wala,4,162,112448.19,659.01,2026-07-23,For Sale,31.645712,65.72972
+1522,House,Kabul,Kabul,Dasht-e-Barchi,4,96,83855.79,693.18,2025-12-09,Rented,34.552081,69.229372
+1523,Commercial,Kunduz,Kunduz,Khanabad Road,0,149,109999.67,698.65,2025-05-22,Off Market,36.701196,68.855785
+1524,Apartment,Herat,Herat,Gulha,2,113,82364.99,570.31,2026-10-07,Off Market,34.351161,62.204208
+1525,Apartment,Kandahar,Kandahar,City Center,5,156,67389.02,383.82,2025-11-19,For Sale,31.62784,65.747163
+1526,Apartment,Ghazni,Ghazni,City Center,4,55,21364.58,148.93,2025-12-15,Rented,33.557827,68.439464
+1527,Apartment,Kunduz,Kunduz,City Center,4,246,84428.65,458.65,2025-07-11,Sold,36.72044,68.869781
+1528,Apartment,Ghazni,Ghazni,City Center,3,105,50021.2,371.91,2026-01-16,For Sale,33.555499,68.422765
+1529,Villa,Mazar-i-Sharif,Balkh,Rawza,2,92,75037.99,437.33,2026-05-18,Off Market,36.706881,67.101047
+1530,Apartment,Bamyan,Bamyan,City Center,4,125,42129.79,268.92,2026-08-09,For Sale,34.832937,67.827521
+1531,Commercial,Ghazni,Ghazni,Rawza,0,589,320036.25,2591.02,2026-09-15,Sold,33.537878,68.445761
+1532,Apartment,Kabul,Kabul,Shahr-e-Naw,5,158,134832.18,1131.98,2025-11-19,For Sale,34.549809,69.184826
+1533,Apartment,Herat,Herat,Old City,1,187,106173.01,846.2,2025-10-10,For Sale,34.364206,62.190376
+1534,Apartment,Ghazni,Ghazni,Rawza,2,141,47672.45,389.8,2025-06-03,Sold,33.546997,68.419122
+1535,House,Kunduz,Kunduz,Khanabad Road,3,151,96062.56,856.92,2026-06-22,For Sale,36.730599,68.855015
+1536,Villa,Ghazni,Ghazni,Rawza,4,222,118758.18,833.3,2026-05-21,For Sale,33.549449,68.419104
+1537,Apartment,Herat,Herat,Old City,4,224,194733.41,1009.22,2026-07-16,Sold,34.384459,62.189275
+1538,House,Mazar-i-Sharif,Balkh,Rawza,3,86,51277.42,482.6,2026-08-21,For Sale,36.70028,67.095329
+1539,House,Mazar-i-Sharif,Balkh,City Center,1,213,182099.22,888.67,2025-05-09,For Sale,36.721905,67.111386
+1540,Apartment,Herat,Herat,Darwaza Khosh,2,200,148135.32,1008.25,2026-11-07,For Sale,34.358552,62.194642
+1541,Apartment,Bamyan,Bamyan,City Center,4,170,69008.93,487.13,2025-04-04,Sold,34.830615,67.80189
+1542,House,Kunduz,Kunduz,Khanabad Road,4,142,76371.12,689.16,2025-10-18,Off Market,36.715083,68.839687
+1543,Apartment,Kabul,Kabul,Dasht-e-Barchi,3,214,145882.61,1003.82,2026-05-18,For Sale,34.545777,69.177483
+1544,House,Kabul,Kabul,Dasht-e-Barchi,2,61,72972.36,524.25,2026-05-14,For Sale,34.541969,69.209636
+1545,Commercial,Jalalabad,Nangarhar,Farm Hada,0,246,217437.92,1809.56,2026-09-13,Rented,34.439513,70.451261
+1546,House,Kunduz,Kunduz,City Center,2,270,110316.74,684.89,2025-12-23,For Sale,36.69175,68.865258
+1547,House,Kunduz,Kunduz,City Center,2,204,89827.13,609.7,2025-07-06,Sold,36.721704,68.866721
+1548,Apartment,Bamyan,Bamyan,City Center,4,116,46854.35,444.86,2026-08-29,For Sale,34.819325,67.827271
+1549,House,Kabul,Kabul,Dasht-e-Barchi,1,112,151688.73,1409.01,2025-06-02,For Sale,34.547878,69.189958
+1550,House,Herat,Herat,Darwaza Khosh,4,70,60167.8,278.74,2026-11-07,Sold,34.350543,62.200255
+1551,Apartment,Kabul,Kabul,Dasht-e-Barchi,3,103,74463.09,624.65,2026-10-13,Off Market,34.545825,69.202771
+1552,House,Herat,Herat,Gulha,3,298,256576.92,1840.86,2025-04-27,For Sale,34.343903,62.205855
+1553,House,Bamyan,Bamyan,City Center,4,237,120411.2,1094.93,2025-11-06,For Sale,34.825168,67.825464
+1554,Apartment,Kandahar,Kandahar,City Center,3,81,55231.81,312.32,2025-07-17,For Sale,31.638627,65.739522
+1555,Apartment,Bamyan,Bamyan,City Center,5,264,99380.83,620.49,2025-06-06,For Sale,34.823436,67.835222
+1556,House,Kabul,Kabul,Wazir Akbar Khan,5,77,92012.04,592.99,2025-10-12,Rented,34.560445,69.185801
+1557,Apartment,Kunduz,Kunduz,Khanabad Road,4,273,111225.98,741.66,2026-02-08,Sold,36.733096,68.860651
+1558,Apartment,Kabul,Kabul,Shahr-e-Naw,3,53,42853.53,404.49,2025-06-06,For Sale,34.564734,69.224022
+1559,Apartment,Kunduz,Kunduz,City Center,5,169,53351.99,483.76,2026-07-09,For Sale,36.744059,68.868418
+1560,Apartment,Jalalabad,Nangarhar,City Center,1,261,123912.23,912.19,2026-10-20,Sold,34.446113,70.439025
+1561,House,Herat,Herat,Darwaza Khosh,4,267,256611.13,2227.4,2026-03-31,Sold,34.352409,62.221801
+1562,Apartment,Bamyan,Bamyan,Bamyan Valley,5,55,22367.27,127.74,2025-02-13,For Sale,34.800552,67.832062
+1563,Apartment,Herat,Herat,Gulha,5,92,52291.21,259.22,2026-05-28,Sold,34.342106,62.218738
+1564,Apartment,Jalalabad,Nangarhar,Farm Hada,1,289,127688.13,1059.84,2025-09-18,For Sale,34.456617,70.452376
+1565,Commercial,Kunduz,Kunduz,City Center,0,80,56507.24,520.77,2026-10-05,For Sale,36.712444,68.859516
+1566,House,Kabul,Kabul,Karte 3,4,155,214629.56,1591.37,2025-07-12,Sold,34.546446,69.17786
+1567,Commercial,Herat,Herat,Jebrael,0,534,562753.24,3692.72,2025-03-21,Off Market,34.33806,62.227501
+1568,House,Jalalabad,Nangarhar,Behsud,3,270,131923.11,693.2,2026-05-02,Rented,34.419154,70.460169
+1569,Apartment,Bamyan,Bamyan,Bamyan Valley,2,210,72503.98,514.71,2026-07-20,For Sale,34.825642,67.823439
+1570,Apartment,Ghazni,Ghazni,City Center,2,73,27313.78,134.65,2025-02-25,For Sale,33.549817,68.419564
+1571,Villa,Bamyan,Bamyan,City Center,5,76,39679.57,195.99,2026-10-07,Sold,34.840201,67.83677
+1572,Apartment,Jalalabad,Nangarhar,Behsud,2,182,72342.46,350.93,2026-04-29,Sold,34.453632,70.454445
+1573,Apartment,Kandahar,Kandahar,Loy Wala,4,77,38331.71,185.57,2026-07-11,For Sale,31.642549,65.714921
+1574,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,225,210373.71,1240.84,2026-02-09,For Sale,34.555736,69.208773
+1575,Apartment,Ghazni,Ghazni,City Center,3,75,29927.73,150.01,2025-12-09,For Sale,33.548161,68.427181
+1576,Apartment,Bamyan,Bamyan,Bamyan Valley,4,210,75878.89,596.38,2026-10-07,Rented,34.796171,67.83759
+1577,Apartment,Mazar-i-Sharif,Balkh,City Center,1,99,69711.79,359.34,2025-03-06,Off Market,36.719382,67.126157
+1578,House,Kabul,Kabul,Shahr-e-Naw,1,125,172826.06,1632.04,2025-06-12,Sold,34.545697,69.2227
+1579,Villa,Ghazni,Ghazni,City Center,3,278,138982.58,723.41,2025-01-15,For Sale,33.565526,68.447886
+1580,House,Herat,Herat,Old City,4,286,193919.02,1620.39,2025-02-11,For Sale,34.355281,62.198091
+1581,Apartment,Kabul,Kabul,Karte 3,2,137,160511.08,1471.42,2025-05-31,Rented,34.540228,69.222707
+1582,Apartment,Kabul,Kabul,Shahr-e-Naw,3,102,119052.03,582.18,2025-09-30,Rented,34.551669,69.195134
+1583,Commercial,Kunduz,Kunduz,City Center,0,465,225786.03,1926.55,2025-07-07,Rented,36.732101,68.846784
+1584,House,Kabul,Kabul,Macrorayan,4,63,71502.79,617.52,2025-11-23,For Sale,34.557564,69.21233
+1585,Apartment,Herat,Herat,Gulha,4,98,80556.79,726.74,2026-01-09,Sold,34.368814,62.209199
+1586,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,207,90772.4,533.14,2026-05-05,For Sale,36.70479,67.110715
+1587,House,Ghazni,Ghazni,Rawza,1,307,155078.94,1361.49,2026-09-22,Sold,33.559528,68.442249
+1588,House,Herat,Herat,Jebrael,4,162,129442.31,1092.14,2025-12-02,Rented,34.346805,62.189615
+1589,Apartment,Herat,Herat,Darwaza Khosh,4,308,216776.22,1833.61,2025-03-30,Sold,34.352736,62.23336
+1590,House,Jalalabad,Nangarhar,Farm Hada,3,259,189567.89,1565.78,2026-11-03,Sold,34.428945,70.423581
+1591,House,Herat,Herat,Old City,5,282,283740.95,2692.06,2026-09-07,Rented,34.337506,62.21802
+1592,Villa,Bamyan,Bamyan,Bamyan Valley,4,100,53458.9,471.67,2026-06-11,Rented,34.823739,67.832114
+1593,Apartment,Kandahar,Kandahar,Aino Mina,5,178,76526.15,574.33,2026-03-21,Off Market,31.623946,65.742462
+1594,House,Kandahar,Kandahar,Aino Mina,4,245,120140.29,1058.98,2026-01-23,For Sale,31.630262,65.736066
+1595,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,119,91607.49,441.32,2026-11-21,For Sale,36.702948,67.110465
+1596,Apartment,Kabul,Kabul,Dasht-e-Barchi,1,82,87552.04,548.9,2026-04-01,For Sale,34.556233,69.198884
+1597,House,Jalalabad,Nangarhar,Behsud,3,81,57849.05,413.49,2025-05-01,For Sale,34.432095,70.467272
+1598,House,Kabul,Kabul,Macrorayan,3,87,96524.52,640.52,2025-01-25,For Sale,34.528504,69.206794
+1599,Villa,Bamyan,Bamyan,City Center,4,109,57288.2,395.44,2026-03-20,For Sale,34.832656,67.847756
+1600,House,Kandahar,Kandahar,Loy Wala,2,184,122448.98,781.76,2025-10-23,For Sale,31.650373,65.733469
+1601,Apartment,Kunduz,Kunduz,City Center,4,253,113039.68,716.34,2025-07-23,For Sale,36.738845,68.844178
+1602,Apartment,Bamyan,Bamyan,Bamyan Valley,2,144,45579.86,356.72,2025-03-26,Sold,34.812587,67.832116
+1603,Commercial,Kabul,Kabul,Karte 3,0,274,425162.61,3455.49,2025-01-21,Sold,34.558568,69.207272
+1604,Villa,Kunduz,Kunduz,Khanabad Road,2,129,63708.71,537.51,2026-03-30,For Sale,36.751165,68.862788
+1605,Apartment,Herat,Herat,Old City,1,274,164340.04,1089.31,2026-09-01,For Sale,34.374305,62.19995
+1606,Apartment,Herat,Herat,Old City,5,262,182433.59,822.94,2025-04-28,Off Market,34.35242,62.19896
+1607,Villa,Mazar-i-Sharif,Balkh,Rawza,1,255,242688.8,1592.07,2025-09-11,Rented,36.718966,67.121057
+1608,House,Jalalabad,Nangarhar,Farm Hada,4,318,235619.82,1454.91,2025-01-09,Sold,34.411373,70.436546
+1609,Apartment,Jalalabad,Nangarhar,Behsud,2,224,88006.18,830.76,2025-10-03,For Sale,34.43499,70.457121
+1610,Apartment,Ghazni,Ghazni,City Center,5,120,58089.22,423.32,2026-11-04,Rented,33.579981,68.458268
+1611,House,Kabul,Kabul,Macrorayan,3,179,216977.12,1670.28,2025-10-28,For Sale,34.574179,69.196781
+1612,Apartment,Jalalabad,Nangarhar,Farm Hada,1,133,61343.81,439.84,2026-11-24,Sold,34.418315,70.444454
+1613,Commercial,Herat,Herat,Old City,0,124,104587.98,571.3,2026-04-08,For Sale,34.346026,62.191181
+1614,Apartment,Bamyan,Bamyan,City Center,3,147,68427.78,488.01,2025-07-19,Sold,34.823411,67.846536
+1615,Apartment,Herat,Herat,Gulha,4,286,236535.18,1331.06,2026-01-08,For Sale,34.368184,62.198892
+1616,Apartment,Kandahar,Kandahar,Loy Wala,2,212,127507.73,646.63,2026-03-03,Off Market,31.631916,65.735556
+1617,Villa,Mazar-i-Sharif,Balkh,City Center,4,216,240877.28,1919.53,2026-08-08,Sold,36.719929,67.109842
+1618,House,Jalalabad,Nangarhar,Farm Hada,2,319,227818.72,1790.07,2025-09-17,Rented,34.449535,70.448059
+1619,Commercial,Bamyan,Bamyan,City Center,0,455,232750.43,1298.17,2025-07-22,For Sale,34.825273,67.842294
+1620,Apartment,Herat,Herat,Gulha,5,53,40746.23,314.63,2026-10-23,Off Market,34.3645,62.192701
+1621,Apartment,Kunduz,Kunduz,City Center,1,184,86812.34,607.25,2025-12-29,For Sale,36.743641,68.869357
+1622,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,103,62239.81,386.58,2026-10-11,For Sale,36.72335,67.097866
+1623,House,Bamyan,Bamyan,City Center,1,119,55885.2,470.05,2025-11-26,Sold,34.804229,67.833888
+1624,Villa,Kunduz,Kunduz,City Center,1,290,204775.51,1648.89,2026-03-07,For Sale,36.71955,68.86804
+1625,Apartment,Kandahar,Kandahar,Loy Wala,4,132,70954.05,657.56,2026-09-24,For Sale,31.630877,65.724599
+1626,Apartment,Ghazni,Ghazni,Rawza,5,95,40197.75,183.82,2026-02-11,For Sale,33.583602,68.411383
+1627,Apartment,Bamyan,Bamyan,City Center,1,88,34687.02,271.1,2025-04-26,For Sale,34.819578,67.822482
+1628,House,Kabul,Kabul,Dasht-e-Barchi,5,113,161818.03,1446.85,2025-01-16,Rented,34.553337,69.202067
+1629,Apartment,Herat,Herat,Old City,2,149,120400.62,1082.13,2026-08-29,For Sale,34.370549,62.184799
+1630,House,Kabul,Kabul,Wazir Akbar Khan,4,89,72953.52,383.52,2026-11-09,Sold,34.543734,69.187669
+1631,House,Ghazni,Ghazni,City Center,2,193,66840.53,569.36,2026-07-03,Sold,33.56301,68.432323
+1632,Apartment,Kandahar,Kandahar,City Center,1,50,26978.09,238.56,2025-12-01,Rented,31.623921,65.740196
+1633,House,Bamyan,Bamyan,Bamyan Valley,4,319,123671.56,960.57,2026-07-27,Rented,34.857546,67.81899
+1634,House,Kabul,Kabul,Karte 3,2,292,274071.47,2385.07,2025-07-16,Sold,34.566323,69.18604
+1635,Commercial,Herat,Herat,Gulha,0,438,294255.67,1671.77,2026-03-31,Sold,34.349453,62.196812
+1636,Commercial,Bamyan,Bamyan,City Center,0,214,94913.56,652.37,2025-11-20,For Sale,34.825672,67.816979
+1637,Apartment,Kabul,Kabul,Dasht-e-Barchi,5,167,150730.3,909.2,2025-10-02,Rented,34.558754,69.188566
+1638,House,Jalalabad,Nangarhar,City Center,2,235,133232.79,1090.27,2026-01-04,For Sale,34.437812,70.433583
+1639,House,Herat,Herat,Gulha,3,108,81741.72,511.62,2025-10-11,For Sale,34.345267,62.208108
+1640,Commercial,Herat,Herat,Old City,0,452,425100.65,3410.14,2025-09-28,Rented,34.350087,62.205594
+1641,Apartment,Kunduz,Kunduz,Khanabad Road,3,279,139870.16,755.4,2026-01-31,Rented,36.712866,68.873268
+1642,Apartment,Jalalabad,Nangarhar,Behsud,5,198,91751.74,536.84,2026-11-25,For Sale,34.438992,70.440598
+1643,Apartment,Jalalabad,Nangarhar,Behsud,4,162,98845.86,469.14,2025-11-23,For Sale,34.437846,70.436559
+1644,Villa,Jalalabad,Nangarhar,City Center,1,91,91957.33,718.99,2025-03-16,Sold,34.439291,70.450872
+1645,Apartment,Kunduz,Kunduz,Khanabad Road,1,189,60848.21,415.56,2026-11-07,Sold,36.704168,68.882866
+1646,Apartment,Ghazni,Ghazni,Rawza,3,48,17044.01,129.16,2025-01-04,Rented,33.522042,68.436677
+1647,Apartment,Jalalabad,Nangarhar,Farm Hada,1,316,136405.58,1001.46,2025-08-14,Sold,34.413123,70.452824
+1648,Apartment,Ghazni,Ghazni,City Center,1,297,123797.83,738.84,2026-07-18,For Sale,33.55072,68.432453
+1649,Apartment,Herat,Herat,Old City,5,103,73293.05,335.51,2025-10-06,For Sale,34.359824,62.174231
+1650,House,Mazar-i-Sharif,Balkh,City Center,1,310,209667.26,1783.52,2026-01-07,Rented,36.694192,67.106002
+1651,Commercial,Mazar-i-Sharif,Balkh,Kart-e-Aryana,0,127,88352.04,439.98,2025-10-27,Sold,36.710268,67.114043
+1652,House,Bamyan,Bamyan,City Center,5,154,51194.87,331.37,2025-02-18,Sold,34.828044,67.832238
+1653,Commercial,Mazar-i-Sharif,Balkh,City Center,0,296,243177.75,1571.31,2025-11-16,For Sale,36.698935,67.113012
+1654,House,Kunduz,Kunduz,Khanabad Road,5,285,128478.97,696.22,2026-08-01,For Sale,36.742654,68.849572
+1655,Villa,Kunduz,Kunduz,Khanabad Road,4,47,27734.67,160.75,2026-09-26,Rented,36.72822,68.884807
+1656,Apartment,Kandahar,Kandahar,Aino Mina,4,108,75299.68,386.79,2026-10-15,For Sale,31.623972,65.725587
+1657,Commercial,Kunduz,Kunduz,Khanabad Road,0,455,335913.22,2734.9,2026-07-02,For Sale,36.736706,68.860126
+1658,Apartment,Herat,Herat,Jebrael,1,194,139877.59,1116.57,2026-09-13,For Sale,34.357755,62.195209
+1659,Apartment,Kunduz,Kunduz,Khanabad Road,3,290,115400.91,971.94,2026-11-09,For Sale,36.717684,68.886753
+1660,House,Herat,Herat,Darwaza Khosh,5,158,129952.11,1104.46,2026-08-11,Sold,34.347644,62.205273
+1661,House,Kunduz,Kunduz,Khanabad Road,1,219,82065.34,412.47,2025-09-02,For Sale,36.731234,68.895852
+1662,Villa,Herat,Herat,Jebrael,4,73,97530.39,759.99,2026-09-27,For Sale,34.343312,62.189396
+1663,Apartment,Kandahar,Kandahar,Aino Mina,5,74,34908.34,278.31,2026-09-09,For Sale,31.627711,65.72517
+1664,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,167,189983.31,1333.55,2025-04-24,Rented,34.555177,69.213501
+1665,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,214,95322.57,479.26,2025-06-30,For Sale,36.691491,67.110344
+1666,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,285,178892.19,1641.53,2026-05-10,Off Market,36.722712,67.122389
+1667,Apartment,Ghazni,Ghazni,City Center,3,267,116427.96,785.28,2025-06-27,For Sale,33.57727,68.415883
+1668,Commercial,Jalalabad,Nangarhar,City Center,0,498,322933.89,1801.24,2025-02-23,Sold,34.413571,70.433237
+1669,House,Bamyan,Bamyan,Bamyan Valley,4,143,68986.33,466.73,2026-01-04,Rented,34.820505,67.83657
+1670,Commercial,Kandahar,Kandahar,Loy Wala,0,172,136749.29,1173.7,2025-01-15,Sold,31.642095,65.724568
+1671,Apartment,Jalalabad,Nangarhar,Farm Hada,2,304,158463.25,997.38,2025-09-17,Sold,34.449941,70.441223
+1672,Villa,Mazar-i-Sharif,Balkh,Rawza,3,126,118144.55,976.02,2026-09-09,Off Market,36.717976,67.120686
+1673,Villa,Kandahar,Kandahar,Aino Mina,2,140,125366.48,904.68,2025-11-11,For Sale,31.625382,65.726148
+1674,House,Herat,Herat,Old City,1,148,125708.63,940.53,2025-08-22,For Sale,34.34717,62.202348
+1675,House,Kunduz,Kunduz,City Center,4,91,53250.05,395.59,2026-06-19,Sold,36.724014,68.865501
+1676,House,Jalalabad,Nangarhar,City Center,2,248,132327.78,797.42,2025-06-29,For Sale,34.440515,70.466367
+1677,House,Kunduz,Kunduz,Khanabad Road,4,231,112110.21,726.01,2026-09-08,For Sale,36.722409,68.882141
+1678,House,Ghazni,Ghazni,Rawza,1,83,45341.47,258.92,2025-08-09,For Sale,33.561119,68.393835
+1679,House,Herat,Herat,Gulha,1,68,49793.17,457.68,2025-06-25,For Sale,34.355362,62.214746
+1680,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,81,40665.89,365.72,2026-03-18,Off Market,36.719709,67.106117
+1681,Villa,Ghazni,Ghazni,Rawza,4,136,86431.5,477.71,2026-02-09,Sold,33.560984,68.438004
+1682,Commercial,Kunduz,Kunduz,City Center,0,310,145853.22,1121.87,2025-11-23,Sold,36.721495,68.871099
+1683,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,2,313,164212.08,1455.81,2025-11-18,For Sale,36.710882,67.115434
+1684,Villa,Bamyan,Bamyan,Bamyan Valley,4,245,170564.82,1484.22,2025-10-17,For Sale,34.815186,67.810169
+1685,House,Jalalabad,Nangarhar,Farm Hada,3,58,39086.88,306.68,2026-06-16,For Sale,34.42724,70.428077
+1686,House,Herat,Herat,Jebrael,4,159,96272.49,504.47,2025-06-19,Rented,34.352562,62.205376
+1687,Apartment,Kunduz,Kunduz,City Center,4,294,98827.23,846.96,2025-06-17,For Sale,36.736777,68.855321
+1688,House,Jalalabad,Nangarhar,Farm Hada,3,116,66910.41,511.01,2026-11-24,Rented,34.435445,70.437087
+1689,Apartment,Mazar-i-Sharif,Balkh,Rawza,1,86,38372.29,311.55,2026-01-14,For Sale,36.701807,67.094735
+1690,Apartment,Kandahar,Kandahar,City Center,1,104,50260.82,257.44,2026-08-16,For Sale,31.638099,65.746718
+1691,House,Ghazni,Ghazni,City Center,1,147,73825.3,570.06,2025-12-22,Off Market,33.564293,68.399705
+1692,Apartment,Herat,Herat,Darwaza Khosh,2,226,166800.2,1214.99,2026-10-24,Rented,34.346858,62.204381
+1693,Apartment,Kunduz,Kunduz,City Center,5,291,106961.74,839.48,2026-09-18,For Sale,36.744759,68.868771
+1694,Commercial,Kabul,Kabul,Karte 3,0,179,259813.58,1726.07,2025-10-03,Sold,34.542561,69.204881
+1695,House,Jalalabad,Nangarhar,City Center,4,128,87651.92,469.0,2025-12-22,For Sale,34.439242,70.453077
+1696,House,Herat,Herat,Jebrael,2,244,184031.59,1600.69,2026-06-18,Rented,34.344597,62.209298
+1697,House,Herat,Herat,Old City,1,173,109489.82,758.32,2026-09-01,Rented,34.321744,62.213874
+1698,Apartment,Ghazni,Ghazni,Rawza,1,122,52644.2,281.68,2025-11-26,For Sale,33.539781,68.418413
+1699,House,Mazar-i-Sharif,Balkh,Rawza,2,308,283697.22,1867.12,2025-01-03,Rented,36.708495,67.102921
+1700,House,Ghazni,Ghazni,Rawza,5,114,65981.46,547.05,2026-11-28,Off Market,33.553507,68.417292
+1701,Villa,Jalalabad,Nangarhar,City Center,4,75,59453.0,525.78,2026-10-16,For Sale,34.412702,70.454786
+1702,Commercial,Herat,Herat,Jebrael,0,544,634882.82,2974.71,2026-02-03,For Sale,34.345975,62.226811
+1703,Apartment,Kunduz,Kunduz,Khanabad Road,4,138,54525.85,449.48,2025-10-02,Sold,36.735127,68.883028
+1704,Villa,Herat,Herat,Old City,5,201,179519.3,886.57,2025-03-12,For Sale,34.360378,62.203555
+1705,House,Herat,Herat,Gulha,3,100,78166.75,619.23,2025-10-02,For Sale,34.351694,62.190147
+1706,Villa,Kabul,Kabul,Shahr-e-Naw,4,149,244926.54,2213.74,2026-11-22,For Sale,34.563699,69.232117
+1707,House,Herat,Herat,Gulha,4,71,58135.39,372.51,2026-08-21,Rented,34.362197,62.218914
+1708,Commercial,Kabul,Kabul,Wazir Akbar Khan,0,112,149557.68,1284.24,2025-01-13,For Sale,34.543326,69.211337
+1709,Apartment,Kandahar,Kandahar,Loy Wala,2,108,45903.77,422.74,2026-07-17,Rented,31.635126,65.753077
+1710,Apartment,Kabul,Kabul,Wazir Akbar Khan,3,53,40424.53,245.65,2026-05-15,Sold,34.554013,69.213752
+1711,Apartment,Kabul,Kabul,Macrorayan,4,258,214521.15,2011.54,2026-05-25,Off Market,34.546713,69.216513
+1712,Apartment,Herat,Herat,Gulha,4,259,163360.09,1015.39,2025-09-16,Sold,34.34051,62.199666
+1713,House,Herat,Herat,Gulha,4,306,312099.61,1919.42,2026-08-24,Rented,34.361809,62.220654
+1714,House,Kabul,Kabul,Macrorayan,3,104,135688.6,788.19,2026-09-09,For Sale,34.552357,69.218879
+1715,House,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,218,164417.58,888.74,2025-12-25,Off Market,36.707125,67.109179
+1716,House,Kabul,Kabul,Dasht-e-Barchi,5,204,272464.16,1879.17,2025-03-21,For Sale,34.551529,69.194892
+1717,Villa,Jalalabad,Nangarhar,Behsud,2,144,106369.3,603.54,2025-07-23,Rented,34.42701,70.471694
+1718,Villa,Kunduz,Kunduz,City Center,1,189,136045.79,1012.12,2025-01-18,Off Market,36.732605,68.86501
+1719,Apartment,Herat,Herat,Jebrael,2,103,72602.4,461.25,2026-08-06,Rented,34.342222,62.216185
+1720,House,Kunduz,Kunduz,City Center,3,311,168524.65,846.13,2026-04-13,Sold,36.720586,68.877174
+1721,Commercial,Bamyan,Bamyan,Bamyan Valley,0,287,126486.22,1153.79,2026-04-27,Rented,34.824202,67.854634
+1722,Apartment,Kabul,Kabul,Dasht-e-Barchi,2,162,158175.49,1224.07,2026-03-10,Sold,34.543491,69.21712
+1723,House,Kabul,Kabul,Macrorayan,3,99,93603.79,621.1,2026-09-04,Rented,34.561024,69.216404
+1724,Apartment,Herat,Herat,Old City,1,180,152093.95,1377.4,2025-04-25,Rented,34.351296,62.21621
+1725,Commercial,Bamyan,Bamyan,City Center,0,77,36076.42,263.67,2026-05-14,For Sale,34.802539,67.84936
+1726,Apartment,Ghazni,Ghazni,City Center,5,273,117238.8,751.52,2026-06-22,Rented,33.544829,68.439335
+1727,House,Kandahar,Kandahar,Aino Mina,4,192,99381.23,922.73,2025-08-20,Sold,31.621301,65.737727
+1728,Villa,Bamyan,Bamyan,City Center,4,213,124826.66,598.74,2025-07-30,Rented,34.812502,67.826896
+1729,Apartment,Kabul,Kabul,Wazir Akbar Khan,5,305,232106.46,1044.78,2026-11-03,For Sale,34.560128,69.206282
+1730,House,Kunduz,Kunduz,City Center,5,201,93325.65,506.37,2025-07-27,Rented,36.718926,68.871395
+1731,Apartment,Kabul,Kabul,Karte 3,5,100,112697.3,618.02,2025-07-25,For Sale,34.554903,69.206565
+1732,House,Kandahar,Kandahar,City Center,3,95,73725.55,544.9,2025-03-28,For Sale,31.647305,65.75527
+1733,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,60,27324.13,227.46,2025-07-29,Sold,36.714625,67.122859
+1734,House,Kabul,Kabul,Macrorayan,4,208,174766.25,962.9,2025-05-29,For Sale,34.560466,69.221282
+1735,Villa,Kunduz,Kunduz,Khanabad Road,3,65,40698.37,265.44,2026-05-26,For Sale,36.734359,68.853439
+1736,Apartment,Kabul,Kabul,Karte 3,2,59,58307.75,312.76,2025-08-31,Rented,34.55974,69.196066
+1737,Apartment,Herat,Herat,Jebrael,4,135,88894.48,708.31,2025-07-19,Sold,34.366025,62.190199
+1738,House,Kunduz,Kunduz,City Center,5,141,54898.15,483.45,2025-08-05,Off Market,36.744682,68.856141
+1739,Apartment,Herat,Herat,Gulha,4,80,49659.32,371.54,2025-11-30,Sold,34.340537,62.184089
+1740,Villa,Jalalabad,Nangarhar,City Center,5,185,172111.84,882.75,2026-09-19,For Sale,34.417073,70.450922
+1741,Commercial,Bamyan,Bamyan,Bamyan Valley,0,393,205130.27,1176.18,2026-04-06,For Sale,34.833869,67.812608
+1742,Commercial,Kabul,Kabul,Dasht-e-Barchi,0,318,464687.0,2582.92,2025-02-21,Off Market,34.531096,69.203846
+1743,Villa,Jalalabad,Nangarhar,City Center,5,158,95933.84,445.5,2026-08-27,For Sale,34.425816,70.445005
+1744,House,Herat,Herat,Jebrael,5,69,40230.57,358.11,2025-07-04,Sold,34.364904,62.191154
+1745,House,Jalalabad,Nangarhar,City Center,1,170,92712.86,828.79,2025-08-28,For Sale,34.432919,70.445986
+1746,Apartment,Kandahar,Kandahar,Aino Mina,2,243,119815.67,650.51,2025-09-26,For Sale,31.642077,65.740367
+1747,House,Ghazni,Ghazni,City Center,3,282,152849.24,916.76,2025-01-28,Sold,33.537609,68.388
+1748,Villa,Kunduz,Kunduz,City Center,3,104,55557.45,308.29,2025-03-18,For Sale,36.736504,68.875549
+1749,Villa,Kunduz,Kunduz,Khanabad Road,2,295,226416.04,1834.57,2026-09-01,For Sale,36.73446,68.873559
+1750,House,Ghazni,Ghazni,City Center,1,193,75274.86,696.41,2026-01-31,For Sale,33.560379,68.443799
+1751,House,Kandahar,Kandahar,City Center,3,206,109034.04,636.54,2025-06-13,Off Market,31.640745,65.727584
+1752,Apartment,Kandahar,Kandahar,Aino Mina,1,56,28610.35,162.28,2025-08-14,For Sale,31.644761,65.72497
+1753,Apartment,Kunduz,Kunduz,Khanabad Road,3,281,108447.46,750.86,2025-06-21,For Sale,36.74736,68.886558
+1754,Apartment,Bamyan,Bamyan,City Center,1,88,23779.42,179.12,2026-07-28,Sold,34.815207,67.844566
+1755,House,Bamyan,Bamyan,Bamyan Valley,2,91,38697.27,361.43,2025-02-01,Sold,34.823351,67.823766
+1756,Apartment,Herat,Herat,Darwaza Khosh,2,192,113110.08,949.7,2025-02-17,For Sale,34.368303,62.191258
+1757,House,Kunduz,Kunduz,City Center,1,133,49813.05,373.81,2026-10-05,Off Market,36.728231,68.859491
+1758,House,Mazar-i-Sharif,Balkh,Rawza,4,311,246765.33,1352.79,2026-07-12,For Sale,36.710024,67.119957
+1759,Apartment,Bamyan,Bamyan,City Center,5,65,29480.14,191.45,2026-04-22,For Sale,34.818441,67.827274
+1760,House,Kunduz,Kunduz,City Center,1,165,106271.4,612.09,2026-05-10,Rented,36.729704,68.851602
+1761,Apartment,Kunduz,Kunduz,City Center,2,68,27240.68,179.94,2026-08-04,For Sale,36.720486,68.86924
+1762,Apartment,Bamyan,Bamyan,City Center,3,234,67941.51,420.58,2025-01-13,Sold,34.812617,67.829174
+1763,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,191,108290.97,746.15,2026-02-22,For Sale,36.700751,67.102551
+1764,House,Kunduz,Kunduz,Khanabad Road,3,51,28319.85,199.63,2025-07-14,For Sale,36.726477,68.882376
+1765,Apartment,Bamyan,Bamyan,Bamyan Valley,2,143,62960.95,547.83,2026-05-06,For Sale,34.80259,67.840142
+1766,Apartment,Herat,Herat,Gulha,5,170,124240.34,1091.89,2026-05-09,For Sale,34.340614,62.195113
+1767,Apartment,Herat,Herat,Gulha,3,298,161667.35,1261.24,2026-01-31,Sold,34.353304,62.213984
+1768,House,Kandahar,Kandahar,Aino Mina,2,144,103454.46,935.25,2026-05-17,Sold,31.622073,65.743668
+1769,House,Herat,Herat,Jebrael,1,113,81601.6,633.13,2026-02-03,For Sale,34.339992,62.203505
+1770,House,Kabul,Kabul,Karte 3,1,178,144132.47,1330.34,2025-03-12,Sold,34.554252,69.178414
+1771,Villa,Herat,Herat,Darwaza Khosh,5,210,253124.59,2112.97,2025-06-04,Rented,34.34422,62.215687
+1772,House,Bamyan,Bamyan,City Center,4,97,33162.29,179.14,2026-09-20,For Sale,34.824421,67.829649
+1773,Apartment,Mazar-i-Sharif,Balkh,Rawza,5,51,30906.87,202.33,2025-01-18,Sold,36.71446,67.110851
+1774,Commercial,Ghazni,Ghazni,City Center,0,222,90745.18,839.3,2025-02-22,Sold,33.563572,68.428614
+1775,Commercial,Jalalabad,Nangarhar,Farm Hada,0,363,264753.65,2006.24,2026-10-03,Rented,34.43839,70.452941
+1776,Apartment,Jalalabad,Nangarhar,Farm Hada,1,130,83239.26,559.31,2025-12-09,Rented,34.451821,70.435945
+1777,Apartment,Kandahar,Kandahar,Loy Wala,2,142,86398.32,520.02,2026-03-24,Off Market,31.637888,65.733087
+1778,Commercial,Kandahar,Kandahar,Loy Wala,0,248,223193.67,1914.26,2026-06-13,For Sale,31.655913,65.727123
+1779,Apartment,Ghazni,Ghazni,Rawza,2,214,98144.46,445.94,2026-08-01,Sold,33.566123,68.438686
+1780,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,1,275,209888.68,1038.45,2026-04-22,Rented,36.708614,67.092126
+1781,House,Bamyan,Bamyan,City Center,2,154,51735.32,307.39,2026-06-04,For Sale,34.809111,67.829481
+1782,House,Jalalabad,Nangarhar,Farm Hada,2,226,141547.74,879.07,2026-03-22,Off Market,34.444977,70.449347
+1783,Apartment,Kandahar,Kandahar,City Center,2,85,38981.26,365.56,2025-10-27,Sold,31.62641,65.752039
+1784,Apartment,Kandahar,Kandahar,Aino Mina,5,251,144920.2,1120.83,2026-04-14,For Sale,31.645601,65.709951
+1785,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,5,253,130678.75,923.67,2025-06-15,Rented,36.720526,67.111546
+1786,Commercial,Herat,Herat,Gulha,0,486,443625.17,2683.67,2025-08-01,For Sale,34.348586,62.208526
+1787,Commercial,Ghazni,Ghazni,Rawza,0,263,138441.6,948.73,2026-04-09,Sold,33.550857,68.421856
+1788,House,Kandahar,Kandahar,City Center,4,227,171000.07,1180.71,2025-11-21,Sold,31.624532,65.750925
+1789,Apartment,Bamyan,Bamyan,Bamyan Valley,5,47,22128.08,129.22,2026-07-20,Rented,34.828886,67.824807
+1790,House,Bamyan,Bamyan,City Center,2,182,89810.59,788.36,2026-05-31,For Sale,34.816066,67.812786
+1791,Villa,Ghazni,Ghazni,City Center,5,310,191884.96,1664.14,2025-07-08,Rented,33.545187,68.407438
+1792,Villa,Kandahar,Kandahar,Aino Mina,4,316,289099.04,1668.85,2025-08-16,Rented,31.618868,65.731379
+1793,Apartment,Mazar-i-Sharif,Balkh,Kart-e-Aryana,4,116,90374.7,470.26,2026-05-30,Sold,36.706259,67.120137
+1794,Apartment,Mazar-i-Sharif,Balkh,City Center,3,46,28975.96,231.59,2025-11-20,For Sale,36.705247,67.091409
+1795,Apartment,Mazar-i-Sharif,Balkh,Rawza,3,282,154446.9,1256.63,2025-03-26,Rented,36.706454,67.089512
+1796,Apartment,Herat,Herat,Gulha,1,165,112982.55,776.87,2025-11-18,For Sale,34.355357,62.187327
+1797,House,Kunduz,Kunduz,City Center,5,92,43975.54,214.22,2026-07-20,Rented,36.700212,68.880054
+1798,Apartment,Bamyan,Bamyan,Bamyan Valley,1,111,40195.87,239.7,2025-05-30,For Sale,34.826858,67.832946
+1799,House,Mazar-i-Sharif,Balkh,City Center,3,238,161831.07,1280.84,2026-08-25,Rented,36.691488,67.105741
+1800,Apartment,Jalalabad,Nangarhar,Behsud,5,246,146405.94,720.43,2026-03-06,Rented,34.411861,70.439596
