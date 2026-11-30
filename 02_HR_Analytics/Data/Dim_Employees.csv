@@ -1,0 +1,651 @@
+﻿EmployeeID,EmployeeName,Gender,Age,Department,JobTitle,Location,HireDate,EmploymentStatus,TerminationDate,AnnualSalary,EducationLevel
+10001,Employee 001,Female,38,Finance,Finance Manager,Kandahar,2021-08-24,Active,,89500,High School
+10002,Employee 002,Male,52,Marketing,Marketing Manager,Kandahar,2024-02-27,Active,,99000,Master
+10003,Employee 003,Male,52,IT,Software Engineer,Herat,2025-12-20,Active,,48000,Master
+10004,Employee 004,Female,35,Sales,Sales Manager,Kabul,2024-04-11,Active,,108000,High School
+10005,Employee 005,Female,42,Operations,Operations Officer,Herat,2026-09-05,Active,,89000,Bachelor
+10006,Employee 006,Female,56,Marketing,Marketing Specialist,Mazar-i-Sharif,2019-06-13,Active,,77000,High School
+10007,Employee 007,Female,46,Sales,Sales Manager,Herat,2021-07-15,Active,,73000,Bachelor
+10008,Employee 008,Female,23,Human Resources,Recruiter,Kabul,2021-04-06,Active,,40500,Diploma
+10009,Employee 009,Male,23,Finance,Accountant,Jalalabad,2019-09-28,Active,,29500,Master
+10010,Employee 010,Male,24,Sales,Sales Manager,Kabul,2025-03-07,Active,,105500,Bachelor
+10011,Employee 011,Male,50,Finance,Accountant,Jalalabad,2023-08-14,Active,,78000,Bachelor
+10012,Employee 012,Female,35,Finance,Finance Manager,Kabul,2022-06-17,Active,,105000,High School
+10013,Employee 013,Male,25,Operations,Operations Manager,Kandahar,2026-02-20,Active,,70500,Diploma
+10014,Employee 014,Male,51,Operations,Operations Manager,Mazar-i-Sharif,2023-09-15,Active,,31500,Diploma
+10015,Employee 015,Female,52,Human Resources,Recruiter,Kandahar,2020-07-20,Active,,104000,High School
+10016,Employee 016,Female,47,Operations,Operations Manager,Mazar-i-Sharif,2019-05-24,Active,,100000,Bachelor
+10017,Employee 017,Male,22,Finance,Finance Manager,Kandahar,2019-07-10,Active,,66500,Master
+10018,Employee 018,Female,30,Finance,Finance Manager,Mazar-i-Sharif,2024-04-26,Active,,68500,Master
+10019,Employee 019,Male,33,Human Resources,HR Manager,Kandahar,2022-03-10,Active,,61500,High School
+10020,Employee 020,Female,54,Marketing,Marketing Specialist,Mazar-i-Sharif,2020-02-03,Active,,97000,Bachelor
+10021,Employee 021,Male,31,Marketing,Marketing Specialist,Mazar-i-Sharif,2018-07-06,Active,,74500,High School
+10022,Employee 022,Male,36,IT,IT Manager,Jalalabad,2020-05-06,Active,,48500,Bachelor
+10023,Employee 023,Male,50,Human Resources,Recruiter,Kabul,2021-09-02,Active,,97500,High School
+10024,Employee 024,Female,38,Human Resources,HR Manager,Herat,2020-03-29,Active,,71000,Bachelor
+10025,Employee 025,Male,57,IT,Data Analyst,Mazar-i-Sharif,2023-07-14,Active,,91000,High School
+10026,Employee 026,Male,44,IT,Data Analyst,Kandahar,2021-03-21,Active,,88500,Master
+10027,Employee 027,Female,29,IT,Software Engineer,Kabul,2025-03-26,Active,,74000,Bachelor
+10028,Employee 028,Female,46,Sales,Sales Executive,Mazar-i-Sharif,2018-06-20,Active,,25000,High School
+10029,Employee 029,Male,37,Customer Support,Support Agent,Mazar-i-Sharif,2023-12-18,Active,,99000,High School
+10030,Employee 030,Female,46,Marketing,Marketing Manager,Herat,2023-09-20,Active,,99000,High School
+10031,Employee 031,Male,37,Finance,Accountant,Jalalabad,2025-09-16,Active,,90000,Bachelor
+10032,Employee 032,Male,32,Marketing,Digital Marketer,Kandahar,2021-02-19,Active,,89000,High School
+10033,Employee 033,Female,33,Customer Support,Support Agent,Mazar-i-Sharif,2024-01-02,Active,,93500,Bachelor
+10034,Employee 034,Female,30,Human Resources,HR Officer,Kabul,2018-05-05,Active,,29500,Diploma
+10035,Employee 035,Female,26,Marketing,Marketing Manager,Kabul,2024-08-17,Active,,107500,Diploma
+10036,Employee 036,Male,50,IT,IT Manager,Jalalabad,2025-07-05,Active,,96500,Bachelor
+10037,Employee 037,Female,44,Human Resources,HR Manager,Jalalabad,2022-02-09,Active,,57000,Master
+10038,Employee 038,Male,47,Customer Support,Team Lead,Mazar-i-Sharif,2019-02-01,Active,,48500,Diploma
+10039,Employee 039,Female,57,Customer Support,Customer Success Specialist,Jalalabad,2018-09-03,Active,,109000,Master
+10040,Employee 040,Male,21,Finance,Accountant,Jalalabad,2025-08-17,Active,,87500,High School
+10041,Employee 041,Female,22,Human Resources,Recruiter,Herat,2023-12-30,Active,,91000,High School
+10042,Employee 042,Male,36,Marketing,Marketing Specialist,Jalalabad,2018-04-01,Active,,84000,Diploma
+10043,Employee 043,Female,21,IT,IT Support Specialist,Mazar-i-Sharif,2026-08-04,Active,,65000,Bachelor
+10044,Employee 044,Male,37,Human Resources,HR Manager,Herat,2026-08-28,Active,,58000,High School
+10045,Employee 045,Male,40,Human Resources,HR Officer,Mazar-i-Sharif,2024-04-03,Active,,109500,Master
+10046,Employee 046,Female,51,Customer Support,Customer Success Specialist,Herat,2022-02-13,Active,,100000,Bachelor
+10047,Employee 047,Female,39,Customer Support,Team Lead,Kandahar,2020-08-23,Active,,66500,Diploma
+10048,Employee 048,Female,43,Customer Support,Support Agent,Jalalabad,2018-01-12,Active,,51000,High School
+10049,Employee 049,Male,58,Human Resources,HR Manager,Kandahar,2020-09-05,Active,,103500,Diploma
+10050,Employee 050,Male,57,Customer Support,Team Lead,Kabul,2023-02-14,Active,,47500,Diploma
+10051,Employee 051,Female,58,Human Resources,HR Manager,Jalalabad,2022-05-09,Active,,75000,High School
+10052,Employee 052,Female,42,Finance,Financial Analyst,Jalalabad,2021-10-09,Active,,73000,Bachelor
+10053,Employee 053,Male,23,Customer Support,Team Lead,Herat,2023-08-26,Active,,107500,Master
+10054,Employee 054,Male,40,Sales,Account Manager,Herat,2025-07-17,Active,,101000,Master
+10055,Employee 055,Female,23,IT,Data Analyst,Mazar-i-Sharif,2025-05-10,Active,,44500,Bachelor
+10056,Employee 056,Female,40,Marketing,Digital Marketer,Kandahar,2024-05-04,Active,,76000,Master
+10057,Employee 057,Female,22,Finance,Financial Analyst,Kandahar,2024-10-01,Active,,42500,Master
+10058,Employee 058,Female,23,Finance,Finance Manager,Mazar-i-Sharif,2018-07-10,Active,,33500,High School
+10059,Employee 059,Male,39,IT,Software Engineer,Kabul,2022-07-20,Active,,55000,Bachelor
+10060,Employee 060,Male,45,IT,IT Manager,Mazar-i-Sharif,2019-06-10,Active,,93500,Master
+10061,Employee 061,Male,22,Marketing,Marketing Manager,Kabul,2023-09-16,Active,,53000,High School
+10062,Employee 062,Male,45,Customer Support,Team Lead,Kandahar,2021-10-01,Active,,55500,Diploma
+10063,Employee 063,Female,43,Finance,Accountant,Kabul,2024-12-28,Active,,79500,Bachelor
+10064,Employee 064,Female,30,Sales,Sales Executive,Jalalabad,2021-01-16,Active,,80000,High School
+10065,Employee 065,Female,53,Human Resources,HR Manager,Herat,2018-04-23,Active,,62000,High School
+10066,Employee 066,Male,56,Sales,Account Manager,Jalalabad,2023-01-19,Active,,84500,Master
+10067,Employee 067,Male,28,Finance,Accountant,Jalalabad,2024-03-09,Active,,50500,Master
+10068,Employee 068,Female,56,Sales,Account Manager,Jalalabad,2026-06-03,Active,,75000,High School
+10069,Employee 069,Female,41,Finance,Accountant,Kabul,2025-03-28,Active,,34500,Master
+10070,Employee 070,Female,36,Customer Support,Support Agent,Jalalabad,2021-11-13,Active,,38000,High School
+10071,Employee 071,Male,38,Customer Support,Support Agent,Kabul,2024-05-26,Active,,85500,Master
+10072,Employee 072,Female,49,Operations,Logistics Coordinator,Herat,2024-06-04,Active,,75000,Bachelor
+10073,Employee 073,Male,58,Operations,Operations Officer,Kabul,2019-10-02,Terminated,2022-05-04,85000,Bachelor
+10074,Employee 074,Male,51,Operations,Operations Manager,Jalalabad,2022-08-03,Active,,95500,Master
+10075,Employee 075,Female,55,Sales,Sales Executive,Mazar-i-Sharif,2018-08-06,Active,,43500,Bachelor
+10076,Employee 076,Male,42,Operations,Logistics Coordinator,Jalalabad,2022-11-02,Active,,47000,High School
+10077,Employee 077,Male,58,IT,IT Support Specialist,Jalalabad,2022-05-03,Active,,53000,Diploma
+10078,Employee 078,Female,53,Operations,Logistics Coordinator,Kabul,2026-03-14,Active,,38500,Bachelor
+10079,Employee 079,Female,43,IT,Software Engineer,Herat,2026-07-09,Active,,43000,Diploma
+10080,Employee 080,Female,28,Customer Support,Support Agent,Jalalabad,2025-02-01,Active,,91500,Master
+10081,Employee 081,Male,33,Operations,Operations Manager,Herat,2021-09-14,Active,,101500,High School
+10082,Employee 082,Male,36,Finance,Financial Analyst,Kandahar,2023-07-09,Active,,101500,Master
+10083,Employee 083,Male,33,Sales,Sales Executive,Mazar-i-Sharif,2020-05-26,Active,,65000,High School
+10084,Employee 084,Female,24,Marketing,Marketing Manager,Herat,2024-09-19,Active,,38500,Bachelor
+10085,Employee 085,Male,55,Marketing,Marketing Manager,Herat,2025-06-09,Terminated,2026-11-15,47000,Diploma
+10086,Employee 086,Female,50,Operations,Operations Manager,Herat,2019-09-01,Active,,33500,Diploma
+10087,Employee 087,Male,35,Customer Support,Team Lead,Kabul,2018-08-05,Active,,92500,Master
+10088,Employee 088,Male,46,Finance,Accountant,Jalalabad,2018-10-21,Active,,31500,Bachelor
+10089,Employee 089,Male,29,Marketing,Marketing Specialist,Mazar-i-Sharif,2019-11-18,Active,,95500,Bachelor
+10090,Employee 090,Male,38,Human Resources,Recruiter,Herat,2024-10-24,Active,,37000,Master
+10091,Employee 091,Female,26,Human Resources,HR Officer,Kandahar,2020-11-08,Active,,100000,Master
+10092,Employee 092,Female,55,Sales,Sales Executive,Herat,2020-07-06,Active,,91500,Diploma
+10093,Employee 093,Male,39,Operations,Operations Officer,Jalalabad,2023-09-28,Active,,104500,Diploma
+10094,Employee 094,Male,28,Marketing,Marketing Manager,Mazar-i-Sharif,2023-11-27,Active,,50500,Bachelor
+10095,Employee 095,Female,58,Finance,Financial Analyst,Kandahar,2026-04-04,Active,,38000,Master
+10096,Employee 096,Male,43,Human Resources,Recruiter,Jalalabad,2020-10-21,Active,,82500,Master
+10097,Employee 097,Female,29,Human Resources,HR Manager,Jalalabad,2019-11-06,Active,,90500,Master
+10098,Employee 098,Female,48,Marketing,Marketing Specialist,Kandahar,2019-03-29,Active,,68000,Diploma
+10099,Employee 099,Male,47,Finance,Finance Manager,Herat,2021-05-06,Terminated,2026-11-15,42000,High School
+10100,Employee 100,Male,48,Marketing,Marketing Specialist,Kandahar,2021-04-22,Active,,67500,Diploma
+10101,Employee 101,Male,28,Customer Support,Customer Success Specialist,Mazar-i-Sharif,2018-09-02,Active,,76500,Diploma
+10102,Employee 102,Female,27,Sales,Account Manager,Kabul,2019-10-18,Active,,56000,Diploma
+10103,Employee 103,Male,33,Sales,Sales Executive,Kabul,2023-02-09,Active,,53500,Bachelor
+10104,Employee 104,Female,37,Marketing,Marketing Specialist,Herat,2023-01-24,Active,,88500,Bachelor
+10105,Employee 105,Male,29,Finance,Finance Manager,Kandahar,2022-08-15,Active,,72500,Bachelor
+10106,Employee 106,Female,43,Sales,Account Manager,Kandahar,2019-10-10,Active,,100000,Bachelor
+10107,Employee 107,Female,46,Sales,Sales Manager,Herat,2020-12-06,Terminated,2026-08-14,37000,Bachelor
+10108,Employee 108,Male,21,Marketing,Marketing Manager,Jalalabad,2024-10-06,Active,,60000,Diploma
+10109,Employee 109,Female,35,IT,IT Manager,Herat,2025-07-30,Active,,39000,Master
+10110,Employee 110,Female,51,IT,IT Support Specialist,Herat,2024-04-26,Active,,84500,Diploma
+10111,Employee 111,Male,38,Finance,Financial Analyst,Kandahar,2020-11-03,Active,,72500,Master
+10112,Employee 112,Female,27,Human Resources,Recruiter,Herat,2023-11-13,Active,,79000,Bachelor
+10113,Employee 113,Male,50,Human Resources,Recruiter,Mazar-i-Sharif,2021-08-01,Active,,65500,Diploma
+10114,Employee 114,Female,35,IT,IT Manager,Herat,2018-01-17,Terminated,2020-04-03,50000,Diploma
+10115,Employee 115,Female,52,Marketing,Digital Marketer,Jalalabad,2022-06-11,Active,,55500,High School
+10116,Employee 116,Male,38,Finance,Accountant,Jalalabad,2026-04-18,Terminated,2026-11-15,26000,High School
+10117,Employee 117,Male,53,Human Resources,Recruiter,Kabul,2019-02-01,Active,,54000,Bachelor
+10118,Employee 118,Female,35,Human Resources,Recruiter,Mazar-i-Sharif,2025-05-17,Active,,47500,Bachelor
+10119,Employee 119,Male,45,Finance,Financial Analyst,Herat,2021-08-12,Active,,82000,Bachelor
+10120,Employee 120,Female,27,Operations,Operations Manager,Kabul,2019-10-11,Active,,41500,High School
+10121,Employee 121,Female,32,Finance,Finance Manager,Mazar-i-Sharif,2019-08-31,Active,,69000,Master
+10122,Employee 122,Male,55,Sales,Account Manager,Mazar-i-Sharif,2025-05-31,Active,,70000,Diploma
+10123,Employee 123,Female,51,Sales,Sales Manager,Mazar-i-Sharif,2020-08-25,Active,,109500,Bachelor
+10124,Employee 124,Male,50,Sales,Sales Executive,Herat,2021-06-01,Active,,42500,Diploma
+10125,Employee 125,Male,25,Marketing,Marketing Specialist,Mazar-i-Sharif,2018-05-14,Active,,86500,Master
+10126,Employee 126,Female,43,Finance,Financial Analyst,Kabul,2021-09-27,Active,,31500,Master
+10127,Employee 127,Male,45,Sales,Sales Manager,Mazar-i-Sharif,2024-11-02,Active,,32000,Bachelor
+10128,Employee 128,Female,58,IT,IT Manager,Mazar-i-Sharif,2023-05-20,Active,,33000,Bachelor
+10129,Employee 129,Male,53,Sales,Sales Manager,Kandahar,2024-05-27,Active,,97000,Master
+10130,Employee 130,Male,38,Human Resources,HR Manager,Kandahar,2025-08-15,Active,,86000,Master
+10131,Employee 131,Female,58,Finance,Accountant,Herat,2022-08-24,Active,,29000,Master
+10132,Employee 132,Female,41,Human Resources,HR Manager,Herat,2018-10-30,Active,,75000,Bachelor
+10133,Employee 133,Male,22,Marketing,Digital Marketer,Jalalabad,2021-08-26,Active,,88500,Bachelor
+10134,Employee 134,Male,58,Sales,Account Manager,Mazar-i-Sharif,2018-06-16,Active,,83500,High School
+10135,Employee 135,Male,27,Finance,Accountant,Jalalabad,2019-01-11,Active,,67000,Master
+10136,Employee 136,Female,31,Marketing,Marketing Specialist,Mazar-i-Sharif,2025-07-08,Active,,106500,Bachelor
+10137,Employee 137,Male,52,Customer Support,Customer Success Specialist,Herat,2019-12-21,Active,,101000,High School
+10138,Employee 138,Male,25,IT,Data Analyst,Jalalabad,2025-12-16,Active,,93500,Master
+10139,Employee 139,Female,48,IT,Software Engineer,Kabul,2019-09-12,Active,,30500,Master
+10140,Employee 140,Female,52,Sales,Account Manager,Herat,2023-01-28,Active,,109000,Master
+10141,Employee 141,Female,36,Sales,Sales Manager,Herat,2025-04-24,Active,,41500,Bachelor
+10142,Employee 142,Female,27,Customer Support,Team Lead,Kandahar,2025-11-29,Active,,37500,Diploma
+10143,Employee 143,Female,49,Marketing,Marketing Specialist,Mazar-i-Sharif,2023-06-17,Active,,25000,High School
+10144,Employee 144,Female,48,Sales,Sales Manager,Kandahar,2025-07-14,Active,,77500,Bachelor
+10145,Employee 145,Female,46,Human Resources,Recruiter,Mazar-i-Sharif,2021-08-27,Terminated,2026-02-24,89500,Diploma
+10146,Employee 146,Male,34,Human Resources,HR Officer,Mazar-i-Sharif,2020-08-23,Active,,48500,Bachelor
+10147,Employee 147,Female,48,IT,Data Analyst,Kabul,2020-08-17,Active,,61500,Diploma
+10148,Employee 148,Male,23,IT,IT Manager,Mazar-i-Sharif,2022-02-03,Terminated,2023-09-22,101500,Bachelor
+10149,Employee 149,Female,23,Sales,Account Manager,Kandahar,2022-07-21,Active,,62500,Diploma
+10150,Employee 150,Male,46,Human Resources,HR Officer,Kabul,2023-03-04,Active,,26000,Bachelor
+10151,Employee 151,Female,35,Marketing,Digital Marketer,Mazar-i-Sharif,2024-06-08,Active,,42000,Diploma
+10152,Employee 152,Male,54,Marketing,Marketing Specialist,Mazar-i-Sharif,2022-06-10,Active,,80000,Master
+10153,Employee 153,Male,21,Operations,Operations Officer,Kabul,2022-12-25,Active,,100000,Master
+10154,Employee 154,Female,48,Marketing,Marketing Specialist,Jalalabad,2018-01-06,Terminated,2023-01-11,55500,Master
+10155,Employee 155,Male,22,IT,Data Analyst,Kabul,2018-05-24,Active,,70000,Diploma
+10156,Employee 156,Male,47,Human Resources,HR Officer,Jalalabad,2018-02-04,Active,,61000,Master
+10157,Employee 157,Female,21,Finance,Accountant,Kandahar,2023-08-06,Active,,78500,Diploma
+10158,Employee 158,Male,50,Customer Support,Team Lead,Kandahar,2018-09-21,Active,,37500,Bachelor
+10159,Employee 159,Female,58,Sales,Account Manager,Kandahar,2019-08-26,Active,,78000,Bachelor
+10160,Employee 160,Male,27,IT,Software Engineer,Mazar-i-Sharif,2025-06-06,Active,,29500,Bachelor
+10161,Employee 161,Female,34,Operations,Logistics Coordinator,Herat,2023-11-12,Active,,66500,High School
+10162,Employee 162,Female,27,Sales,Sales Executive,Kandahar,2023-12-26,Active,,65500,High School
+10163,Employee 163,Male,54,Operations,Operations Manager,Jalalabad,2020-07-16,Active,,59500,Diploma
+10164,Employee 164,Female,49,IT,Data Analyst,Herat,2026-01-28,Active,,71500,Master
+10165,Employee 165,Female,47,Operations,Logistics Coordinator,Kandahar,2023-11-28,Active,,76500,Diploma
+10166,Employee 166,Female,28,Human Resources,Recruiter,Mazar-i-Sharif,2024-03-24,Terminated,2026-11-15,91500,Bachelor
+10167,Employee 167,Female,38,IT,Data Analyst,Jalalabad,2025-07-08,Terminated,2026-11-15,100000,Master
+10168,Employee 168,Female,39,Human Resources,HR Manager,Herat,2018-01-16,Active,,104500,Diploma
+10169,Employee 169,Male,29,IT,Data Analyst,Herat,2024-05-06,Active,,45000,Master
+10170,Employee 170,Female,38,Operations,Operations Officer,Mazar-i-Sharif,2026-06-07,Active,,30500,Diploma
+10171,Employee 171,Female,30,Human Resources,HR Manager,Jalalabad,2024-11-24,Active,,91500,Diploma
+10172,Employee 172,Female,47,Marketing,Digital Marketer,Jalalabad,2018-08-19,Active,,85000,Diploma
+10173,Employee 173,Female,46,Human Resources,HR Manager,Kabul,2020-07-03,Active,,40000,Diploma
+10174,Employee 174,Male,24,IT,Software Engineer,Mazar-i-Sharif,2023-06-27,Active,,28500,Bachelor
+10175,Employee 175,Female,54,Operations,Logistics Coordinator,Kandahar,2019-02-10,Active,,74000,Diploma
+10176,Employee 176,Female,31,Customer Support,Team Lead,Herat,2022-03-14,Active,,76000,Diploma
+10177,Employee 177,Female,54,Human Resources,HR Manager,Kandahar,2025-07-18,Active,,103000,Master
+10178,Employee 178,Female,21,Sales,Sales Manager,Kandahar,2024-10-10,Active,,76000,Diploma
+10179,Employee 179,Male,56,IT,Data Analyst,Kandahar,2026-01-02,Active,,78500,Master
+10180,Employee 180,Female,38,Sales,Sales Executive,Herat,2021-08-01,Active,,69000,High School
+10181,Employee 181,Female,34,Marketing,Marketing Manager,Mazar-i-Sharif,2022-03-23,Active,,68500,Bachelor
+10182,Employee 182,Female,23,Human Resources,HR Officer,Kandahar,2021-03-26,Active,,97500,Master
+10183,Employee 183,Female,28,Finance,Accountant,Kandahar,2019-02-08,Active,,56000,Master
+10184,Employee 184,Male,30,Sales,Sales Executive,Jalalabad,2019-08-27,Active,,64500,Master
+10185,Employee 185,Female,36,Marketing,Marketing Manager,Kabul,2020-10-19,Active,,71000,High School
+10186,Employee 186,Female,41,Sales,Sales Executive,Kabul,2025-01-02,Terminated,2026-11-15,63500,Bachelor
+10187,Employee 187,Female,52,IT,Data Analyst,Mazar-i-Sharif,2018-02-22,Active,,101000,Master
+10188,Employee 188,Female,48,Marketing,Marketing Specialist,Kabul,2025-01-20,Active,,74000,Diploma
+10189,Employee 189,Female,50,Customer Support,Support Agent,Herat,2024-07-04,Active,,95500,High School
+10190,Employee 190,Male,56,Customer Support,Support Agent,Mazar-i-Sharif,2019-07-04,Active,,28000,Diploma
+10191,Employee 191,Female,47,Sales,Sales Executive,Kabul,2022-10-05,Active,,59000,Diploma
+10192,Employee 192,Female,40,Marketing,Marketing Specialist,Kabul,2018-01-11,Active,,57000,Bachelor
+10193,Employee 193,Male,22,Operations,Operations Officer,Jalalabad,2019-08-03,Active,,40000,High School
+10194,Employee 194,Female,38,IT,Software Engineer,Kabul,2018-06-05,Active,,75000,Master
+10195,Employee 195,Male,43,Sales,Sales Executive,Mazar-i-Sharif,2021-10-22,Active,,74000,Diploma
+10196,Employee 196,Male,54,IT,Data Analyst,Kandahar,2026-04-26,Terminated,2026-11-15,58500,Master
+10197,Employee 197,Female,28,Finance,Accountant,Mazar-i-Sharif,2018-12-11,Active,,92500,Diploma
+10198,Employee 198,Male,39,Finance,Accountant,Mazar-i-Sharif,2020-04-05,Active,,35500,Bachelor
+10199,Employee 199,Female,41,Finance,Accountant,Kandahar,2019-05-06,Active,,92500,Diploma
+10200,Employee 200,Female,27,Operations,Logistics Coordinator,Kandahar,2024-01-12,Active,,55500,Master
+10201,Employee 201,Male,54,Marketing,Marketing Manager,Mazar-i-Sharif,2021-01-01,Terminated,2024-08-14,57500,Diploma
+10202,Employee 202,Male,47,Finance,Financial Analyst,Mazar-i-Sharif,2018-11-20,Active,,60500,Diploma
+10203,Employee 203,Female,31,Customer Support,Support Agent,Herat,2020-08-17,Active,,109000,Master
+10204,Employee 204,Female,29,Human Resources,Recruiter,Kandahar,2020-06-10,Active,,77500,High School
+10205,Employee 205,Female,36,Customer Support,Support Agent,Jalalabad,2018-04-02,Active,,25000,High School
+10206,Employee 206,Male,27,Marketing,Marketing Specialist,Kabul,2023-04-26,Terminated,2025-03-25,97000,Diploma
+10207,Employee 207,Female,34,IT,IT Manager,Mazar-i-Sharif,2020-05-10,Active,,108500,Diploma
+10208,Employee 208,Male,51,Sales,Account Manager,Kandahar,2022-11-05,Terminated,2026-11-15,78000,Diploma
+10209,Employee 209,Female,37,IT,IT Manager,Kandahar,2023-01-17,Active,,80500,High School
+10210,Employee 210,Male,57,Operations,Logistics Coordinator,Jalalabad,2024-06-30,Active,,87000,Master
+10211,Employee 211,Female,28,Sales,Sales Manager,Kandahar,2025-10-02,Active,,109000,Master
+10212,Employee 212,Female,38,Marketing,Marketing Specialist,Mazar-i-Sharif,2021-01-21,Active,,88500,Bachelor
+10213,Employee 213,Female,52,IT,IT Support Specialist,Jalalabad,2018-09-10,Active,,59500,High School
+10214,Employee 214,Female,43,IT,Data Analyst,Mazar-i-Sharif,2024-11-28,Active,,36500,Diploma
+10215,Employee 215,Female,54,Customer Support,Team Lead,Kandahar,2025-04-29,Active,,57500,Master
+10216,Employee 216,Male,53,Customer Support,Support Agent,Herat,2023-08-21,Active,,109500,Master
+10217,Employee 217,Female,48,Finance,Accountant,Herat,2024-08-22,Active,,43000,High School
+10218,Employee 218,Female,35,Marketing,Marketing Manager,Kandahar,2022-09-24,Active,,45000,Diploma
+10219,Employee 219,Female,28,Finance,Finance Manager,Jalalabad,2020-08-19,Active,,56500,Bachelor
+10220,Employee 220,Female,51,Sales,Sales Executive,Herat,2023-07-14,Active,,61500,Diploma
+10221,Employee 221,Female,37,IT,Software Engineer,Kabul,2022-06-09,Active,,89000,Bachelor
+10222,Employee 222,Male,33,Operations,Operations Officer,Herat,2025-06-28,Terminated,2026-11-15,32000,High School
+10223,Employee 223,Female,49,Marketing,Marketing Manager,Jalalabad,2025-05-27,Active,,81000,Diploma
+10224,Employee 224,Male,25,Sales,Sales Manager,Mazar-i-Sharif,2018-11-11,Active,,41500,High School
+10225,Employee 225,Female,22,Customer Support,Team Lead,Kabul,2024-09-16,Active,,66500,Master
+10226,Employee 226,Female,49,Finance,Finance Manager,Herat,2018-03-16,Active,,91000,Master
+10227,Employee 227,Male,36,Finance,Financial Analyst,Kandahar,2020-02-26,Active,,34000,Diploma
+10228,Employee 228,Male,32,Operations,Logistics Coordinator,Herat,2025-11-23,Active,,99000,High School
+10229,Employee 229,Male,51,IT,Data Analyst,Jalalabad,2022-07-17,Active,,90500,High School
+10230,Employee 230,Female,56,IT,IT Manager,Jalalabad,2023-09-04,Active,,29000,Bachelor
+10231,Employee 231,Male,58,IT,Software Engineer,Jalalabad,2020-10-25,Active,,45000,Bachelor
+10232,Employee 232,Male,38,Customer Support,Team Lead,Mazar-i-Sharif,2026-08-06,Active,,92000,High School
+10233,Employee 233,Male,46,Customer Support,Support Agent,Kabul,2020-03-11,Active,,68500,Diploma
+10234,Employee 234,Male,38,Marketing,Marketing Specialist,Mazar-i-Sharif,2023-03-25,Active,,28500,Bachelor
+10235,Employee 235,Female,42,Finance,Financial Analyst,Jalalabad,2019-09-20,Active,,50500,Diploma
+10236,Employee 236,Female,28,Finance,Financial Analyst,Herat,2022-05-30,Active,,78500,Bachelor
+10237,Employee 237,Female,51,Finance,Finance Manager,Kabul,2026-03-21,Active,,103000,Diploma
+10238,Employee 238,Female,53,IT,Data Analyst,Herat,2022-05-22,Active,,81500,Diploma
+10239,Employee 239,Female,35,Finance,Finance Manager,Kandahar,2021-03-05,Active,,93000,Bachelor
+10240,Employee 240,Male,36,Finance,Accountant,Mazar-i-Sharif,2026-01-17,Active,,58000,Bachelor
+10241,Employee 241,Male,56,Human Resources,Recruiter,Jalalabad,2025-03-06,Active,,69000,Master
+10242,Employee 242,Male,23,Human Resources,HR Manager,Mazar-i-Sharif,2025-10-21,Active,,48000,Master
+10243,Employee 243,Female,36,Marketing,Digital Marketer,Kandahar,2026-09-07,Active,,46500,Bachelor
+10244,Employee 244,Female,55,Operations,Operations Officer,Jalalabad,2021-07-01,Active,,32000,High School
+10245,Employee 245,Female,46,Sales,Account Manager,Herat,2024-09-09,Active,,106000,Master
+10246,Employee 246,Male,54,Marketing,Marketing Specialist,Kabul,2024-07-30,Active,,73000,Master
+10247,Employee 247,Female,38,IT,Software Engineer,Jalalabad,2018-07-13,Terminated,2019-08-08,29500,Diploma
+10248,Employee 248,Female,40,Sales,Account Manager,Mazar-i-Sharif,2026-01-05,Active,,74500,Diploma
+10249,Employee 249,Male,31,Operations,Operations Officer,Kandahar,2026-08-17,Active,,54500,Master
+10250,Employee 250,Female,51,IT,Software Engineer,Jalalabad,2021-12-09,Active,,26500,High School
+10251,Employee 251,Female,44,Finance,Accountant,Mazar-i-Sharif,2022-09-07,Active,,88500,Bachelor
+10252,Employee 252,Female,42,Sales,Account Manager,Mazar-i-Sharif,2025-12-03,Active,,54000,Master
+10253,Employee 253,Female,28,Human Resources,HR Officer,Mazar-i-Sharif,2023-03-12,Active,,60000,Diploma
+10254,Employee 254,Female,26,Human Resources,HR Officer,Herat,2023-06-25,Active,,38000,High School
+10255,Employee 255,Male,53,Human Resources,Recruiter,Kandahar,2025-02-22,Active,,65000,Master
+10256,Employee 256,Male,47,Finance,Accountant,Mazar-i-Sharif,2022-06-06,Active,,86000,Diploma
+10257,Employee 257,Male,23,Sales,Sales Manager,Herat,2020-12-25,Terminated,2026-03-16,83000,High School
+10258,Employee 258,Male,23,Human Resources,Recruiter,Kabul,2020-10-11,Active,,78500,High School
+10259,Employee 259,Male,37,Operations,Operations Manager,Kabul,2019-01-23,Active,,76000,Bachelor
+10260,Employee 260,Female,41,Marketing,Marketing Manager,Jalalabad,2023-05-10,Active,,74000,Bachelor
+10261,Employee 261,Female,43,IT,IT Support Specialist,Kandahar,2024-02-29,Active,,36500,Master
+10262,Employee 262,Male,37,Operations,Operations Officer,Herat,2019-09-26,Active,,104500,High School
+10263,Employee 263,Male,28,Customer Support,Customer Success Specialist,Kabul,2026-02-01,Terminated,2026-11-15,55000,Diploma
+10264,Employee 264,Male,39,Sales,Sales Manager,Jalalabad,2021-05-28,Active,,68000,High School
+10265,Employee 265,Female,49,Finance,Accountant,Kabul,2018-05-25,Active,,44000,High School
+10266,Employee 266,Male,25,Customer Support,Support Agent,Kandahar,2024-02-19,Active,,52500,Diploma
+10267,Employee 267,Male,27,Finance,Financial Analyst,Jalalabad,2022-12-04,Active,,81500,High School
+10268,Employee 268,Male,57,IT,Data Analyst,Mazar-i-Sharif,2026-06-14,Active,,80000,High School
+10269,Employee 269,Female,26,Finance,Financial Analyst,Herat,2024-04-14,Active,,68500,Master
+10270,Employee 270,Female,21,Human Resources,HR Manager,Kandahar,2021-03-15,Terminated,2025-04-10,72000,Bachelor
+10271,Employee 271,Male,31,Customer Support,Team Lead,Kandahar,2021-10-07,Active,,109000,Master
+10272,Employee 272,Female,35,Finance,Accountant,Kandahar,2022-06-15,Active,,67000,Diploma
+10273,Employee 273,Female,29,Human Resources,HR Officer,Herat,2025-11-26,Active,,52500,Bachelor
+10274,Employee 274,Male,54,Human Resources,HR Officer,Mazar-i-Sharif,2025-07-10,Active,,39000,High School
+10275,Employee 275,Male,47,Customer Support,Customer Success Specialist,Herat,2024-09-20,Active,,37500,Diploma
+10276,Employee 276,Female,44,IT,Data Analyst,Kandahar,2024-03-16,Active,,35000,Diploma
+10277,Employee 277,Male,44,Customer Support,Support Agent,Herat,2022-05-20,Active,,49500,Diploma
+10278,Employee 278,Male,39,Sales,Account Manager,Jalalabad,2021-02-01,Active,,42000,Master
+10279,Employee 279,Male,45,Marketing,Digital Marketer,Jalalabad,2021-06-02,Active,,34500,High School
+10280,Employee 280,Female,44,Customer Support,Customer Success Specialist,Jalalabad,2022-01-17,Active,,87500,Master
+10281,Employee 281,Female,54,Finance,Financial Analyst,Mazar-i-Sharif,2019-04-13,Active,,60000,Bachelor
+10282,Employee 282,Male,44,IT,Software Engineer,Kandahar,2019-09-03,Active,,108500,Diploma
+10283,Employee 283,Male,22,Finance,Financial Analyst,Jalalabad,2023-08-27,Active,,33500,Bachelor
+10284,Employee 284,Female,21,Sales,Sales Manager,Kandahar,2018-01-12,Active,,92000,Bachelor
+10285,Employee 285,Female,47,Finance,Finance Manager,Herat,2021-12-25,Active,,87000,High School
+10286,Employee 286,Female,44,Marketing,Marketing Manager,Kandahar,2026-05-28,Active,,108500,Master
+10287,Employee 287,Female,33,Human Resources,HR Officer,Jalalabad,2020-09-08,Active,,86000,Bachelor
+10288,Employee 288,Male,34,Human Resources,HR Officer,Mazar-i-Sharif,2023-02-24,Active,,77000,Diploma
+10289,Employee 289,Female,32,Operations,Logistics Coordinator,Kandahar,2021-06-06,Terminated,2024-09-06,41500,High School
+10290,Employee 290,Male,28,Sales,Account Manager,Mazar-i-Sharif,2026-09-28,Active,,94500,High School
+10291,Employee 291,Male,46,Operations,Operations Officer,Herat,2019-04-19,Active,,98500,High School
+10292,Employee 292,Male,22,Sales,Sales Executive,Jalalabad,2018-09-24,Active,,68500,Master
+10293,Employee 293,Male,33,Operations,Operations Manager,Mazar-i-Sharif,2022-04-06,Active,,32000,High School
+10294,Employee 294,Male,27,Marketing,Marketing Manager,Jalalabad,2025-01-06,Active,,69000,Bachelor
+10295,Employee 295,Female,49,Finance,Accountant,Kabul,2021-08-27,Active,,26000,High School
+10296,Employee 296,Male,36,Finance,Finance Manager,Jalalabad,2025-03-28,Active,,57500,Bachelor
+10297,Employee 297,Male,53,Marketing,Marketing Manager,Jalalabad,2026-02-08,Active,,29500,Bachelor
+10298,Employee 298,Male,43,Marketing,Digital Marketer,Herat,2019-05-01,Active,,29500,Master
+10299,Employee 299,Male,50,Customer Support,Customer Success Specialist,Kandahar,2024-04-14,Active,,101000,Bachelor
+10300,Employee 300,Male,41,IT,Data Analyst,Mazar-i-Sharif,2019-09-23,Active,,28000,High School
+10301,Employee 301,Male,52,Sales,Sales Executive,Mazar-i-Sharif,2019-06-09,Active,,63000,Master
+10302,Employee 302,Male,45,Operations,Operations Manager,Mazar-i-Sharif,2022-08-06,Active,,33500,Diploma
+10303,Employee 303,Male,48,Customer Support,Customer Success Specialist,Herat,2018-05-09,Terminated,2019-10-30,69000,Bachelor
+10304,Employee 304,Female,21,Sales,Sales Executive,Kabul,2018-04-10,Active,,26000,Master
+10305,Employee 305,Male,51,Customer Support,Customer Success Specialist,Jalalabad,2023-07-05,Active,,86000,Diploma
+10306,Employee 306,Female,24,Human Resources,HR Manager,Kandahar,2022-04-11,Terminated,2025-08-25,34500,Master
+10307,Employee 307,Male,31,Operations,Operations Officer,Jalalabad,2023-07-03,Active,,52500,High School
+10308,Employee 308,Female,50,Customer Support,Customer Success Specialist,Kandahar,2023-05-15,Active,,96500,Master
+10309,Employee 309,Male,42,Marketing,Marketing Manager,Herat,2020-03-26,Active,,40500,High School
+10310,Employee 310,Female,36,Human Resources,Recruiter,Herat,2026-04-30,Active,,62000,Bachelor
+10311,Employee 311,Female,33,Marketing,Marketing Manager,Kabul,2024-10-29,Active,,71500,High School
+10312,Employee 312,Male,25,Customer Support,Customer Success Specialist,Herat,2021-05-03,Terminated,2022-03-12,93500,Diploma
+10313,Employee 313,Female,42,IT,Data Analyst,Kabul,2023-07-13,Active,,78000,High School
+10314,Employee 314,Female,21,Finance,Accountant,Jalalabad,2019-03-28,Active,,66500,Bachelor
+10315,Employee 315,Male,31,Operations,Operations Officer,Herat,2019-07-11,Active,,34500,High School
+10316,Employee 316,Male,26,Marketing,Marketing Specialist,Herat,2020-07-14,Active,,73500,Master
+10317,Employee 317,Female,36,Human Resources,HR Manager,Herat,2018-10-02,Active,,46000,High School
+10318,Employee 318,Male,26,Customer Support,Customer Success Specialist,Kabul,2022-11-21,Active,,82500,Diploma
+10319,Employee 319,Female,45,Finance,Finance Manager,Kabul,2020-03-30,Active,,89000,Bachelor
+10320,Employee 320,Male,49,Finance,Finance Manager,Kabul,2020-04-08,Terminated,2024-07-12,54000,Bachelor
+10321,Employee 321,Male,40,IT,IT Support Specialist,Herat,2020-05-17,Active,,38500,Bachelor
+10322,Employee 322,Male,21,Finance,Financial Analyst,Herat,2023-07-20,Active,,52500,High School
+10323,Employee 323,Male,26,Finance,Accountant,Kandahar,2021-05-19,Active,,85500,Bachelor
+10324,Employee 324,Female,23,Sales,Sales Executive,Kandahar,2024-12-24,Active,,82000,High School
+10325,Employee 325,Male,39,Human Resources,HR Officer,Herat,2021-07-21,Active,,38500,Diploma
+10326,Employee 326,Female,39,Finance,Finance Manager,Jalalabad,2018-08-13,Terminated,2023-11-27,54000,Bachelor
+10327,Employee 327,Male,35,Finance,Financial Analyst,Kandahar,2024-01-22,Active,,86000,Bachelor
+10328,Employee 328,Male,47,IT,Data Analyst,Herat,2019-04-10,Active,,30000,Bachelor
+10329,Employee 329,Female,40,Operations,Logistics Coordinator,Jalalabad,2024-05-01,Active,,43500,Master
+10330,Employee 330,Male,40,IT,Data Analyst,Herat,2024-04-28,Active,,55500,Bachelor
+10331,Employee 331,Female,26,Human Resources,HR Officer,Kabul,2025-09-03,Terminated,2026-11-15,67500,Master
+10332,Employee 332,Male,46,Human Resources,Recruiter,Herat,2019-07-06,Terminated,2024-09-20,31000,Bachelor
+10333,Employee 333,Male,34,Human Resources,Recruiter,Kandahar,2025-11-28,Active,,83000,High School
+10334,Employee 334,Male,57,Operations,Operations Officer,Mazar-i-Sharif,2026-04-05,Active,,34000,Master
+10335,Employee 335,Male,42,IT,IT Manager,Kabul,2024-09-15,Active,,43500,Diploma
+10336,Employee 336,Female,52,IT,IT Manager,Kandahar,2025-05-03,Active,,48000,High School
+10337,Employee 337,Male,33,Sales,Account Manager,Jalalabad,2025-07-15,Active,,69000,Bachelor
+10338,Employee 338,Male,41,Operations,Operations Manager,Herat,2022-02-18,Active,,80000,Diploma
+10339,Employee 339,Female,54,Human Resources,Recruiter,Herat,2021-08-29,Active,,35500,Bachelor
+10340,Employee 340,Male,21,Operations,Logistics Coordinator,Kandahar,2026-04-21,Terminated,2026-11-15,43000,Diploma
+10341,Employee 341,Male,47,Operations,Operations Manager,Kabul,2024-09-18,Active,,97000,Bachelor
+10342,Employee 342,Male,47,IT,IT Manager,Herat,2018-01-14,Active,,89500,Diploma
+10343,Employee 343,Female,38,IT,Software Engineer,Mazar-i-Sharif,2023-05-12,Active,,78000,Diploma
+10344,Employee 344,Male,35,IT,Data Analyst,Kabul,2022-01-08,Active,,86000,Diploma
+10345,Employee 345,Female,40,Marketing,Marketing Manager,Mazar-i-Sharif,2019-08-08,Active,,84500,Master
+10346,Employee 346,Male,22,Sales,Sales Executive,Jalalabad,2019-06-28,Active,,37000,Bachelor
+10347,Employee 347,Male,27,Sales,Sales Manager,Herat,2022-05-16,Active,,103000,Master
+10348,Employee 348,Male,34,Finance,Finance Manager,Jalalabad,2020-06-09,Active,,87500,Bachelor
+10349,Employee 349,Male,56,Operations,Logistics Coordinator,Kandahar,2020-12-24,Active,,83000,Diploma
+10350,Employee 350,Male,54,Customer Support,Support Agent,Herat,2023-10-27,Active,,80500,Bachelor
+10351,Employee 351,Male,57,Customer Support,Team Lead,Kabul,2025-07-13,Active,,81500,Diploma
+10352,Employee 352,Female,44,Sales,Sales Executive,Kandahar,2026-05-19,Active,,78000,Master
+10353,Employee 353,Male,41,Operations,Logistics Coordinator,Kandahar,2020-07-21,Terminated,2025-08-05,37500,Master
+10354,Employee 354,Female,33,Operations,Operations Manager,Kabul,2023-12-03,Active,,56500,Bachelor
+10355,Employee 355,Male,41,Sales,Sales Executive,Kandahar,2024-01-29,Active,,43500,Bachelor
+10356,Employee 356,Female,45,Operations,Operations Manager,Kabul,2019-06-08,Terminated,2024-06-09,59500,Bachelor
+10357,Employee 357,Female,22,Sales,Account Manager,Mazar-i-Sharif,2026-02-15,Active,,59500,Diploma
+10358,Employee 358,Male,41,Human Resources,Recruiter,Kabul,2019-10-10,Active,,38000,Diploma
+10359,Employee 359,Female,54,Sales,Account Manager,Mazar-i-Sharif,2026-09-13,Active,,76000,High School
+10360,Employee 360,Female,26,Sales,Account Manager,Jalalabad,2021-12-06,Active,,57000,Bachelor
+10361,Employee 361,Female,52,Finance,Accountant,Kabul,2018-02-12,Active,,104000,Master
+10362,Employee 362,Male,34,Finance,Finance Manager,Kandahar,2023-09-29,Active,,102500,Master
+10363,Employee 363,Female,28,IT,Software Engineer,Mazar-i-Sharif,2020-09-28,Active,,25500,Bachelor
+10364,Employee 364,Female,51,Marketing,Digital Marketer,Kabul,2022-03-27,Active,,56000,Bachelor
+10365,Employee 365,Male,41,Finance,Accountant,Mazar-i-Sharif,2024-09-05,Active,,28000,Diploma
+10366,Employee 366,Male,40,Marketing,Digital Marketer,Herat,2022-02-05,Active,,64000,Master
+10367,Employee 367,Male,24,Operations,Operations Officer,Herat,2018-02-22,Active,,89000,Diploma
+10368,Employee 368,Female,58,Customer Support,Customer Success Specialist,Kandahar,2021-03-05,Active,,40000,High School
+10369,Employee 369,Female,26,Marketing,Marketing Manager,Jalalabad,2025-01-12,Active,,67500,Master
+10370,Employee 370,Male,45,Operations,Logistics Coordinator,Kandahar,2019-12-17,Active,,47500,Diploma
+10371,Employee 371,Male,47,Human Resources,HR Officer,Kabul,2021-02-03,Active,,38000,Diploma
+10372,Employee 372,Male,30,Customer Support,Customer Success Specialist,Kabul,2020-08-22,Active,,66500,Diploma
+10373,Employee 373,Female,40,Operations,Logistics Coordinator,Herat,2025-09-08,Active,,85500,Bachelor
+10374,Employee 374,Male,53,Finance,Accountant,Herat,2024-05-12,Terminated,2026-11-15,63000,Bachelor
+10375,Employee 375,Female,44,Marketing,Digital Marketer,Kandahar,2018-11-22,Active,,99500,Master
+10376,Employee 376,Female,36,Sales,Account Manager,Herat,2022-09-10,Active,,105000,Diploma
+10377,Employee 377,Male,45,Customer Support,Customer Success Specialist,Kandahar,2019-05-05,Active,,103000,Master
+10378,Employee 378,Female,54,Customer Support,Support Agent,Herat,2024-05-17,Active,,95500,Diploma
+10379,Employee 379,Male,50,Sales,Sales Manager,Jalalabad,2022-05-30,Active,,77500,Master
+10380,Employee 380,Male,37,Customer Support,Support Agent,Kabul,2023-09-17,Active,,65000,Diploma
+10381,Employee 381,Female,55,Sales,Sales Manager,Mazar-i-Sharif,2026-03-23,Terminated,2026-11-15,103000,Bachelor
+10382,Employee 382,Male,32,IT,Data Analyst,Kabul,2018-06-16,Active,,70000,Master
+10383,Employee 383,Male,44,Finance,Accountant,Mazar-i-Sharif,2024-12-05,Active,,76000,Bachelor
+10384,Employee 384,Male,34,Sales,Account Manager,Mazar-i-Sharif,2026-09-02,Active,,103500,Bachelor
+10385,Employee 385,Female,41,Operations,Operations Manager,Kandahar,2019-11-02,Active,,67500,Master
+10386,Employee 386,Male,49,IT,IT Manager,Jalalabad,2020-01-22,Active,,41000,Diploma
+10387,Employee 387,Male,21,Finance,Financial Analyst,Mazar-i-Sharif,2021-11-25,Active,,80000,Bachelor
+10388,Employee 388,Male,27,Finance,Finance Manager,Kandahar,2019-08-06,Active,,31500,Master
+10389,Employee 389,Female,50,Human Resources,Recruiter,Herat,2020-08-22,Active,,71000,Diploma
+10390,Employee 390,Male,21,Operations,Logistics Coordinator,Kandahar,2020-03-25,Active,,60500,Bachelor
+10391,Employee 391,Female,33,Marketing,Marketing Manager,Herat,2026-09-03,Active,,51500,Bachelor
+10392,Employee 392,Female,34,IT,Data Analyst,Kabul,2022-12-12,Active,,40500,Diploma
+10393,Employee 393,Female,49,IT,Data Analyst,Mazar-i-Sharif,2024-06-08,Active,,68500,Master
+10394,Employee 394,Male,34,Operations,Operations Manager,Kandahar,2024-08-06,Active,,69000,Bachelor
+10395,Employee 395,Male,23,IT,IT Manager,Herat,2019-08-16,Active,,66500,Master
+10396,Employee 396,Female,21,Customer Support,Team Lead,Mazar-i-Sharif,2018-08-19,Active,,43500,Diploma
+10397,Employee 397,Female,24,Marketing,Marketing Specialist,Herat,2025-11-08,Active,,86000,High School
+10398,Employee 398,Male,22,Marketing,Marketing Manager,Herat,2023-03-10,Active,,92000,Master
+10399,Employee 399,Female,36,Human Resources,HR Officer,Herat,2020-07-29,Active,,84500,Diploma
+10400,Employee 400,Female,41,Sales,Sales Executive,Kandahar,2026-03-11,Active,,69500,High School
+10401,Employee 401,Female,45,Human Resources,HR Officer,Mazar-i-Sharif,2026-05-12,Active,,77000,Bachelor
+10402,Employee 402,Female,24,IT,IT Support Specialist,Kandahar,2023-03-09,Terminated,2026-11-15,91000,Bachelor
+10403,Employee 403,Female,22,Sales,Account Manager,Kabul,2026-04-25,Terminated,2026-11-15,78500,Bachelor
+10404,Employee 404,Female,54,Customer Support,Customer Success Specialist,Mazar-i-Sharif,2025-12-26,Active,,25000,Master
+10405,Employee 405,Female,27,Operations,Operations Officer,Kabul,2023-01-10,Active,,103000,Bachelor
+10406,Employee 406,Male,57,Human Resources,Recruiter,Kandahar,2020-08-02,Active,,66000,Diploma
+10407,Employee 407,Male,29,Operations,Logistics Coordinator,Kandahar,2026-08-03,Active,,90500,Diploma
+10408,Employee 408,Male,29,Human Resources,HR Officer,Mazar-i-Sharif,2018-04-04,Terminated,2022-05-12,100500,Diploma
+10409,Employee 409,Male,23,Marketing,Marketing Manager,Jalalabad,2021-12-06,Active,,47000,High School
+10410,Employee 410,Male,25,Finance,Finance Manager,Jalalabad,2018-11-17,Active,,35500,Bachelor
+10411,Employee 411,Male,23,IT,Software Engineer,Herat,2026-07-15,Active,,67500,Diploma
+10412,Employee 412,Female,21,Sales,Sales Executive,Jalalabad,2024-12-14,Active,,93000,High School
+10413,Employee 413,Female,50,Human Resources,HR Manager,Kabul,2022-10-09,Active,,96500,Master
+10414,Employee 414,Female,37,Sales,Account Manager,Jalalabad,2022-01-14,Active,,92500,High School
+10415,Employee 415,Female,52,Operations,Operations Manager,Mazar-i-Sharif,2019-12-25,Active,,38500,Diploma
+10416,Employee 416,Male,44,Sales,Account Manager,Mazar-i-Sharif,2022-03-06,Active,,69500,Master
+10417,Employee 417,Male,37,Finance,Finance Manager,Kabul,2025-02-05,Active,,48500,High School
+10418,Employee 418,Male,47,Customer Support,Customer Success Specialist,Mazar-i-Sharif,2022-05-25,Active,,60500,Diploma
+10419,Employee 419,Female,56,Finance,Financial Analyst,Herat,2024-03-11,Active,,99000,High School
+10420,Employee 420,Female,36,Marketing,Marketing Manager,Mazar-i-Sharif,2026-05-14,Active,,51000,Master
+10421,Employee 421,Male,24,Human Resources,Recruiter,Kabul,2024-12-22,Active,,93500,Diploma
+10422,Employee 422,Male,25,Finance,Accountant,Herat,2025-07-22,Active,,98500,Diploma
+10423,Employee 423,Female,44,Customer Support,Support Agent,Kandahar,2018-09-11,Active,,91000,Diploma
+10424,Employee 424,Male,25,Finance,Financial Analyst,Kabul,2020-04-30,Active,,48500,Bachelor
+10425,Employee 425,Female,27,Human Resources,Recruiter,Mazar-i-Sharif,2020-03-02,Active,,87000,Master
+10426,Employee 426,Male,29,Finance,Accountant,Herat,2024-03-08,Active,,91500,High School
+10427,Employee 427,Female,35,Operations,Operations Manager,Herat,2018-04-14,Active,,83500,Bachelor
+10428,Employee 428,Male,42,Sales,Sales Executive,Kandahar,2019-12-17,Active,,89000,High School
+10429,Employee 429,Female,39,Sales,Account Manager,Mazar-i-Sharif,2026-06-19,Active,,98000,Diploma
+10430,Employee 430,Male,24,IT,IT Support Specialist,Jalalabad,2025-03-15,Active,,89500,Master
+10431,Employee 431,Female,55,Marketing,Digital Marketer,Herat,2025-02-05,Active,,80500,High School
+10432,Employee 432,Female,37,Operations,Operations Manager,Mazar-i-Sharif,2023-10-31,Active,,98500,Bachelor
+10433,Employee 433,Male,39,Human Resources,HR Manager,Herat,2025-09-18,Active,,25000,High School
+10434,Employee 434,Male,39,Customer Support,Support Agent,Herat,2023-06-22,Active,,101500,High School
+10435,Employee 435,Male,25,Marketing,Marketing Manager,Mazar-i-Sharif,2025-03-13,Active,,103000,High School
+10436,Employee 436,Male,35,Human Resources,Recruiter,Kandahar,2021-04-29,Active,,108000,High School
+10437,Employee 437,Female,55,Sales,Sales Manager,Kabul,2020-01-11,Active,,87500,High School
+10438,Employee 438,Female,30,Finance,Finance Manager,Mazar-i-Sharif,2019-05-04,Active,,59500,Master
+10439,Employee 439,Male,34,Operations,Operations Officer,Jalalabad,2025-10-05,Active,,28500,Diploma
+10440,Employee 440,Male,40,Finance,Accountant,Kandahar,2026-05-29,Active,,52500,Bachelor
+10441,Employee 441,Male,56,Sales,Sales Executive,Kabul,2025-06-27,Active,,25000,Bachelor
+10442,Employee 442,Female,30,Human Resources,Recruiter,Jalalabad,2022-03-22,Active,,37000,Bachelor
+10443,Employee 443,Male,39,Customer Support,Customer Success Specialist,Kandahar,2024-02-26,Active,,88500,Diploma
+10444,Employee 444,Female,33,Customer Support,Support Agent,Jalalabad,2019-05-13,Active,,67000,Bachelor
+10445,Employee 445,Female,57,Marketing,Marketing Manager,Herat,2018-11-28,Active,,59000,High School
+10446,Employee 446,Female,56,IT,Software Engineer,Mazar-i-Sharif,2022-06-08,Active,,83500,Diploma
+10447,Employee 447,Female,21,Marketing,Digital Marketer,Jalalabad,2020-02-07,Active,,37500,Master
+10448,Employee 448,Female,21,Finance,Accountant,Herat,2021-11-13,Active,,88000,Bachelor
+10449,Employee 449,Female,54,Operations,Operations Officer,Herat,2023-09-30,Active,,40000,Bachelor
+10450,Employee 450,Female,35,Sales,Sales Manager,Kandahar,2019-12-01,Active,,29000,High School
+10451,Employee 451,Female,41,Finance,Financial Analyst,Kandahar,2022-02-17,Active,,106000,High School
+10452,Employee 452,Female,41,IT,IT Support Specialist,Jalalabad,2019-01-19,Active,,42000,High School
+10453,Employee 453,Female,28,Customer Support,Team Lead,Herat,2025-06-26,Active,,52000,Bachelor
+10454,Employee 454,Female,24,IT,Software Engineer,Herat,2018-03-30,Active,,67500,Master
+10455,Employee 455,Male,36,Sales,Account Manager,Mazar-i-Sharif,2022-10-13,Active,,89000,Bachelor
+10456,Employee 456,Male,28,Operations,Operations Manager,Mazar-i-Sharif,2019-11-26,Active,,59000,High School
+10457,Employee 457,Female,34,Sales,Account Manager,Kandahar,2018-09-18,Active,,70000,High School
+10458,Employee 458,Female,44,IT,IT Support Specialist,Kandahar,2026-07-09,Terminated,2026-11-15,73500,Bachelor
+10459,Employee 459,Male,36,Operations,Operations Officer,Jalalabad,2026-02-25,Active,,103500,Diploma
+10460,Employee 460,Male,47,Finance,Accountant,Mazar-i-Sharif,2018-09-21,Active,,76500,Master
+10461,Employee 461,Male,31,Sales,Account Manager,Kabul,2022-06-10,Active,,67000,Master
+10462,Employee 462,Female,27,Human Resources,Recruiter,Jalalabad,2020-12-22,Active,,104500,High School
+10463,Employee 463,Female,28,Operations,Operations Officer,Herat,2022-08-25,Active,,28500,Diploma
+10464,Employee 464,Male,35,Marketing,Digital Marketer,Herat,2021-09-08,Active,,109000,Diploma
+10465,Employee 465,Male,46,Customer Support,Team Lead,Kabul,2018-05-22,Active,,85500,High School
+10466,Employee 466,Male,25,Sales,Sales Manager,Herat,2026-01-03,Active,,46000,Diploma
+10467,Employee 467,Male,36,IT,IT Support Specialist,Jalalabad,2021-10-27,Terminated,2024-12-14,85000,High School
+10468,Employee 468,Female,31,Finance,Accountant,Herat,2021-01-23,Active,,30500,Master
+10469,Employee 469,Female,30,Finance,Financial Analyst,Kandahar,2022-02-09,Active,,40000,Diploma
+10470,Employee 470,Female,49,Customer Support,Customer Success Specialist,Herat,2020-08-12,Active,,59000,Bachelor
+10471,Employee 471,Male,36,IT,IT Manager,Kabul,2023-07-30,Active,,30000,Bachelor
+10472,Employee 472,Male,40,Operations,Operations Officer,Kabul,2021-07-16,Active,,92500,Bachelor
+10473,Employee 473,Male,55,Sales,Sales Manager,Kabul,2024-10-02,Active,,99000,Master
+10474,Employee 474,Female,34,Human Resources,HR Manager,Kandahar,2025-01-07,Active,,98500,High School
+10475,Employee 475,Female,50,IT,Software Engineer,Mazar-i-Sharif,2023-07-17,Active,,106000,High School
+10476,Employee 476,Male,45,Sales,Sales Executive,Herat,2022-12-04,Active,,97500,Master
+10477,Employee 477,Female,57,Sales,Sales Executive,Jalalabad,2021-06-10,Terminated,2026-08-01,102500,Bachelor
+10478,Employee 478,Female,21,Marketing,Marketing Specialist,Kabul,2019-05-18,Active,,42000,Master
+10479,Employee 479,Male,44,Finance,Financial Analyst,Jalalabad,2023-01-15,Active,,60000,Bachelor
+10480,Employee 480,Female,28,Human Resources,HR Manager,Jalalabad,2025-12-06,Active,,97000,High School
+10481,Employee 481,Female,28,IT,IT Manager,Jalalabad,2026-01-21,Active,,106500,Diploma
+10482,Employee 482,Female,52,Human Resources,HR Officer,Kandahar,2019-02-09,Active,,38000,High School
+10483,Employee 483,Male,42,Marketing,Marketing Specialist,Jalalabad,2018-12-21,Active,,94000,Bachelor
+10484,Employee 484,Male,40,IT,Data Analyst,Kabul,2022-03-06,Active,,108500,High School
+10485,Employee 485,Female,50,IT,IT Support Specialist,Kabul,2024-10-30,Active,,59000,Master
+10486,Employee 486,Male,32,Customer Support,Team Lead,Kandahar,2024-09-25,Active,,104500,Diploma
+10487,Employee 487,Female,40,Finance,Financial Analyst,Kabul,2021-12-15,Active,,91000,Master
+10488,Employee 488,Male,26,Customer Support,Team Lead,Jalalabad,2020-05-25,Active,,87500,Bachelor
+10489,Employee 489,Female,48,Operations,Logistics Coordinator,Kandahar,2023-09-08,Active,,91500,Diploma
+10490,Employee 490,Female,29,Marketing,Marketing Specialist,Mazar-i-Sharif,2026-05-07,Active,,33000,High School
+10491,Employee 491,Female,21,Human Resources,Recruiter,Kabul,2024-01-20,Active,,84500,Master
+10492,Employee 492,Male,21,IT,Data Analyst,Herat,2024-11-23,Active,,66500,High School
+10493,Employee 493,Female,40,Finance,Financial Analyst,Kabul,2023-01-13,Active,,71500,High School
+10494,Employee 494,Female,39,Operations,Logistics Coordinator,Kandahar,2020-11-02,Active,,60000,Master
+10495,Employee 495,Female,26,Human Resources,HR Officer,Kabul,2023-07-20,Active,,81500,High School
+10496,Employee 496,Female,58,Operations,Logistics Coordinator,Mazar-i-Sharif,2020-11-05,Active,,61000,High School
+10497,Employee 497,Male,49,Sales,Sales Executive,Kabul,2023-09-13,Active,,55000,Bachelor
+10498,Employee 498,Female,25,Finance,Finance Manager,Jalalabad,2018-11-28,Active,,47500,High School
+10499,Employee 499,Female,28,Marketing,Marketing Manager,Kandahar,2019-06-30,Terminated,2024-04-24,34500,Bachelor
+10500,Employee 500,Male,29,Sales,Sales Manager,Herat,2021-06-18,Active,,42000,High School
+10501,Employee 501,Male,45,Marketing,Marketing Manager,Herat,2026-05-09,Active,,72000,Bachelor
+10502,Employee 502,Female,28,Sales,Sales Manager,Mazar-i-Sharif,2019-01-17,Active,,85500,Diploma
+10503,Employee 503,Male,43,IT,IT Manager,Kabul,2021-11-24,Active,,84000,Master
+10504,Employee 504,Female,54,IT,Data Analyst,Herat,2021-01-06,Terminated,2023-05-03,92000,High School
+10505,Employee 505,Female,26,Marketing,Marketing Specialist,Herat,2021-01-11,Active,,50000,Bachelor
+10506,Employee 506,Female,23,Finance,Accountant,Kandahar,2023-04-27,Active,,40000,Master
+10507,Employee 507,Female,45,Human Resources,Recruiter,Mazar-i-Sharif,2018-04-22,Active,,95000,Master
+10508,Employee 508,Female,46,Human Resources,HR Manager,Kandahar,2020-01-17,Active,,108000,High School
+10509,Employee 509,Female,22,Marketing,Marketing Manager,Kabul,2026-07-20,Active,,106500,Bachelor
+10510,Employee 510,Female,25,Human Resources,Recruiter,Mazar-i-Sharif,2019-04-03,Active,,64000,Master
+10511,Employee 511,Male,32,Sales,Account Manager,Jalalabad,2018-02-20,Active,,36000,Diploma
+10512,Employee 512,Female,28,Customer Support,Customer Success Specialist,Mazar-i-Sharif,2019-04-12,Active,,50500,Diploma
+10513,Employee 513,Female,56,Marketing,Marketing Specialist,Mazar-i-Sharif,2020-02-04,Active,,41500,High School
+10514,Employee 514,Male,23,Marketing,Digital Marketer,Kabul,2020-07-21,Active,,93500,Master
+10515,Employee 515,Female,49,IT,IT Support Specialist,Jalalabad,2020-12-06,Active,,101000,Master
+10516,Employee 516,Male,23,Finance,Finance Manager,Herat,2024-10-08,Active,,70500,Bachelor
+10517,Employee 517,Male,47,IT,IT Manager,Kabul,2020-03-06,Active,,62500,Bachelor
+10518,Employee 518,Female,29,Sales,Account Manager,Mazar-i-Sharif,2023-11-15,Active,,95000,High School
+10519,Employee 519,Female,26,Human Resources,HR Officer,Mazar-i-Sharif,2021-09-27,Active,,102500,High School
+10520,Employee 520,Female,28,Sales,Account Manager,Kandahar,2021-01-09,Active,,81000,High School
+10521,Employee 521,Female,45,Finance,Accountant,Kandahar,2025-08-26,Active,,59000,Master
+10522,Employee 522,Male,51,Marketing,Marketing Manager,Kabul,2022-07-01,Active,,46500,Diploma
+10523,Employee 523,Male,48,Finance,Accountant,Jalalabad,2025-09-05,Active,,51000,Diploma
+10524,Employee 524,Male,52,Customer Support,Customer Success Specialist,Herat,2021-06-28,Active,,50000,Bachelor
+10525,Employee 525,Male,21,Human Resources,Recruiter,Kabul,2024-01-28,Active,,93000,Bachelor
+10526,Employee 526,Male,56,Operations,Logistics Coordinator,Mazar-i-Sharif,2026-07-12,Active,,35500,High School
+10527,Employee 527,Male,46,Sales,Sales Executive,Kandahar,2019-03-21,Active,,57500,High School
+10528,Employee 528,Female,33,Marketing,Marketing Specialist,Kabul,2021-10-27,Active,,104000,Diploma
+10529,Employee 529,Male,30,Customer Support,Support Agent,Herat,2021-06-10,Active,,79500,Diploma
+10530,Employee 530,Male,55,Human Resources,HR Officer,Jalalabad,2025-07-15,Active,,109500,Diploma
+10531,Employee 531,Male,56,Human Resources,HR Manager,Mazar-i-Sharif,2019-04-11,Active,,60000,Bachelor
+10532,Employee 532,Male,51,Finance,Finance Manager,Mazar-i-Sharif,2021-01-04,Active,,100000,Diploma
+10533,Employee 533,Female,28,Customer Support,Team Lead,Kandahar,2019-06-27,Active,,78000,Bachelor
+10534,Employee 534,Female,51,Sales,Account Manager,Kabul,2023-02-03,Active,,31500,Diploma
+10535,Employee 535,Female,34,Sales,Account Manager,Kabul,2026-08-10,Active,,91000,Bachelor
+10536,Employee 536,Male,30,Human Resources,HR Officer,Kandahar,2021-07-23,Active,,102000,Master
+10537,Employee 537,Male,42,Human Resources,Recruiter,Kandahar,2023-01-30,Terminated,2024-09-17,72500,Master
+10538,Employee 538,Female,51,IT,Software Engineer,Jalalabad,2018-10-15,Active,,35500,Bachelor
+10539,Employee 539,Female,40,IT,Data Analyst,Herat,2020-01-19,Active,,57000,High School
+10540,Employee 540,Male,52,Operations,Operations Officer,Jalalabad,2021-11-21,Active,,72000,Master
+10541,Employee 541,Male,52,Finance,Financial Analyst,Kabul,2022-12-12,Active,,86000,Diploma
+10542,Employee 542,Female,25,Operations,Logistics Coordinator,Herat,2022-11-23,Active,,34000,Diploma
+10543,Employee 543,Female,31,Finance,Finance Manager,Kandahar,2018-12-10,Active,,76000,Bachelor
+10544,Employee 544,Female,41,Operations,Operations Officer,Herat,2022-11-19,Active,,36500,Diploma
+10545,Employee 545,Male,30,Operations,Logistics Coordinator,Kandahar,2020-05-12,Active,,27000,Bachelor
+10546,Employee 546,Male,22,Marketing,Digital Marketer,Herat,2024-09-28,Active,,99500,Bachelor
+10547,Employee 547,Male,31,Human Resources,Recruiter,Kandahar,2020-11-23,Active,,64500,Diploma
+10548,Employee 548,Male,24,Sales,Sales Manager,Kabul,2022-07-31,Active,,58000,Master
+10549,Employee 549,Female,40,Human Resources,Recruiter,Herat,2024-06-10,Active,,67500,Bachelor
+10550,Employee 550,Female,33,Finance,Financial Analyst,Jalalabad,2023-03-26,Active,,66500,Diploma
+10551,Employee 551,Male,46,IT,Data Analyst,Herat,2024-03-23,Active,,91000,High School
+10552,Employee 552,Female,45,Customer Support,Support Agent,Herat,2020-02-17,Active,,89000,High School
+10553,Employee 553,Female,57,Operations,Logistics Coordinator,Kabul,2019-04-19,Active,,25000,High School
+10554,Employee 554,Male,45,Marketing,Digital Marketer,Mazar-i-Sharif,2020-05-09,Active,,86500,Master
+10555,Employee 555,Male,39,Customer Support,Support Agent,Mazar-i-Sharif,2025-08-29,Active,,72000,Master
+10556,Employee 556,Male,56,Customer Support,Support Agent,Kandahar,2020-04-28,Active,,40000,Diploma
+10557,Employee 557,Female,43,Marketing,Marketing Manager,Herat,2023-09-28,Active,,37000,High School
+10558,Employee 558,Male,29,Marketing,Digital Marketer,Kabul,2018-08-19,Terminated,2024-07-14,50000,Diploma
+10559,Employee 559,Female,57,Operations,Operations Manager,Kandahar,2022-09-05,Active,,95500,Master
+10560,Employee 560,Male,23,Sales,Sales Executive,Jalalabad,2020-07-26,Active,,81000,Master
+10561,Employee 561,Female,31,Operations,Operations Manager,Jalalabad,2025-08-06,Active,,99000,Master
+10562,Employee 562,Male,54,Operations,Operations Manager,Mazar-i-Sharif,2019-10-24,Active,,106000,Diploma
+10563,Employee 563,Female,32,Finance,Financial Analyst,Kandahar,2024-09-26,Active,,103000,Master
+10564,Employee 564,Male,47,Operations,Logistics Coordinator,Herat,2022-08-24,Active,,48500,Master
+10565,Employee 565,Female,45,Sales,Sales Executive,Kabul,2023-07-25,Active,,69500,High School
+10566,Employee 566,Male,37,Human Resources,HR Manager,Kabul,2023-10-04,Active,,99000,Master
+10567,Employee 567,Female,49,Customer Support,Team Lead,Kabul,2021-02-22,Active,,68500,Master
+10568,Employee 568,Female,49,Finance,Finance Manager,Jalalabad,2019-03-08,Active,,68500,High School
+10569,Employee 569,Male,26,Sales,Sales Executive,Kandahar,2020-07-08,Active,,99000,Master
+10570,Employee 570,Male,37,Marketing,Marketing Specialist,Mazar-i-Sharif,2020-05-17,Active,,104000,Diploma
+10571,Employee 571,Female,40,Operations,Logistics Coordinator,Kabul,2024-07-20,Active,,44500,Bachelor
+10572,Employee 572,Male,22,Marketing,Digital Marketer,Kandahar,2026-09-24,Terminated,2026-11-15,59500,High School
+10573,Employee 573,Male,40,Marketing,Digital Marketer,Kandahar,2019-12-13,Active,,40000,Master
+10574,Employee 574,Female,37,Marketing,Marketing Manager,Jalalabad,2022-06-20,Active,,62000,Bachelor
+10575,Employee 575,Female,49,IT,IT Support Specialist,Kandahar,2024-12-25,Active,,77500,High School
+10576,Employee 576,Male,57,Human Resources,HR Officer,Jalalabad,2019-07-09,Active,,109000,Diploma
+10577,Employee 577,Female,57,Customer Support,Support Agent,Mazar-i-Sharif,2019-04-12,Active,,104000,High School
+10578,Employee 578,Female,22,Human Resources,HR Manager,Jalalabad,2020-02-19,Active,,44500,High School
+10579,Employee 579,Male,28,Human Resources,Recruiter,Mazar-i-Sharif,2018-09-05,Active,,73000,Master
+10580,Employee 580,Female,54,IT,Software Engineer,Kandahar,2025-11-07,Active,,95500,Diploma
+10581,Employee 581,Male,25,Operations,Operations Officer,Mazar-i-Sharif,2020-02-11,Active,,77000,Diploma
+10582,Employee 582,Female,31,IT,IT Support Specialist,Mazar-i-Sharif,2018-10-17,Active,,86500,High School
+10583,Employee 583,Female,39,Sales,Sales Executive,Mazar-i-Sharif,2023-12-21,Terminated,2025-11-11,39500,Diploma
+10584,Employee 584,Female,49,Operations,Operations Officer,Mazar-i-Sharif,2019-01-13,Active,,27000,Master
+10585,Employee 585,Female,34,Finance,Finance Manager,Jalalabad,2021-07-14,Active,,57500,Master
+10586,Employee 586,Female,28,Finance,Finance Manager,Jalalabad,2021-06-23,Active,,40000,Master
+10587,Employee 587,Male,32,Finance,Accountant,Mazar-i-Sharif,2024-05-15,Active,,66000,Master
+10588,Employee 588,Male,32,Human Resources,HR Manager,Kandahar,2018-11-30,Active,,52000,Master
+10589,Employee 589,Male,55,Customer Support,Team Lead,Kabul,2023-04-18,Active,,30000,Bachelor
+10590,Employee 590,Male,37,Sales,Account Manager,Mazar-i-Sharif,2025-06-09,Active,,45000,Bachelor
+10591,Employee 591,Female,38,Customer Support,Team Lead,Kabul,2023-01-02,Active,,89500,Diploma
+10592,Employee 592,Female,28,Customer Support,Customer Success Specialist,Herat,2024-03-14,Active,,48500,Bachelor
+10593,Employee 593,Female,44,Human Resources,HR Manager,Mazar-i-Sharif,2019-09-29,Active,,97500,Diploma
+10594,Employee 594,Female,24,Sales,Sales Manager,Mazar-i-Sharif,2023-03-04,Active,,74500,Bachelor
+10595,Employee 595,Female,34,Sales,Sales Manager,Jalalabad,2021-08-01,Active,,27000,Diploma
+10596,Employee 596,Female,39,IT,Data Analyst,Herat,2020-02-15,Terminated,2025-03-27,91500,Master
+10597,Employee 597,Male,25,Operations,Operations Officer,Herat,2019-04-18,Active,,100500,Diploma
+10598,Employee 598,Female,47,Sales,Account Manager,Herat,2023-07-05,Active,,47500,High School
+10599,Employee 599,Female,32,Human Resources,HR Officer,Kabul,2020-09-28,Active,,68000,Master
+10600,Employee 600,Male,32,Finance,Accountant,Kandahar,2026-08-14,Active,,101500,Master
+10601,Employee 601,Female,28,Marketing,Marketing Specialist,Kandahar,2026-02-14,Active,,104000,Diploma
+10602,Employee 602,Male,52,Operations,Logistics Coordinator,Jalalabad,2023-03-24,Active,,101000,Master
+10603,Employee 603,Male,57,Marketing,Digital Marketer,Jalalabad,2020-06-26,Terminated,2024-02-10,72000,Master
+10604,Employee 604,Female,28,Human Resources,Recruiter,Kandahar,2019-07-28,Terminated,2022-10-22,42000,High School
+10605,Employee 605,Male,54,Customer Support,Customer Success Specialist,Mazar-i-Sharif,2018-11-10,Active,,78500,High School
+10606,Employee 606,Female,23,Human Resources,HR Officer,Kabul,2026-07-03,Active,,76500,Diploma
+10607,Employee 607,Male,36,Sales,Account Manager,Herat,2023-03-26,Active,,73500,High School
+10608,Employee 608,Female,49,Finance,Financial Analyst,Mazar-i-Sharif,2023-12-10,Active,,38000,Bachelor
+10609,Employee 609,Male,34,Human Resources,HR Manager,Herat,2026-09-11,Active,,52000,High School
+10610,Employee 610,Male,50,Customer Support,Customer Success Specialist,Kandahar,2021-10-27,Active,,95000,Master
+10611,Employee 611,Male,23,Finance,Financial Analyst,Jalalabad,2021-01-18,Active,,62500,Master
+10612,Employee 612,Male,52,Customer Support,Support Agent,Jalalabad,2018-09-08,Active,,47500,Diploma
+10613,Employee 613,Male,38,Human Resources,Recruiter,Kandahar,2022-07-03,Active,,47500,High School
+10614,Employee 614,Male,30,Sales,Account Manager,Kabul,2019-11-22,Active,,62000,Diploma
+10615,Employee 615,Female,36,Sales,Account Manager,Kabul,2025-05-23,Active,,35500,Diploma
+10616,Employee 616,Male,41,Sales,Sales Executive,Jalalabad,2025-03-07,Active,,43500,Master
+10617,Employee 617,Female,25,Operations,Logistics Coordinator,Kabul,2026-01-11,Active,,47000,Diploma
+10618,Employee 618,Female,57,IT,Data Analyst,Kandahar,2025-03-16,Active,,88500,Bachelor
+10619,Employee 619,Male,55,Customer Support,Team Lead,Jalalabad,2025-05-28,Active,,77000,Bachelor
+10620,Employee 620,Female,50,Marketing,Marketing Manager,Herat,2019-07-14,Active,,100000,Diploma
+10621,Employee 621,Female,54,Operations,Operations Officer,Jalalabad,2022-04-14,Active,,74500,High School
+10622,Employee 622,Female,23,Customer Support,Team Lead,Herat,2021-02-11,Active,,84000,Diploma
+10623,Employee 623,Male,33,Human Resources,HR Officer,Jalalabad,2021-03-28,Active,,58500,Master
+10624,Employee 624,Female,53,Finance,Accountant,Jalalabad,2023-03-28,Active,,93000,Bachelor
+10625,Employee 625,Male,54,Operations,Operations Manager,Kabul,2018-04-20,Active,,81500,Master
+10626,Employee 626,Male,26,Human Resources,HR Officer,Herat,2019-05-28,Active,,35000,Master
+10627,Employee 627,Male,25,Finance,Finance Manager,Kabul,2025-01-21,Active,,31500,High School
+10628,Employee 628,Male,44,Marketing,Marketing Specialist,Mazar-i-Sharif,2025-10-26,Active,,109500,Bachelor
+10629,Employee 629,Female,26,Finance,Finance Manager,Kandahar,2021-06-16,Active,,102000,Bachelor
+10630,Employee 630,Female,44,Finance,Accountant,Jalalabad,2019-08-23,Active,,87500,High School
+10631,Employee 631,Male,46,IT,IT Support Specialist,Kandahar,2019-11-30,Active,,61000,Bachelor
+10632,Employee 632,Male,28,Human Resources,Recruiter,Herat,2019-05-18,Active,,39000,Bachelor
+10633,Employee 633,Male,53,Human Resources,Recruiter,Mazar-i-Sharif,2025-01-12,Active,,100000,High School
+10634,Employee 634,Female,52,Finance,Financial Analyst,Jalalabad,2021-08-10,Active,,82000,Diploma
+10635,Employee 635,Male,22,Sales,Sales Manager,Jalalabad,2022-10-09,Active,,84500,Master
+10636,Employee 636,Female,39,Sales,Account Manager,Kandahar,2020-09-16,Active,,106000,Diploma
+10637,Employee 637,Female,39,Customer Support,Team Lead,Herat,2021-09-23,Active,,74500,Bachelor
+10638,Employee 638,Female,49,Sales,Account Manager,Mazar-i-Sharif,2020-08-31,Active,,77000,High School
+10639,Employee 639,Female,57,Operations,Logistics Coordinator,Mazar-i-Sharif,2021-07-03,Terminated,2024-02-11,76000,Diploma
+10640,Employee 640,Female,52,IT,Data Analyst,Jalalabad,2020-04-14,Active,,44500,Master
+10641,Employee 641,Male,47,IT,Software Engineer,Kabul,2025-08-15,Active,,69000,Master
+10642,Employee 642,Male,36,Sales,Sales Manager,Jalalabad,2021-12-08,Active,,42000,Master
+10643,Employee 643,Male,37,Finance,Financial Analyst,Kandahar,2024-07-25,Active,,95500,Diploma
+10644,Employee 644,Male,41,Marketing,Marketing Specialist,Kabul,2023-04-29,Active,,34000,Diploma
+10645,Employee 645,Male,34,Marketing,Marketing Specialist,Mazar-i-Sharif,2022-07-04,Active,,36000,Master
+10646,Employee 646,Male,54,Customer Support,Customer Success Specialist,Kandahar,2022-02-22,Active,,54500,Diploma
+10647,Employee 647,Female,34,Marketing,Digital Marketer,Kandahar,2020-08-19,Active,,86000,High School
+10648,Employee 648,Female,45,Operations,Operations Officer,Kandahar,2019-01-17,Active,,25000,Bachelor
+10649,Employee 649,Female,56,Sales,Sales Executive,Herat,2025-05-04,Active,,95500,Bachelor
+10650,Employee 650,Female,45,IT,IT Manager,Kabul,2023-06-12,Terminated,2026-11-15,109000,Bachelor

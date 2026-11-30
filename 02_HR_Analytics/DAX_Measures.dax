@@ -1,0 +1,71 @@
+Dim_Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE(2024,1,1), DATE(2026,12,31) ),
+    "Year", YEAR([Date]),
+    "Month No", MONTH([Date]),
+    "Month", FORMAT([Date], "MMM"),
+    "Year-Month", FORMAT([Date], "YYYY-MM")
+)
+
+Total Employees = DISTINCTCOUNT(Dim_Employees[EmployeeID])
+
+Active Employees =
+CALCULATE (
+    DISTINCTCOUNT(Dim_Employees[EmployeeID]),
+    Dim_Employees[EmploymentStatus] = "Active"
+)
+
+Terminated Employees =
+CALCULATE (
+    DISTINCTCOUNT(Dim_Employees[EmployeeID]),
+    Dim_Employees[EmploymentStatus] = "Terminated"
+)
+
+Attrition Rate % =
+DIVIDE([Terminated Employees], [Total Employees], 0)
+
+Average Annual Salary = AVERAGE(Dim_Employees[AnnualSalary])
+
+Average Age = AVERAGE(Dim_Employees[Age])
+
+Applications = DISTINCTCOUNT(Fact_Recruitment[ApplicationID])
+
+Hires =
+CALCULATE (
+    DISTINCTCOUNT(Fact_Recruitment[ApplicationID]),
+    Fact_Recruitment[CurrentStage] = "Hired"
+)
+
+Hiring Conversion % = DIVIDE([Hires], [Applications], 0)
+
+Average Time to Hire =
+CALCULATE (
+    AVERAGE(Fact_Recruitment[TimeToHireDays]),
+    Fact_Recruitment[CurrentStage] = "Hired"
+)
+
+Recruitment Spend = SUM(Fact_Recruitment[RecruitmentCost])
+
+Cost per Hire = DIVIDE([Recruitment Spend], [Hires], 0)
+
+Average Performance = AVERAGE(Fact_Performance[PerformanceRating])
+
+Average Goal Achievement % = AVERAGE(Fact_Performance[GoalAchievementPct])
+
+Average Satisfaction = AVERAGE(Fact_Performance[SatisfactionScore])
+
+Total Absence Days = SUM(Fact_Absence[DaysAbsent])
+
+Average Tenure Years =
+AVERAGEX (
+    FILTER(Dim_Employees, Dim_Employees[EmploymentStatus] = "Active"),
+    DIVIDE(DATEDIFF(Dim_Employees[HireDate], TODAY(), DAY), 365.25)
+)
+
+Hires Forecast (Simple) =
+VAR RecentMonthlyHires =
+    CALCULATE(
+        [Hires],
+        DATESINPERIOD(Dim_Date[Date], MAX(Dim_Date[Date]), -3, MONTH)
+    )
+RETURN DIVIDE(RecentMonthlyHires, 3, 0)

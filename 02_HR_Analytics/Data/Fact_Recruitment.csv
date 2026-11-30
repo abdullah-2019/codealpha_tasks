@@ -1,0 +1,501 @@
+﻿ApplicationID,ApplicationDate,Department,Position,Location,CurrentStage,TimeToHireDays,RecruitmentCost,HireDate
+1,2025-11-24,Sales,Account Manager,Herat,Offer,64,516.83,
+2,2026-07-12,Marketing,Marketing Manager,Kandahar,Interview,43,741.04,
+3,2025-06-03,IT,IT Manager,Kandahar,Hired,53,1090.18,2025-07-26
+4,2025-07-22,Finance,Financial Analyst,Kabul,Hired,10,494.82,2025-08-01
+5,2026-10-03,Sales,Account Manager,Mazar-i-Sharif,Offer,7,823.34,
+6,2025-03-06,Operations,Operations Manager,Jalalabad,Screening,21,530.23,
+7,2026-01-24,Human Resources,HR Manager,Herat,Interview,47,273.58,
+8,2026-05-14,IT,IT Support Specialist,Jalalabad,Offer,6,939.52,
+9,2026-04-11,Marketing,Marketing Specialist,Jalalabad,Rejected,50,1158.04,
+10,2025-10-08,Marketing,Digital Marketer,Jalalabad,Rejected,34,1186.19,
+11,2025-12-22,Operations,Operations Manager,Kandahar,Rejected,39,947.88,
+12,2025-10-06,Sales,Sales Executive,Mazar-i-Sharif,Interview,6,837.02,
+13,2026-11-08,Marketing,Marketing Manager,Herat,Rejected,46,244.2,
+14,2025-10-06,IT,IT Manager,Kabul,Screening,49,722.99,
+15,2025-04-01,Human Resources,Recruiter,Herat,Rejected,24,457.64,
+16,2025-04-04,IT,IT Manager,Kabul,Offer,21,1164.29,
+17,2025-01-22,Finance,Financial Analyst,Herat,Screening,14,1061.77,
+18,2025-03-01,IT,Data Analyst,Jalalabad,Rejected,50,471.42,
+19,2025-02-17,Sales,Account Manager,Kabul,Interview,47,400.49,
+20,2026-04-12,Finance,Finance Manager,Kandahar,Interview,19,930.0,
+21,2026-05-11,Operations,Operations Officer,Kabul,Rejected,8,823.43,
+22,2026-07-28,Human Resources,HR Manager,Jalalabad,Hired,52,489.96,2026-09-18
+23,2026-07-22,IT,IT Support Specialist,Kabul,Interview,14,502.71,
+24,2026-04-18,IT,IT Support Specialist,Mazar-i-Sharif,Hired,52,1041.47,2026-06-09
+25,2026-05-02,Customer Support,Team Lead,Jalalabad,Interview,41,388.78,
+26,2026-03-15,Marketing,Digital Marketer,Mazar-i-Sharif,Rejected,22,581.4,
+27,2026-06-13,Operations,Operations Manager,Mazar-i-Sharif,Interview,61,156.63,
+28,2025-08-05,Operations,Logistics Coordinator,Herat,Offer,53,808.93,
+29,2026-02-25,Finance,Finance Manager,Herat,Rejected,24,661.84,
+30,2026-07-22,Finance,Finance Manager,Herat,Interview,22,586.87,
+31,2026-03-04,Human Resources,HR Officer,Mazar-i-Sharif,Offer,5,686.25,
+32,2026-02-07,Operations,Operations Officer,Herat,Offer,61,1105.77,
+33,2025-03-02,Customer Support,Customer Success Specialist,Jalalabad,Rejected,19,960.39,
+34,2025-06-07,Marketing,Digital Marketer,Mazar-i-Sharif,Rejected,64,591.52,
+35,2026-11-29,Operations,Logistics Coordinator,Jalalabad,Rejected,14,193.89,
+36,2025-02-13,Human Resources,HR Manager,Jalalabad,Hired,14,493.44,2025-02-27
+37,2025-01-04,Marketing,Digital Marketer,Herat,Rejected,61,394.57,
+38,2025-10-29,IT,Data Analyst,Herat,Hired,20,341.25,2025-11-18
+39,2025-02-19,IT,Data Analyst,Jalalabad,Rejected,49,533.37,
+40,2025-04-14,IT,Software Engineer,Herat,Screening,32,326.82,
+41,2025-07-03,Sales,Sales Executive,Mazar-i-Sharif,Offer,21,199.62,
+42,2025-12-10,Finance,Accountant,Herat,Interview,37,1176.16,
+43,2026-05-16,Operations,Operations Manager,Kandahar,Screening,56,870.32,
+44,2026-02-13,Marketing,Digital Marketer,Mazar-i-Sharif,Rejected,47,730.45,
+45,2026-09-14,Human Resources,HR Manager,Kabul,Rejected,25,765.77,
+46,2025-01-07,IT,IT Manager,Kandahar,Rejected,22,346.35,
+47,2026-07-23,Customer Support,Team Lead,Kandahar,Interview,17,766.68,
+48,2025-01-11,Human Resources,Recruiter,Jalalabad,Rejected,12,604.96,
+49,2025-08-21,Human Resources,HR Manager,Kabul,Rejected,23,995.36,
+50,2025-05-09,Operations,Operations Officer,Herat,Rejected,30,896.93,
+51,2026-05-31,Marketing,Digital Marketer,Herat,Hired,11,978.82,2026-06-11
+52,2026-09-09,Customer Support,Team Lead,Jalalabad,Interview,34,761.68,
+53,2026-07-21,Sales,Account Manager,Mazar-i-Sharif,Screening,26,225.95,
+54,2025-05-06,Marketing,Marketing Specialist,Jalalabad,Interview,46,788.64,
+55,2025-07-25,Sales,Sales Manager,Mazar-i-Sharif,Rejected,16,1087.91,
+56,2025-08-22,IT,Data Analyst,Mazar-i-Sharif,Hired,7,851.23,2025-08-29
+57,2025-05-13,Customer Support,Team Lead,Mazar-i-Sharif,Interview,24,392.71,
+58,2026-08-06,Marketing,Digital Marketer,Herat,Screening,40,1014.38,
+59,2026-03-03,Operations,Logistics Coordinator,Herat,Hired,16,701.11,2026-03-19
+60,2025-09-07,Sales,Account Manager,Herat,Rejected,47,715.59,
+61,2025-03-11,Marketing,Marketing Specialist,Herat,Offer,50,675.78,
+62,2025-09-11,Sales,Account Manager,Jalalabad,Rejected,55,779.17,
+63,2026-09-02,IT,Data Analyst,Jalalabad,Rejected,57,848.18,
+64,2026-10-24,Human Resources,Recruiter,Kabul,Rejected,55,1159.7,
+65,2026-03-26,Human Resources,Recruiter,Jalalabad,Hired,9,314.68,2026-04-04
+66,2026-03-15,Finance,Finance Manager,Mazar-i-Sharif,Interview,56,1133.84,
+67,2026-03-25,Finance,Finance Manager,Mazar-i-Sharif,Offer,64,685.87,
+68,2025-01-13,Marketing,Digital Marketer,Kandahar,Screening,45,237.04,
+69,2025-06-12,Finance,Finance Manager,Mazar-i-Sharif,Interview,62,199.98,
+70,2025-12-18,Human Resources,HR Manager,Kabul,Rejected,43,851.25,
+71,2025-08-17,Operations,Operations Officer,Kandahar,Rejected,35,996.93,
+72,2025-12-08,Operations,Logistics Coordinator,Kandahar,Rejected,19,535.94,
+73,2026-04-16,Sales,Sales Executive,Kandahar,Rejected,25,880.43,
+74,2026-01-25,Marketing,Marketing Manager,Jalalabad,Screening,31,258.93,
+75,2025-07-08,Customer Support,Support Agent,Kabul,Rejected,12,389.4,
+76,2026-01-18,Human Resources,HR Officer,Jalalabad,Screening,47,668.35,
+77,2026-07-14,Marketing,Marketing Specialist,Herat,Rejected,13,713.73,
+78,2025-01-29,Customer Support,Support Agent,Kabul,Offer,29,676.15,
+79,2026-09-17,Sales,Sales Executive,Kabul,Hired,15,317.86,2026-10-02
+80,2025-05-07,Sales,Sales Manager,Kabul,Screening,26,1016.0,
+81,2026-07-10,Human Resources,HR Officer,Jalalabad,Interview,22,887.29,
+82,2025-03-08,Human Resources,HR Officer,Jalalabad,Interview,64,665.2,
+83,2025-06-07,Marketing,Marketing Specialist,Mazar-i-Sharif,Offer,7,265.95,
+84,2026-09-21,Customer Support,Customer Success Specialist,Mazar-i-Sharif,Screening,56,1119.79,
+85,2026-10-08,Marketing,Marketing Specialist,Jalalabad,Hired,31,875.81,2026-11-08
+86,2025-06-04,Marketing,Digital Marketer,Jalalabad,Rejected,28,951.09,
+87,2025-02-12,Finance,Finance Manager,Kandahar,Hired,52,1144.95,2025-04-05
+88,2025-11-09,Sales,Sales Manager,Kabul,Rejected,31,579.45,
+89,2026-10-01,Finance,Accountant,Jalalabad,Rejected,23,526.0,
+90,2025-03-17,IT,IT Support Specialist,Kabul,Rejected,14,1115.91,
+91,2026-08-16,IT,IT Manager,Kabul,Hired,60,825.39,2026-10-15
+92,2025-03-10,Human Resources,HR Manager,Herat,Rejected,29,422.9,
+93,2025-07-27,Marketing,Marketing Manager,Kandahar,Rejected,12,168.35,
+94,2026-01-03,IT,Data Analyst,Mazar-i-Sharif,Interview,5,598.17,
+95,2025-07-30,Human Resources,HR Manager,Mazar-i-Sharif,Rejected,29,1077.89,
+96,2025-05-28,Finance,Financial Analyst,Kandahar,Offer,6,649.22,
+97,2026-09-02,Operations,Logistics Coordinator,Kabul,Rejected,19,722.08,
+98,2025-06-15,Operations,Operations Manager,Kabul,Offer,18,302.65,
+99,2025-10-21,Finance,Accountant,Herat,Rejected,22,485.1,
+100,2025-01-10,Marketing,Marketing Specialist,Herat,Offer,43,336.79,
+101,2026-10-31,Human Resources,HR Manager,Kabul,Hired,55,314.64,2026-12-25
+102,2025-07-27,Customer Support,Support Agent,Kabul,Offer,42,1179.91,
+103,2025-01-05,IT,IT Support Specialist,Kandahar,Interview,9,1116.99,
+104,2025-12-10,Finance,Finance Manager,Herat,Offer,22,442.22,
+105,2026-11-27,Human Resources,HR Manager,Herat,Screening,56,521.09,
+106,2025-05-07,Marketing,Marketing Manager,Herat,Screening,61,370.33,
+107,2025-09-17,Human Resources,HR Officer,Kandahar,Hired,18,522.98,2025-10-05
+108,2025-04-15,Marketing,Digital Marketer,Herat,Rejected,5,1004.27,
+109,2026-01-15,Human Resources,HR Officer,Jalalabad,Hired,51,756.11,2026-03-07
+110,2026-08-12,Human Resources,Recruiter,Herat,Interview,46,1098.36,
+111,2026-06-14,Customer Support,Support Agent,Mazar-i-Sharif,Hired,44,1104.48,2026-07-28
+112,2026-02-05,IT,Software Engineer,Mazar-i-Sharif,Interview,14,794.66,
+113,2025-03-09,Human Resources,HR Manager,Kandahar,Interview,11,814.12,
+114,2025-07-12,Human Resources,HR Officer,Kandahar,Interview,9,353.9,
+115,2026-01-02,Human Resources,HR Manager,Mazar-i-Sharif,Rejected,54,573.0,
+116,2026-02-16,Human Resources,HR Manager,Jalalabad,Offer,63,1071.28,
+117,2025-10-31,Sales,Sales Manager,Herat,Interview,38,702.38,
+118,2026-07-18,Finance,Finance Manager,Kandahar,Hired,39,222.37,2026-08-26
+119,2026-05-23,IT,Software Engineer,Kandahar,Rejected,25,704.84,
+120,2025-02-07,Human Resources,HR Manager,Mazar-i-Sharif,Offer,59,587.75,
+121,2025-10-21,IT,IT Support Specialist,Jalalabad,Hired,9,616.49,2025-10-30
+122,2025-07-31,Operations,Logistics Coordinator,Mazar-i-Sharif,Interview,5,1151.26,
+123,2026-09-21,Finance,Finance Manager,Herat,Hired,12,636.06,2026-10-03
+124,2025-07-27,Human Resources,HR Officer,Kandahar,Offer,35,975.32,
+125,2026-05-07,Human Resources,HR Officer,Kabul,Rejected,42,1158.6,
+126,2026-01-25,Operations,Logistics Coordinator,Herat,Rejected,36,897.41,
+127,2026-07-17,Sales,Sales Executive,Kandahar,Hired,19,1048.12,2026-08-05
+128,2026-10-11,Operations,Operations Manager,Mazar-i-Sharif,Interview,18,296.65,
+129,2025-03-30,Operations,Operations Manager,Jalalabad,Offer,7,268.98,
+130,2025-03-17,Finance,Financial Analyst,Kabul,Rejected,29,907.56,
+131,2025-01-04,Marketing,Digital Marketer,Kabul,Rejected,21,720.76,
+132,2025-02-24,IT,IT Manager,Kandahar,Hired,18,659.74,2025-03-14
+133,2025-02-19,Human Resources,Recruiter,Kabul,Rejected,10,802.86,
+134,2025-08-26,IT,IT Support Specialist,Mazar-i-Sharif,Rejected,59,517.27,
+135,2026-02-15,IT,IT Manager,Jalalabad,Interview,35,318.05,
+136,2026-02-10,IT,Data Analyst,Kandahar,Offer,31,219.17,
+137,2026-07-03,Customer Support,Customer Success Specialist,Kandahar,Offer,26,270.39,
+138,2026-07-08,Operations,Logistics Coordinator,Kandahar,Screening,27,924.73,
+139,2025-10-18,Marketing,Digital Marketer,Kandahar,Screening,58,763.12,
+140,2026-11-24,Customer Support,Support Agent,Mazar-i-Sharif,Interview,49,454.55,
+141,2025-06-26,Marketing,Digital Marketer,Jalalabad,Interview,6,1013.56,
+142,2025-10-06,Human Resources,Recruiter,Kandahar,Hired,55,328.6,2025-11-30
+143,2025-06-02,Human Resources,HR Officer,Herat,Rejected,10,511.06,
+144,2025-02-26,Customer Support,Customer Success Specialist,Kabul,Screening,8,948.62,
+145,2026-07-10,Sales,Account Manager,Mazar-i-Sharif,Hired,18,864.62,2026-07-28
+146,2025-09-13,Operations,Operations Manager,Jalalabad,Hired,63,1125.02,2025-11-15
+147,2025-10-31,Finance,Accountant,Jalalabad,Hired,31,354.25,2025-12-01
+148,2026-09-27,IT,IT Support Specialist,Jalalabad,Hired,26,1127.82,2026-10-23
+149,2025-05-17,Marketing,Marketing Manager,Herat,Offer,19,534.73,
+150,2026-06-10,Operations,Operations Officer,Herat,Interview,9,779.83,
+151,2026-02-12,Marketing,Digital Marketer,Kabul,Interview,7,865.96,
+152,2026-06-26,Finance,Financial Analyst,Herat,Hired,26,423.94,2026-07-22
+153,2026-08-30,Customer Support,Team Lead,Kandahar,Screening,22,276.0,
+154,2025-09-27,Sales,Sales Executive,Kandahar,Rejected,29,561.02,
+155,2026-02-06,Finance,Finance Manager,Herat,Interview,62,374.12,
+156,2026-04-23,IT,Software Engineer,Mazar-i-Sharif,Rejected,29,1085.8,
+157,2026-07-06,Human Resources,HR Officer,Herat,Rejected,26,187.77,
+158,2026-10-10,IT,Software Engineer,Kandahar,Offer,9,596.4,
+159,2026-07-02,Finance,Finance Manager,Herat,Hired,38,509.69,2026-08-09
+160,2026-04-26,IT,IT Support Specialist,Kabul,Hired,7,957.62,2026-05-03
+161,2025-04-20,Sales,Sales Executive,Mazar-i-Sharif,Hired,39,1168.91,2025-05-29
+162,2025-12-05,Finance,Financial Analyst,Jalalabad,Interview,53,704.69,
+163,2026-01-19,Marketing,Digital Marketer,Herat,Hired,56,302.14,2026-03-16
+164,2025-11-09,Sales,Sales Manager,Kandahar,Hired,18,786.94,2025-11-27
+165,2025-03-18,Customer Support,Team Lead,Herat,Hired,46,1060.49,2025-05-03
+166,2025-04-15,Customer Support,Support Agent,Kandahar,Hired,13,587.85,2025-04-28
+167,2026-05-09,IT,IT Support Specialist,Herat,Rejected,31,150.02,
+168,2025-01-17,Sales,Account Manager,Mazar-i-Sharif,Interview,63,224.87,
+169,2025-11-29,Customer Support,Customer Success Specialist,Kandahar,Rejected,57,292.27,
+170,2025-12-21,Operations,Operations Manager,Jalalabad,Rejected,31,782.98,
+171,2026-01-06,Finance,Financial Analyst,Kandahar,Interview,63,1082.99,
+172,2025-10-16,Marketing,Marketing Manager,Jalalabad,Rejected,47,838.47,
+173,2025-11-17,Finance,Accountant,Jalalabad,Offer,5,1181.55,
+174,2025-01-09,IT,Software Engineer,Mazar-i-Sharif,Screening,55,736.51,
+175,2025-07-16,Human Resources,Recruiter,Jalalabad,Interview,36,765.2,
+176,2026-10-07,Customer Support,Support Agent,Jalalabad,Hired,51,247.73,2026-11-27
+177,2026-04-22,Operations,Operations Manager,Kabul,Offer,34,822.7,
+178,2026-02-16,Marketing,Marketing Specialist,Herat,Hired,50,798.85,2026-04-07
+179,2025-12-12,Sales,Sales Executive,Kabul,Rejected,5,383.81,
+180,2025-05-08,IT,IT Support Specialist,Kandahar,Interview,19,844.13,
+181,2025-11-22,Finance,Financial Analyst,Kandahar,Rejected,35,683.92,
+182,2026-08-07,Marketing,Marketing Specialist,Kandahar,Hired,55,163.93,2026-10-01
+183,2025-05-19,IT,IT Support Specialist,Mazar-i-Sharif,Interview,27,947.16,
+184,2026-04-10,Sales,Sales Manager,Kandahar,Interview,25,1186.32,
+185,2026-08-01,Finance,Financial Analyst,Kandahar,Offer,42,256.46,
+186,2025-06-26,IT,Software Engineer,Kandahar,Offer,26,739.65,
+187,2026-06-24,Marketing,Marketing Manager,Kabul,Rejected,37,620.37,
+188,2026-05-19,Sales,Sales Executive,Mazar-i-Sharif,Rejected,19,755.34,
+189,2026-08-12,Marketing,Marketing Manager,Kabul,Rejected,18,750.25,
+190,2025-08-19,Marketing,Digital Marketer,Kabul,Rejected,51,790.99,
+191,2025-04-23,IT,IT Support Specialist,Herat,Offer,33,713.71,
+192,2025-01-01,Operations,Logistics Coordinator,Kandahar,Rejected,10,505.67,
+193,2025-08-21,Marketing,Digital Marketer,Kabul,Rejected,32,1002.54,
+194,2025-11-08,Sales,Sales Manager,Kandahar,Rejected,59,544.97,
+195,2026-11-27,Sales,Sales Executive,Mazar-i-Sharif,Offer,20,950.4,
+196,2026-01-20,Sales,Account Manager,Kabul,Screening,56,669.2,
+197,2025-12-25,Operations,Operations Manager,Jalalabad,Screening,7,1196.85,
+198,2026-10-16,Human Resources,Recruiter,Mazar-i-Sharif,Hired,23,609.18,2026-11-08
+199,2025-01-03,Customer Support,Customer Success Specialist,Mazar-i-Sharif,Interview,54,542.28,
+200,2025-02-20,Finance,Accountant,Kandahar,Offer,31,917.7,
+201,2025-05-29,Operations,Operations Manager,Kabul,Rejected,5,515.69,
+202,2026-08-12,IT,Data Analyst,Mazar-i-Sharif,Offer,33,461.27,
+203,2026-01-16,Marketing,Marketing Manager,Mazar-i-Sharif,Rejected,63,725.76,
+204,2026-08-16,IT,IT Manager,Kandahar,Hired,34,341.58,2026-09-19
+205,2026-05-15,Finance,Financial Analyst,Mazar-i-Sharif,Rejected,37,660.81,
+206,2025-11-24,Finance,Accountant,Kandahar,Hired,51,203.27,2026-01-14
+207,2025-07-10,Sales,Account Manager,Kabul,Rejected,34,836.78,
+208,2026-03-11,Operations,Logistics Coordinator,Mazar-i-Sharif,Hired,45,844.58,2026-04-25
+209,2025-03-25,Human Resources,Recruiter,Mazar-i-Sharif,Rejected,31,365.4,
+210,2026-08-07,Marketing,Digital Marketer,Kabul,Hired,6,818.92,2026-08-13
+211,2025-09-11,Operations,Operations Manager,Herat,Rejected,34,224.86,
+212,2025-03-11,Human Resources,Recruiter,Kandahar,Offer,64,852.96,
+213,2025-07-27,Finance,Financial Analyst,Mazar-i-Sharif,Rejected,55,370.31,
+214,2025-08-09,Human Resources,HR Manager,Kabul,Screening,28,283.62,
+215,2025-01-12,Operations,Operations Officer,Mazar-i-Sharif,Interview,25,444.73,
+216,2025-04-07,Marketing,Marketing Specialist,Jalalabad,Rejected,39,581.76,
+217,2026-05-03,Marketing,Digital Marketer,Herat,Interview,55,707.66,
+218,2026-06-08,IT,Data Analyst,Jalalabad,Rejected,46,1059.29,
+219,2026-07-09,Finance,Accountant,Herat,Interview,43,882.86,
+220,2025-02-06,Marketing,Digital Marketer,Kandahar,Interview,35,426.65,
+221,2026-10-23,Human Resources,Recruiter,Kandahar,Interview,64,1072.66,
+222,2026-04-28,Marketing,Marketing Manager,Herat,Offer,40,527.55,
+223,2026-08-20,Customer Support,Customer Success Specialist,Jalalabad,Hired,49,1005.8,2026-10-08
+224,2025-09-12,Operations,Operations Manager,Kabul,Hired,47,1186.93,2025-10-29
+225,2026-03-23,Finance,Financial Analyst,Mazar-i-Sharif,Screening,52,982.26,
+226,2026-04-15,Finance,Accountant,Jalalabad,Hired,13,708.51,2026-04-28
+227,2025-12-16,Marketing,Marketing Manager,Kabul,Interview,58,261.81,
+228,2025-07-17,Sales,Sales Manager,Kabul,Offer,47,1034.41,
+229,2025-12-11,Human Resources,HR Manager,Mazar-i-Sharif,Rejected,15,683.23,
+230,2026-08-16,Sales,Account Manager,Kabul,Interview,17,429.39,
+231,2026-05-20,IT,IT Support Specialist,Kabul,Rejected,60,392.56,
+232,2026-09-22,Customer Support,Team Lead,Kabul,Offer,60,942.92,
+233,2025-04-12,Customer Support,Support Agent,Jalalabad,Rejected,44,742.46,
+234,2026-02-20,Human Resources,Recruiter,Jalalabad,Hired,27,1073.21,2026-03-19
+235,2025-12-10,Operations,Logistics Coordinator,Herat,Offer,26,973.78,
+236,2026-11-26,Marketing,Marketing Specialist,Mazar-i-Sharif,Offer,40,1134.3,
+237,2026-01-30,Operations,Operations Manager,Herat,Rejected,57,1026.22,
+238,2025-10-09,Customer Support,Team Lead,Mazar-i-Sharif,Screening,17,294.1,
+239,2025-12-02,Marketing,Marketing Manager,Herat,Offer,15,542.32,
+240,2026-06-03,Human Resources,HR Manager,Kabul,Interview,13,466.42,
+241,2026-01-07,Operations,Operations Manager,Herat,Offer,50,976.17,
+242,2025-09-30,Marketing,Digital Marketer,Mazar-i-Sharif,Hired,24,471.9,2025-10-24
+243,2026-07-27,Finance,Financial Analyst,Herat,Screening,48,403.09,
+244,2026-06-16,Finance,Financial Analyst,Herat,Screening,25,699.07,
+245,2025-12-16,Human Resources,Recruiter,Kandahar,Screening,27,881.73,
+246,2026-10-05,Operations,Logistics Coordinator,Mazar-i-Sharif,Screening,23,393.95,
+247,2025-08-19,Finance,Accountant,Herat,Hired,58,782.77,2025-10-16
+248,2025-08-31,Finance,Finance Manager,Mazar-i-Sharif,Rejected,33,200.81,
+249,2026-02-10,IT,Data Analyst,Jalalabad,Rejected,39,259.54,
+250,2026-06-08,Human Resources,HR Manager,Jalalabad,Interview,7,747.2,
+251,2026-06-19,Customer Support,Team Lead,Jalalabad,Screening,62,186.41,
+252,2026-10-31,Sales,Sales Manager,Jalalabad,Offer,39,578.59,
+253,2025-06-16,Human Resources,HR Manager,Kandahar,Offer,58,1032.2,
+254,2026-05-14,Sales,Sales Manager,Kabul,Interview,40,779.02,
+255,2026-06-29,Human Resources,Recruiter,Mazar-i-Sharif,Hired,39,706.27,2026-08-07
+256,2025-01-16,Human Resources,Recruiter,Herat,Interview,5,600.76,
+257,2025-03-18,Sales,Sales Manager,Kandahar,Rejected,12,560.03,
+258,2026-02-01,IT,Software Engineer,Kandahar,Hired,56,487.6,2026-03-29
+259,2025-01-04,Human Resources,Recruiter,Kabul,Rejected,43,388.85,
+260,2026-10-13,Marketing,Marketing Manager,Kabul,Rejected,56,831.69,
+261,2026-02-01,Marketing,Digital Marketer,Jalalabad,Rejected,20,1117.42,
+262,2025-03-11,Human Resources,HR Officer,Herat,Screening,56,759.6,
+263,2025-11-03,Marketing,Marketing Manager,Mazar-i-Sharif,Hired,31,230.5,2025-12-04
+264,2025-02-03,Human Resources,Recruiter,Mazar-i-Sharif,Interview,50,343.67,
+265,2025-06-09,Sales,Sales Manager,Kandahar,Hired,53,575.65,2025-08-01
+266,2025-01-17,Finance,Accountant,Jalalabad,Rejected,13,630.81,
+267,2026-02-10,Operations,Operations Officer,Jalalabad,Rejected,62,454.05,
+268,2026-06-12,Human Resources,HR Manager,Kandahar,Rejected,51,873.73,
+269,2026-08-22,Sales,Sales Executive,Mazar-i-Sharif,Rejected,54,293.41,
+270,2025-07-12,Operations,Logistics Coordinator,Kandahar,Hired,53,773.05,2025-09-03
+271,2026-08-20,IT,IT Manager,Jalalabad,Hired,35,443.54,2026-09-24
+272,2025-04-22,IT,IT Manager,Jalalabad,Rejected,12,569.42,
+273,2026-01-19,Customer Support,Support Agent,Kabul,Screening,35,1106.27,
+274,2026-05-19,Sales,Sales Executive,Herat,Interview,58,1179.01,
+275,2026-10-07,Finance,Finance Manager,Mazar-i-Sharif,Rejected,14,323.41,
+276,2025-05-27,IT,Software Engineer,Kandahar,Offer,24,242.23,
+277,2026-04-22,Operations,Operations Manager,Mazar-i-Sharif,Interview,13,809.9,
+278,2026-07-03,Customer Support,Support Agent,Kandahar,Rejected,27,680.87,
+279,2025-04-18,Operations,Operations Manager,Mazar-i-Sharif,Hired,48,475.46,2025-06-05
+280,2026-02-28,Customer Support,Team Lead,Kabul,Rejected,50,759.75,
+281,2025-11-05,Marketing,Marketing Manager,Mazar-i-Sharif,Rejected,17,156.19,
+282,2026-11-06,Operations,Logistics Coordinator,Jalalabad,Screening,14,377.55,
+283,2025-01-01,Sales,Sales Executive,Kandahar,Screening,8,826.72,
+284,2026-05-25,Sales,Account Manager,Mazar-i-Sharif,Interview,24,973.42,
+285,2025-10-13,Customer Support,Team Lead,Herat,Hired,29,1136.5,2025-11-11
+286,2026-07-10,Customer Support,Support Agent,Kandahar,Interview,38,833.95,
+287,2026-06-02,Human Resources,HR Officer,Jalalabad,Rejected,18,1058.94,
+288,2025-10-04,Customer Support,Team Lead,Kandahar,Offer,22,974.03,
+289,2025-11-01,Marketing,Marketing Specialist,Kabul,Hired,35,1001.24,2025-12-06
+290,2026-07-24,Sales,Sales Manager,Kandahar,Rejected,44,899.39,
+291,2025-01-27,Sales,Account Manager,Herat,Hired,20,159.64,2025-02-16
+292,2026-11-29,Marketing,Marketing Specialist,Jalalabad,Rejected,45,971.79,
+293,2025-01-30,IT,Software Engineer,Jalalabad,Rejected,45,1160.74,
+294,2026-08-17,Operations,Logistics Coordinator,Kabul,Offer,51,247.28,
+295,2025-06-12,Operations,Logistics Coordinator,Kandahar,Interview,12,1088.19,
+296,2025-06-21,Finance,Financial Analyst,Jalalabad,Interview,54,784.2,
+297,2026-03-16,IT,Software Engineer,Jalalabad,Screening,31,867.45,
+298,2026-06-14,Marketing,Digital Marketer,Kabul,Rejected,50,558.37,
+299,2025-12-05,Human Resources,HR Officer,Jalalabad,Screening,41,969.38,
+300,2026-03-23,Customer Support,Customer Success Specialist,Kandahar,Hired,61,588.52,2026-05-23
+301,2026-08-20,Operations,Logistics Coordinator,Herat,Interview,15,1088.57,
+302,2025-01-29,Customer Support,Support Agent,Kandahar,Offer,46,468.74,
+303,2025-11-17,Human Resources,HR Manager,Herat,Rejected,22,287.58,
+304,2025-08-01,IT,IT Manager,Herat,Rejected,16,582.53,
+305,2025-11-14,Human Resources,HR Officer,Mazar-i-Sharif,Interview,39,243.45,
+306,2025-10-21,Finance,Accountant,Herat,Interview,23,838.05,
+307,2025-10-25,Operations,Operations Manager,Kandahar,Screening,20,715.74,
+308,2026-06-22,IT,IT Manager,Herat,Rejected,19,1014.81,
+309,2026-08-18,Customer Support,Support Agent,Kandahar,Hired,6,1059.0,2026-08-24
+310,2026-03-15,Operations,Logistics Coordinator,Kabul,Interview,25,607.48,
+311,2025-03-29,Customer Support,Customer Success Specialist,Mazar-i-Sharif,Rejected,29,863.47,
+312,2025-06-30,Customer Support,Support Agent,Herat,Rejected,61,503.71,
+313,2025-07-28,Sales,Sales Manager,Kabul,Interview,26,1002.99,
+314,2026-08-30,Finance,Finance Manager,Kabul,Screening,38,666.42,
+315,2026-10-29,Marketing,Marketing Manager,Kandahar,Hired,57,815.1,2026-12-25
+316,2026-07-15,Customer Support,Customer Success Specialist,Kandahar,Rejected,46,505.62,
+317,2026-11-14,Customer Support,Team Lead,Kabul,Screening,36,188.47,
+318,2026-02-19,Customer Support,Team Lead,Mazar-i-Sharif,Interview,25,824.61,
+319,2026-06-18,Marketing,Marketing Manager,Kabul,Offer,14,375.21,
+320,2025-06-03,Marketing,Marketing Manager,Jalalabad,Hired,59,503.31,2025-08-01
+321,2025-04-18,Marketing,Marketing Specialist,Kandahar,Rejected,34,735.45,
+322,2025-04-02,Sales,Sales Manager,Kabul,Rejected,9,1145.34,
+323,2025-06-27,Human Resources,Recruiter,Kabul,Screening,11,207.11,
+324,2026-07-23,Human Resources,Recruiter,Jalalabad,Interview,55,747.68,
+325,2025-05-05,Marketing,Marketing Manager,Kandahar,Screening,30,1125.28,
+326,2025-09-24,Sales,Sales Executive,Kabul,Interview,9,249.66,
+327,2025-07-30,IT,IT Support Specialist,Jalalabad,Interview,11,226.33,
+328,2025-11-17,Customer Support,Support Agent,Herat,Hired,49,405.15,2026-01-05
+329,2026-11-08,Human Resources,Recruiter,Mazar-i-Sharif,Screening,14,465.52,
+330,2026-04-22,IT,Software Engineer,Kandahar,Rejected,15,607.19,
+331,2026-06-28,IT,IT Support Specialist,Kabul,Hired,44,1053.36,2026-08-11
+332,2025-06-10,Human Resources,HR Manager,Kabul,Offer,20,407.77,
+333,2025-12-17,Sales,Sales Manager,Kandahar,Rejected,43,235.62,
+334,2026-07-07,Customer Support,Support Agent,Mazar-i-Sharif,Screening,16,483.86,
+335,2026-08-25,Human Resources,Recruiter,Kandahar,Interview,13,849.67,
+336,2026-04-23,Human Resources,Recruiter,Mazar-i-Sharif,Hired,32,622.86,2026-05-25
+337,2026-09-27,Operations,Operations Manager,Jalalabad,Interview,63,473.4,
+338,2025-07-29,Finance,Accountant,Herat,Screening,44,212.89,
+339,2025-12-14,Operations,Operations Manager,Kabul,Interview,44,1072.69,
+340,2025-06-09,IT,IT Support Specialist,Jalalabad,Screening,12,761.55,
+341,2025-02-20,Human Resources,HR Manager,Mazar-i-Sharif,Screening,11,701.51,
+342,2026-10-14,Human Resources,HR Manager,Herat,Offer,18,363.42,
+343,2026-02-27,Operations,Logistics Coordinator,Mazar-i-Sharif,Offer,10,504.87,
+344,2025-08-22,Sales,Sales Manager,Kandahar,Rejected,25,400.26,
+345,2026-08-20,Marketing,Digital Marketer,Herat,Rejected,58,312.76,
+346,2025-01-06,Marketing,Marketing Manager,Herat,Screening,45,354.92,
+347,2025-10-31,IT,IT Support Specialist,Kandahar,Screening,26,658.37,
+348,2025-01-19,Human Resources,HR Manager,Herat,Interview,25,348.68,
+349,2026-06-25,Finance,Accountant,Jalalabad,Interview,53,859.04,
+350,2026-03-12,Human Resources,HR Officer,Jalalabad,Rejected,25,737.2,
+351,2026-07-22,Finance,Financial Analyst,Mazar-i-Sharif,Interview,13,1048.27,
+352,2026-10-20,Marketing,Marketing Manager,Jalalabad,Interview,13,206.79,
+353,2025-07-22,Sales,Account Manager,Jalalabad,Rejected,56,899.9,
+354,2025-01-25,IT,IT Support Specialist,Herat,Interview,39,326.56,
+355,2026-01-30,Operations,Logistics Coordinator,Mazar-i-Sharif,Interview,32,690.64,
+356,2026-02-22,Operations,Operations Manager,Kandahar,Rejected,12,927.46,
+357,2025-02-28,Customer Support,Team Lead,Herat,Hired,18,327.72,2025-03-18
+358,2026-02-09,Customer Support,Customer Success Specialist,Kandahar,Hired,31,165.02,2026-03-12
+359,2025-06-13,IT,IT Manager,Kandahar,Screening,25,182.85,
+360,2026-07-17,Finance,Finance Manager,Kabul,Hired,47,157.14,2026-09-02
+361,2026-07-03,Human Resources,HR Officer,Mazar-i-Sharif,Rejected,13,771.21,
+362,2025-03-17,IT,Software Engineer,Herat,Screening,32,1154.52,
+363,2025-05-01,Human Resources,HR Manager,Kabul,Interview,51,954.5,
+364,2026-11-22,Marketing,Marketing Specialist,Mazar-i-Sharif,Interview,20,1060.65,
+365,2026-02-21,Sales,Account Manager,Jalalabad,Hired,17,810.16,2026-03-10
+366,2026-06-04,Marketing,Marketing Specialist,Jalalabad,Hired,51,376.91,2026-07-25
+367,2025-07-24,IT,Software Engineer,Mazar-i-Sharif,Rejected,58,438.57,
+368,2025-05-19,Marketing,Marketing Specialist,Kandahar,Rejected,25,291.62,
+369,2026-02-24,Marketing,Marketing Specialist,Mazar-i-Sharif,Rejected,58,621.52,
+370,2025-08-11,Operations,Operations Officer,Mazar-i-Sharif,Hired,31,465.41,2025-09-11
+371,2026-12-01,Operations,Logistics Coordinator,Jalalabad,Rejected,60,1046.73,
+372,2026-01-24,Customer Support,Support Agent,Kabul,Rejected,39,744.17,
+373,2025-06-24,Sales,Sales Manager,Jalalabad,Rejected,54,1183.08,
+374,2025-10-24,IT,Software Engineer,Mazar-i-Sharif,Screening,29,221.4,
+375,2026-01-29,Customer Support,Customer Success Specialist,Herat,Rejected,44,1121.98,
+376,2026-10-29,Marketing,Marketing Manager,Herat,Hired,44,309.87,2026-12-12
+377,2025-05-14,IT,IT Manager,Herat,Interview,5,504.95,
+378,2025-12-10,Finance,Finance Manager,Mazar-i-Sharif,Rejected,27,1076.75,
+379,2025-07-12,Operations,Operations Manager,Kabul,Rejected,18,895.93,
+380,2025-06-20,Marketing,Marketing Specialist,Kabul,Offer,44,1013.05,
+381,2026-05-16,IT,IT Support Specialist,Kabul,Hired,34,203.09,2026-06-19
+382,2025-01-02,IT,Software Engineer,Herat,Interview,40,497.66,
+383,2026-10-17,Operations,Logistics Coordinator,Kandahar,Interview,60,1176.96,
+384,2026-05-26,Sales,Sales Executive,Jalalabad,Rejected,19,953.49,
+385,2025-04-27,Customer Support,Support Agent,Mazar-i-Sharif,Interview,41,1056.34,
+386,2026-05-11,Customer Support,Customer Success Specialist,Kabul,Rejected,51,427.04,
+387,2026-04-29,IT,IT Manager,Kabul,Rejected,8,312.26,
+388,2025-06-19,Sales,Sales Executive,Kandahar,Hired,45,1069.04,2025-08-03
+389,2026-04-15,IT,Data Analyst,Jalalabad,Rejected,16,153.72,
+390,2025-10-28,Operations,Operations Officer,Jalalabad,Rejected,60,752.91,
+391,2025-07-16,Sales,Account Manager,Jalalabad,Screening,14,859.31,
+392,2025-12-21,Finance,Finance Manager,Kandahar,Interview,44,513.9,
+393,2025-04-17,Customer Support,Support Agent,Kandahar,Hired,10,1081.65,2025-04-27
+394,2025-11-05,Customer Support,Customer Success Specialist,Herat,Rejected,58,369.79,
+395,2025-11-16,Operations,Logistics Coordinator,Jalalabad,Rejected,34,468.15,
+396,2026-10-18,Customer Support,Team Lead,Kabul,Interview,41,284.73,
+397,2025-01-30,Human Resources,Recruiter,Jalalabad,Rejected,33,380.26,
+398,2026-09-23,Human Resources,Recruiter,Herat,Interview,41,793.48,
+399,2025-04-28,Human Resources,HR Manager,Kandahar,Offer,17,450.59,
+400,2026-03-12,Operations,Operations Manager,Mazar-i-Sharif,Hired,59,747.92,2026-05-10
+401,2026-09-13,Human Resources,HR Manager,Herat,Hired,62,220.45,2026-11-14
+402,2025-10-17,Human Resources,Recruiter,Jalalabad,Rejected,51,289.36,
+403,2025-10-24,Operations,Operations Manager,Kandahar,Rejected,22,1124.91,
+404,2026-03-24,Finance,Accountant,Kandahar,Interview,23,958.55,
+405,2025-12-18,Finance,Financial Analyst,Jalalabad,Rejected,34,155.32,
+406,2026-04-14,Sales,Account Manager,Herat,Hired,42,352.18,2026-05-26
+407,2026-03-13,IT,Data Analyst,Kandahar,Offer,44,216.85,
+408,2026-03-22,Marketing,Digital Marketer,Kabul,Rejected,11,899.16,
+409,2026-03-06,Customer Support,Team Lead,Mazar-i-Sharif,Interview,55,1028.55,
+410,2025-08-20,Marketing,Marketing Manager,Jalalabad,Rejected,32,790.51,
+411,2025-01-05,Customer Support,Support Agent,Herat,Rejected,22,421.28,
+412,2025-03-29,Customer Support,Support Agent,Herat,Interview,33,1159.78,
+413,2026-10-02,IT,IT Support Specialist,Jalalabad,Rejected,63,992.65,
+414,2025-11-16,Human Resources,Recruiter,Jalalabad,Rejected,34,399.14,
+415,2025-09-27,Sales,Sales Executive,Mazar-i-Sharif,Rejected,52,484.36,
+416,2026-04-07,Operations,Operations Officer,Jalalabad,Hired,22,797.43,2026-04-29
+417,2026-05-31,Marketing,Marketing Specialist,Mazar-i-Sharif,Hired,40,1154.97,2026-07-10
+418,2025-08-09,IT,Software Engineer,Kandahar,Offer,16,821.68,
+419,2026-02-21,Customer Support,Support Agent,Herat,Screening,59,444.96,
+420,2025-08-26,Operations,Logistics Coordinator,Herat,Rejected,54,277.01,
+421,2026-07-15,Human Resources,HR Manager,Kandahar,Hired,38,818.2,2026-08-22
+422,2025-06-09,Marketing,Marketing Manager,Kandahar,Offer,34,440.0,
+423,2025-09-18,Customer Support,Customer Success Specialist,Mazar-i-Sharif,Interview,32,925.67,
+424,2025-01-23,IT,IT Support Specialist,Kandahar,Hired,15,584.38,2025-02-07
+425,2026-09-24,Customer Support,Team Lead,Mazar-i-Sharif,Offer,21,416.58,
+426,2025-03-26,IT,IT Support Specialist,Mazar-i-Sharif,Interview,26,959.0,
+427,2026-01-21,Marketing,Digital Marketer,Mazar-i-Sharif,Rejected,55,1051.17,
+428,2026-02-03,Sales,Account Manager,Kandahar,Rejected,28,540.83,
+429,2026-09-19,Operations,Operations Manager,Kandahar,Rejected,29,162.12,
+430,2026-06-30,Finance,Financial Analyst,Kabul,Hired,26,687.71,2026-07-26
+431,2025-02-20,Sales,Account Manager,Herat,Offer,13,319.54,
+432,2025-01-08,Sales,Account Manager,Kabul,Rejected,30,251.99,
+433,2025-07-25,Customer Support,Customer Success Specialist,Herat,Hired,28,885.61,2025-08-22
+434,2026-08-16,IT,IT Support Specialist,Mazar-i-Sharif,Rejected,50,234.21,
+435,2025-07-04,Customer Support,Team Lead,Kabul,Rejected,56,1099.39,
+436,2025-10-06,Human Resources,Recruiter,Kandahar,Interview,40,291.6,
+437,2025-12-02,Human Resources,HR Manager,Jalalabad,Offer,5,231.95,
+438,2026-10-18,Marketing,Marketing Specialist,Herat,Interview,16,886.34,
+439,2025-05-07,Operations,Logistics Coordinator,Kandahar,Hired,28,399.51,2025-06-04
+440,2026-02-25,Customer Support,Team Lead,Kabul,Rejected,30,799.45,
+441,2026-02-25,Finance,Accountant,Herat,Offer,49,888.56,
+442,2025-02-18,Human Resources,HR Manager,Kandahar,Hired,38,280.24,2025-03-28
+443,2026-04-19,Marketing,Marketing Manager,Kandahar,Rejected,48,1165.71,
+444,2025-09-28,Finance,Finance Manager,Kandahar,Offer,48,885.93,
+445,2025-03-03,Marketing,Marketing Manager,Kandahar,Hired,40,547.37,2025-04-12
+446,2025-07-20,IT,IT Support Specialist,Jalalabad,Interview,56,1120.55,
+447,2026-10-23,Operations,Operations Manager,Kabul,Hired,43,1019.96,2026-12-05
+448,2025-02-12,Finance,Accountant,Mazar-i-Sharif,Rejected,15,1177.56,
+449,2026-02-12,Human Resources,HR Manager,Mazar-i-Sharif,Hired,19,1060.98,2026-03-03
+450,2025-09-20,Sales,Account Manager,Kabul,Offer,21,813.31,
+451,2026-10-19,Sales,Sales Executive,Kabul,Rejected,31,947.23,
+452,2026-07-18,Human Resources,HR Manager,Kandahar,Screening,22,677.98,
+453,2025-11-30,Customer Support,Support Agent,Herat,Rejected,18,1196.35,
+454,2025-07-08,Operations,Operations Manager,Jalalabad,Screening,6,1152.84,
+455,2026-01-06,IT,Data Analyst,Kandahar,Rejected,46,816.61,
+456,2026-08-18,IT,IT Support Specialist,Jalalabad,Interview,39,817.62,
+457,2026-05-18,Operations,Logistics Coordinator,Mazar-i-Sharif,Interview,15,1041.65,
+458,2025-10-02,Operations,Logistics Coordinator,Mazar-i-Sharif,Hired,22,903.21,2025-10-24
+459,2025-05-20,Marketing,Marketing Specialist,Herat,Interview,47,438.42,
+460,2026-09-24,Customer Support,Support Agent,Mazar-i-Sharif,Hired,21,1069.11,2026-10-15
+461,2025-12-22,Customer Support,Team Lead,Kandahar,Screening,38,664.45,
+462,2026-08-24,Marketing,Marketing Specialist,Herat,Interview,23,1117.23,
+463,2025-05-30,Human Resources,Recruiter,Herat,Rejected,21,760.72,
+464,2025-09-30,Sales,Account Manager,Mazar-i-Sharif,Interview,28,256.97,
+465,2025-06-18,IT,IT Support Specialist,Mazar-i-Sharif,Interview,56,818.83,
+466,2026-10-29,Operations,Logistics Coordinator,Kabul,Hired,37,272.46,2026-12-05
+467,2026-03-27,IT,Data Analyst,Kandahar,Rejected,21,661.88,
+468,2025-01-23,Sales,Account Manager,Kandahar,Rejected,36,474.48,
+469,2025-03-10,Customer Support,Support Agent,Jalalabad,Offer,50,300.23,
+470,2025-07-22,Finance,Finance Manager,Mazar-i-Sharif,Rejected,42,1021.65,
+471,2026-06-12,Finance,Finance Manager,Kandahar,Rejected,62,1024.99,
+472,2026-05-13,Finance,Finance Manager,Mazar-i-Sharif,Offer,61,212.94,
+473,2026-01-05,Customer Support,Customer Success Specialist,Kandahar,Rejected,64,564.76,
+474,2025-08-12,Human Resources,HR Manager,Mazar-i-Sharif,Screening,25,718.63,
+475,2025-05-27,Marketing,Marketing Specialist,Kabul,Screening,34,369.36,
+476,2026-03-10,Operations,Operations Officer,Jalalabad,Screening,33,200.26,
+477,2025-08-24,Customer Support,Support Agent,Jalalabad,Rejected,45,1009.81,
+478,2025-06-18,IT,Data Analyst,Jalalabad,Hired,5,187.98,2025-06-23
+479,2026-07-28,Sales,Sales Manager,Herat,Screening,43,1135.47,
+480,2025-01-30,Customer Support,Support Agent,Kandahar,Hired,5,1022.9,2025-02-04
+481,2026-09-03,Customer Support,Team Lead,Kandahar,Offer,15,802.2,
+482,2025-01-26,Sales,Sales Manager,Herat,Offer,31,813.1,
+483,2026-01-26,Marketing,Digital Marketer,Kabul,Screening,42,696.52,
+484,2026-11-28,IT,IT Support Specialist,Kandahar,Hired,12,906.37,2026-12-10
+485,2025-04-04,Operations,Logistics Coordinator,Kandahar,Screening,15,252.94,
+486,2025-11-02,Finance,Financial Analyst,Jalalabad,Rejected,56,1196.43,
+487,2025-09-27,Human Resources,HR Officer,Jalalabad,Offer,63,503.93,
+488,2025-03-24,Customer Support,Team Lead,Kabul,Hired,43,856.38,2025-05-06
+489,2026-04-03,Finance,Accountant,Mazar-i-Sharif,Hired,7,1097.98,2026-04-10
+490,2025-08-23,Sales,Sales Executive,Mazar-i-Sharif,Interview,22,658.85,
+491,2026-02-06,Customer Support,Support Agent,Jalalabad,Screening,32,1150.27,
+492,2026-05-21,Marketing,Digital Marketer,Jalalabad,Hired,27,182.67,2026-06-17
+493,2025-05-29,Sales,Sales Manager,Herat,Interview,44,336.53,
+494,2026-05-01,Customer Support,Customer Success Specialist,Mazar-i-Sharif,Screening,49,385.83,
+495,2026-11-01,Marketing,Marketing Manager,Herat,Offer,49,154.22,
+496,2026-04-13,IT,Software Engineer,Herat,Offer,55,1096.38,
+497,2025-06-04,Human Resources,HR Officer,Kabul,Interview,31,945.43,
+498,2026-09-26,Finance,Finance Manager,Jalalabad,Hired,48,894.38,2026-11-13
+499,2025-09-10,Customer Support,Support Agent,Herat,Rejected,63,502.97,
+500,2026-05-13,Operations,Operations Manager,Kabul,Hired,62,870.54,2026-07-14
